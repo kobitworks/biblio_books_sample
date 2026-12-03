@@ -1,0 +1,327 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000014",
+  "title": "田端駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "田端駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都北区東田端1丁目",
+      "latitude": 35.7381,
+      "longitude": 139.7608,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99218/",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=972",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1896年4月に開業した山手線JY09の駅。京浜東北線との乗換駅で、駅の西側は高台、東側は低地へと街の表情が変わる。明治以降、田端に芸術家が集まるようになった背景には鉄道開通もあった。",
+      "visit_note": "改札外の公開通路や安全な歩道から測定する。線路やホームへの立入りは不要。",
+      "wikipedia": [
+        {
+          "title": "田端駅",
+          "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%AB%AF%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "田端駅",
+        "caption": "田端駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "田端ふれあい橋",
+      "category": "橋・鉄道風景",
+      "address": "東京都北区田端1丁目〜東田端1丁目",
+      "latitude": 35.7387,
+      "longitude": 139.7611,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99218/",
+      "source_url": "https://kanko.city.kita.lg.jp/spot_area/area10/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "田端駅北口近くで鉄道をまたぐ歩行者の橋。高台から低地へ向かう田端の地形と鉄道が形づくった街並みを感じられる。列車を眺めながら近代の交通の歴史に思いを巡らせよう。",
+      "visit_note": "通行可能な歩道の広い安全な場所で操作する。立ち止まって通行を妨げない。柵を越えたり線路へ近づいたりしない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "田端文士村記念館",
+      "category": "文学・美術",
+      "address": "東京都北区田端6-1-2",
+      "latitude": 35.7383974,
+      "longitude": 139.7592499,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S35W5%2CJ%2C0R2L0",
+      "source_url": "https://kitabunka.or.jp/tabata/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "芥川龍之介や室生犀星、陶芸家の板谷波山など田端ゆかりの文士・芸術家の資料を展示する施設。芥川家の住まいの復元模型もある。芥川の旧居跡には別の記念館が建設中で、2027年夏の開館を目指している。",
+      "visit_note": "入館無料、10〜17時（入館16時30分まで）。原則月曜、祝日の翌日、12月29日〜1月3日など休館。詳細は公式案内を確認する。旧居跡の工事現場は取得対象外。",
+      "wikipedia": [
+        {
+          "title": "田端文士村記念館",
+          "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%AB%AF%E6%96%87%E5%A3%AB%E6%9D%91%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "田端文士村記念館",
+        "caption": "田端文士村記念館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "童橋公園",
+      "category": "文学・公園",
+      "address": "東京都北区田端5-1-5",
+      "latitude": 35.73691,
+      "longitude": 139.75914,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/17171/%E7%AB%A5%E6%A9%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.kita.lg.jp/socialcare-health/health/1008314/1008321/1008328/1008345/1026366.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "室生犀星が田端の家で大切にしていた庭石が移設されている公園。詩人の庭の記憶が残る場所として、文士村の暮らしを想像しながら訪ねたい。切り通しに架かる童橋も近い。",
+      "visit_note": "公開園路から確認する。庭石や植栽に登らない。園内利用者を優先する。",
+      "wikipedia": [
+        {
+          "title": "室生犀星",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E7%94%9F%E7%8A%80%E6%98%9F",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "ポプラ坂",
+      "category": "史跡・芸術家の交流",
+      "address": "東京都北区田端3-24-14付近",
+      "latitude": 35.7363,
+      "longitude": 139.7562,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://kanko.city.kita.lg.jp/spot_area/area10/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "画家の小杉放庵が田端の芸術家の交流の場として設けたポプラ倶楽部に名を由来する坂。テニスを通した交流など、作品だけでは見えてこない芸術家の日常を思い描ける。",
+      "visit_note": "坂の公開道路の代表点。保育園や住宅の敷地には入らない。坂道で画面を見ながら歩かず、安全に立ち止まれる場所で確認する。",
+      "wikipedia": [
+        {
+          "title": "小杉放庵",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%89%E6%94%BE%E5%BA%B5",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "東覚寺（赤紙仁王）",
+      "category": "寺院・文化財",
+      "address": "東京都北区田端2-7-3",
+      "latitude": 35.7354932,
+      "longitude": 139.7585076,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SWQY%2CJ%2C7YIL0",
+      "source_url": "https://kanko.city.kita.lg.jp/spot/498-2/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1641年に造立されたと伝わる石造金剛力士像は赤紙仁王として知られている。病の平癒を願い赤い紙を貼る習わしが伝わり、地域の信仰の歴史を伝える。太田南畝の狂歌にちなむ石造もある。",
+      "visit_note": "公開範囲または門前の安全な歩道から確認する。信仰上の伝承は医学的効果を保証しない。法要や参拝者の妨げにならないようにする。",
+      "wikipedia": [
+        {
+          "title": "東覚寺 (東京都北区)",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%A6%9A%E5%AF%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8C%97%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東覚寺 (東京都北区)",
+        "caption": "東覚寺（赤紙仁王）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "与楽寺",
+      "category": "寺院・地域の伝承",
+      "address": "東京都北区田端1-25-1",
+      "latitude": 35.7346609,
+      "longitude": 139.7619463,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SWQY%2CJ%2CLUIL0",
+      "source_url": "https://kanko.city.kita.lg.jp/spot_area/area10/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "賊除地蔵尊の伝承が残る寺院。地蔵にまつわる物語と地域の信仰を知ることができる。寺の周囲には地形に沿った坂道が続き、昔の田端の街並みを想像させる。",
+      "visit_note": "公開範囲と門前の安全な歩道から確認する。墓地への立入りは取得条件ではない。閉門時は無理に入らない。",
+      "wikipedia": [
+        {
+          "title": "与楽寺",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E6%A5%BD%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "与楽寺",
+        "caption": "与楽寺のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "大龍寺",
+      "category": "文学・芸術史",
+      "address": "東京都北区田端4-18-4",
+      "latitude": 35.7376889,
+      "longitude": 139.7545537,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SWQY%2CJ%2CYGBB0",
+      "source_url": "https://kanko.city.kita.lg.jp/spot/495-2/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "正岡子規や板谷波山などの墓所がある寺院。近代俳句や陶芸の歴史を知る文学・芸術の散策先で、かつて静かな林に囲まれた田端の環境を思い起こさせる。",
+      "visit_note": "施設の代表点であり墓地内の個別墓所を指定しない。門前など公開された安全な場所で距離を確認し、墓参者・法要・開放時間を優先する。",
+      "wikipedia": [
+        {
+          "title": "正岡子規",
+          "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%B2%A1%E5%AD%90%E8%A6%8F",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "富士見橋エコー広場館",
+      "category": "公共施設・生活文化",
+      "address": "東京都北区田端5-16-1",
+      "latitude": 35.7401,
+      "longitude": 139.7554,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://eko-hirobakan.jp/fujimibashi/index.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "地域の資源循環を学べる拠点。古布を使った織物などの活動や、資源活用市を通して日々の生活とものづくりについて考えられる。文士村の散策とともに現在の地域の営みを見てみよう。",
+      "visit_note": "10〜16時、水曜・祝日・年末年始など休館。催しは公式案内を確認する。一般入口や公開歩道から安全に測定する。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "東田端公園",
+      "category": "公園・街歩き",
+      "address": "東京都北区東田端2-5-18",
+      "latitude": 35.74011,
+      "longitude": 139.76324,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/19322/%E6%9D%B1%E7%94%B0%E7%AB%AF%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.kita.lg.jp/parks/visit/1025481/1025484.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "東田端の住宅街にある公園。三角形の敷地を生かした地域の憩いの場で、高台側の寺町や文士村とは違う駅東側の街並みを楽しむ締めくくりの場所にできる。",
+      "visit_note": "公開園路で確認する。遊具利用者や近隣住民に配慮し、立入制限時は無理に入らない。"
+    }
+  ],
+  "guide": {
+    "place_name": "田端",
+    "region": "東京都北区",
+    "edition": "山手線駅周辺ガイド Vol.08・JY09／2026年12月",
+    "subtitle": "芥川龍之介や室生犀星の暮らした街。文学と芸術の記憶を訪ねる旅。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY09 田端駅を起点に、近代文学と芸術家の足跡、鉄道風景、寺院と公園を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 8,
+    "station_code": "JY09",
+    "station_name": "田端"
+  }
+}
