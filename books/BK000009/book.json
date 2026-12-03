@@ -1,0 +1,349 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000009",
+  "title": "池袋駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "池袋駅（東口）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区南池袋1丁目",
+      "latitude": 35.7300234,
+      "longitude": 139.7124117,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2CU3G0",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=108",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1903年に開業した山手線JY13のターミナル駅。JRに加えて私鉄・地下鉄が集まり、東口と西口で街の表情が変わる。東口からグリーン大通りや商業街へ、改札外の公開通路を起点に散策しよう。",
+      "visit_note": "東口地上の安全な歩道で確認する。登録点は東口付近の代表点。横断歩道や車道での操作、ホームへの立ち入りは不要。",
+      "wikipedia": [
+        {
+          "title": "池袋駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "池袋駅",
+        "caption": "池袋駅（東口）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "池袋西口公園",
+      "category": "公園・舞台芸術",
+      "address": "東京都豊島区西池袋1-8-26",
+      "latitude": 35.7302889,
+      "longitude": 139.709075,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://kankou.org/single.php?renban=00200213028474",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/029.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "2019年に劇場公園GLOBAL RINGへ生まれ変わった池袋西口の広場。円環のデザインや野外ステージが特徴で、東京芸術劇場の外観と一緒に文化の街を感じられる。",
+      "visit_note": "公開時間は原則5時〜翌1時。イベント時は係員の案内に従い、観客の動線を妨げない。",
+      "wikipedia": [
+        {
+          "title": "池袋西口公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E8%A5%BF%E5%8F%A3%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "池袋西口公園",
+        "caption": "池袋西口公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "元池袋史跡公園",
+      "category": "史跡・地名",
+      "address": "東京都豊島区西池袋1-9-12",
+      "latitude": 35.72878,
+      "longitude": 139.70862,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/22477/%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/132/miryoku/meguru/sanpo/fukurou.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "西口のビルの間にある小さな公園。かつての池と池袋の地名の由来を伝える場所として整備され、ふくろうの像や碑が街の記憶を伝えている。",
+      "visit_note": "公開された園路や歩道で確認する。水辺や植え込みに入らない。",
+      "wikipedia": [
+        {
+          "title": "豊島区立元池袋史跡公園",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6%E5%8C%BA%E7%AB%8B%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "豊島区立元池袋史跡公園",
+        "caption": "元池袋史跡公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "西池袋公園",
+      "category": "公園・緑",
+      "address": "東京都豊島区西池袋3-20-1",
+      "latitude": 35.7298,
+      "longitude": 139.7059,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99217/",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/032.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "立教大学に近い住宅・オフィス街の公園。大きなケヤキや石畳の広場があり、赤い曲線のパーゴラが入口の目印になる。駅前の賑わいから少し離れた緑の休憩場所。",
+      "visit_note": "園内の公開園路から確認する。遊具やキャッチボール場を利用する人の邪魔にならない場所で操作する。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "池袋の森",
+      "category": "自然・庭園",
+      "address": "東京都豊島区池袋1-7-10",
+      "latitude": 35.735,
+      "longitude": 139.71184,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/16679/%E8%B1%8A%E5%B3%B6%E5%8C%BA%E7%AB%8B-%E6%B1%A0%E8%A2%8B%E3%81%AE%E6%A3%AE",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/064.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "林学者の住宅跡に残る樹木を生かした緑地。大きなユリノキや池の周囲で自然を観察できる。高層建築の街の中に残る、生き物のための小さな森。",
+      "visit_note": "4〜9月8〜17時、10〜3月9〜16時（公式案内）。閉園時は無理に入らず、別のスポットへ。水辺に近づきすぎない。"
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "中池袋公園",
+      "category": "公園・アニメ文化",
+      "address": "東京都豊島区東池袋1-16-1",
+      "latitude": 35.73159,
+      "longitude": 139.71501,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/20842/%E4%B8%AD%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/020.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "Hareza池袋の前庭にあたる石張りの広場。劇場やアニメ文化と結びついたイベントの場として、東口の新しいカルチャーを感じられる。",
+      "visit_note": "池袋駅東口から徒歩約4分（区の案内）。原則7時30分〜22時。イベントの混雑時は広場の安全な場所で確認。",
+      "wikipedia": [
+        {
+          "title": "Hareza池袋",
+          "url": "https://ja.wikipedia.org/wiki/Hareza%E6%B1%A0%E8%A2%8B",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "南池袋公園",
+      "category": "公園・都市デザイン",
+      "address": "東京都豊島区南池袋2-21-1",
+      "latitude": 35.72755,
+      "longitude": 139.71435,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15872/%E5%8D%97%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/340/miryoku/shiru/koen/minamiikebukuro.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "2016年に再整備された芝生広場のある公園。さくらテラスやカフェを囲む開放的な空間から、都市の中に居場所を作るデザインを楽しめる。",
+      "visit_note": "池袋駅東口から徒歩約5分。原則8〜22時、12月31日〜1月3日閉園。芝生の養生や利用ルールに従う。",
+      "wikipedia": [
+        {
+          "title": "南池袋公園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "南池袋公園",
+        "caption": "南池袋公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "サンシャインシティ",
+      "category": "建築・商業・文化",
+      "address": "東京都豊島区東池袋3-1",
+      "latitude": 35.72925,
+      "longitude": 139.718753,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400291",
+      "source_url": "https://sunshinecity.jp/information/access_train.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "展望台、水族館、劇場、博物館や商業施設が集まる複合施設。池袋のランドマークとして、街歩きの東側の目印になる。施設ごとに異なる楽しみ方を選べる。",
+      "visit_note": "池袋駅35番出口から入口まで徒歩約8分（公式）。登録点は施設代表点。公開歩道や一般通行可能な場所で確認し、有料施設への入場は不要。",
+      "wikipedia": [
+        {
+          "title": "サンシャインシティ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "サンシャインシティ",
+        "caption": "サンシャインシティのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "豊島区役所（としまエコミューゼタウン）",
+      "category": "公共建築・街づくり",
+      "address": "東京都豊島区南池袋2-45-1",
+      "latitude": 35.726221,
+      "longitude": 139.716672,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02300-1009195",
+      "source_url": "https://www.city.toshima.lg.jp/chosha/access.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "区役所の庁舎が入る複合建築。行政の窓口を持つ高層建築は池袋の街づくりを知る手掛かりになる。南池袋から東池袋へ向かう道で外観を眺めよう。",
+      "visit_note": "池袋駅東口から徒歩約9分（公式）。夜間や閉庁日は公開歩道から確認し、庁舎の閉鎖区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "としまエコミューゼタウン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%97%E3%81%BE%E3%82%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "としまエコミューゼタウン",
+        "caption": "豊島区役所（としまエコミューゼタウン）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "イケ・サンパーク",
+      "category": "公園・防災",
+      "address": "東京都豊島区東池袋4-42",
+      "latitude": 35.7276,
+      "longitude": 139.7223,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99217/",
+      "source_url": "https://www.city.toshima.lg.jp/340/miryoku/shiru/koen/ikesunpark.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "2020年に整備されたとしまみどりの防災公園。普段は芝生の憩いの場、災害時は避難や物資集積などに役立つ都市公園で、日常と防災の両方を考える散策先。",
+      "visit_note": "池袋駅東口から徒歩約15分（公式）。原則5〜22時。立入制限やイベント時の指示に従う。",
+      "wikipedia": [
+        {
+          "title": "としまみどりの防災公園",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%97%E3%81%BE%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%AE%E9%98%B2%E7%81%BD%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "としまみどりの防災公園",
+        "caption": "イケ・サンパークのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "池袋",
+    "region": "東京都豊島区",
+    "edition": "山手線駅周辺ガイド Vol.03・JY13／2026年12月",
+    "subtitle": "劇場の街から緑の広場へ。池袋の歴史と文化を訪ねる10の小さな旅。",
+    "modified": "2026-12-03T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY13 池袋駅を起点に、劇場文化・地名の歴史・都市公園・サブカルチャーを巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 3,
+    "station_code": "JY13",
+    "station_name": "池袋"
+  }
+}
