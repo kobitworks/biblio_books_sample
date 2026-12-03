@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000005",
+  "title": "花と庭園のスタンプ帳",
+  "author": "Biblio サンプル制作室",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "スタンプラリー",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "スタンプラリーの一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}

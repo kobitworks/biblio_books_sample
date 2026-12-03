@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000002",
+  "title": "架空の港町を歩く",
+  "author": "Biblio サンプル制作室",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "観光ガイド",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "観光ガイドの一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}

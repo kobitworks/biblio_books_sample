@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000001",
+  "title": "雨上がりの小さな書店",
+  "author": "Biblio 編集部",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "小説・文学の一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}

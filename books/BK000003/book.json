@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000003",
+  "title": "時計塔の消えた鍵",
+  "author": "Biblio Test Studio",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "街なかクエスト",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "街なかクエストの一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}

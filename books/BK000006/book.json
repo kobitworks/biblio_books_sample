@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000006",
+  "title": "はじめての観察ノート：季節の変化と小さな発見を記録するための長いタイトル表示テスト",
+  "author": "Biblio Test Studio",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "学習・教育",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "学習・教育の一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}

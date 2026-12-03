@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000004",
+  "title": "午前零時の図書室",
+  "author": "Biblio 編集部",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "ミステリー",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "ミステリーの一覧表示・検索・読書動作を確認する架空のサンプルです。",
+  "language": "ja",
+  "fictional": true,
+  "features": []
+}
