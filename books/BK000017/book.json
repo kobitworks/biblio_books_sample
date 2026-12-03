@@ -1,0 +1,330 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000017",
+  "title": "鶯谷駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "鶯谷駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都台東区根岸1丁目",
+      "latitude": 35.7215088,
+      "longitude": 139.7781112,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C700",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=209",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1912年7月開業の山手線JY06の駅。北口からは根岸の文人ゆかりの街へ、南口からは上野の台地や下谷へと歩ける。京浜東北線も乗り入れる。",
+      "visit_note": "駅の代表点。改札外の安全な公開通路や歩道で測定し、鉄道敷地・車道に入らない。",
+      "wikipedia": [
+        {
+          "title": "鶯谷駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%AF%E8%B0%B7%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "鶯谷駅",
+        "caption": "鶯谷駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "鶯谷公園",
+      "category": "公園・街歩き",
+      "address": "東京都台東区根岸1-3-17",
+      "latitude": 35.721054,
+      "longitude": 139.779534,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/31778002.html",
+      "source_url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/shokai/koenshozaichi.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "JRの線路に沿って広がる区立公園。中央の大きなケヤキが緑の空間をつくっている。駅前の街並みから少し離れ、休憩しながら根岸の散策を始められる。",
+      "visit_note": "公開園路から確認する。遊具を使う人を優先し、線路側の柵を越えない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "元三島神社（入口付近）",
+      "category": "神社・地域史",
+      "address": "東京都台東区根岸1-7-11",
+      "latitude": 35.7227191,
+      "longitude": 139.7790015,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2C7WX7",
+      "source_url": "https://motomishima.jp/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "鶯谷駅北口近くの神社。愛媛県大三島の大山祇神社に由来する伝承を持ち、上野からの移転を経て根岸に鎮座している。街の歴史を感じる参拝先。",
+      "visit_note": "登録点は入口付近の交差点代表座標。車道でなく安全な歩道から測定する。参拝は公式案内で24時間、授与所9時〜16時30分。現地の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "元三島神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "元三島神社",
+        "caption": "元三島神社（入口付近）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "子規庵",
+      "category": "文学・史跡",
+      "address": "東京都台東区根岸2-5-11",
+      "latitude": 35.72446,
+      "longitude": 139.7764,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://heritagemap.nabunken.go.jp/statistic/95009800-%E5%AD%90%E8%A6%8F%E5%BA%B5.html",
+      "source_url": "https://shikian.or.jp/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "正岡子規が1894年から1902年まで暮らし、俳句や短歌の新しい表現に挑んだ旧居跡。空襲で失われた建物は1950年に再建された。病室兼書斎や庭の眺めから、子規の創作の時間を想像できる。",
+      "visit_note": "原則水・土・日曜と祝日公開。10時30分〜12時、13時〜16時（受付各20分前まで）、一般700円。2026年12月21日〜2027年1月8日は冬期休庵予定。入口との一致は未検証。公開歩道で距離を確認し、範囲外なら正規公開時に入庵。",
+      "wikipedia": [
+        {
+          "title": "子規庵",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AD%90%E8%A6%8F%E5%BA%B5",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "子規庵",
+        "caption": "子規庵のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "書道博物館",
+      "category": "美術・文字文化",
+      "address": "東京都台東区根岸2-10-4",
+      "latitude": 35.7248,
+      "longitude": 139.7763,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506691/",
+      "source_url": "https://www.taitogeibun.net/shodou/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "洋画家・書家の中村不折が1936年に開いた博物館。甲骨文字や青銅器、碑文、書画などの収集品を通じて、文字の形や書の歴史を学べる。2026年は開館90周年に当たる。",
+      "visit_note": "9時30分〜16時30分（入館16時まで）、一般500円、原則月曜休館。2026年12月14日〜2027年1月4日は展示替え等で休館予定。公開歩道から測定し、範囲外なら正式開館時に入館する。",
+      "wikipedia": [
+        {
+          "title": "書道博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9B%B8%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "書道博物館",
+        "caption": "書道博物館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "上根岸公園",
+      "category": "公園・緑",
+      "address": "東京都台東区根岸3-9-6",
+      "latitude": 35.723244,
+      "longitude": 139.778974,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/31778084.html",
+      "source_url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/shokai/koenshozaichi.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "根岸の住宅街にある小さな区立公園。ケヤキ、イチョウ、カリンが植えられ、季節ごとの植物の変化を観察できる。文学散策の途中に立ち寄れる緑地。",
+      "visit_note": "公園の公開園路のみで測定する。隣接する学校や幼稚園の敷地には入らない。子どもの遊びを妨げない。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "御行の松（西蔵院不動堂）",
+      "category": "文学・景観史",
+      "address": "東京都台東区根岸4-9-5",
+      "latitude": 35.7254,
+      "longitude": 139.7821,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506706/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1097",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "江戸の名所案内や広重の版画に登場する根岸の松。樋口一葉の文学や正岡子規の俳句にもゆかりがある。現在は2018年に植えられた四代目の松が、土地の記憶を受け継ぐ。",
+      "visit_note": "公開範囲や門前の安全な歩道で確認する。植込みや非公開区域に入らず、参拝者に配慮する。"
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "小野照崎神社",
+      "category": "神社・学問文化",
+      "address": "東京都台東区下谷2-13-14",
+      "latitude": 35.7219,
+      "longitude": 139.7836,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506713/",
+      "source_url": "https://onoteru.or.jp/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "平安時代の学者・小野篁を祀る神社。学問や芸能の神として親しまれ、境内には富士山をかたどる富士塚もある。歴史ある信仰と下町の暮らしを感じられる。",
+      "visit_note": "公開参拝範囲か安全な歩道から測定。授与時間は9〜16時。富士塚は通常立入り制限があるため、登る必要はない。",
+      "wikipedia": [
+        {
+          "title": "小野照崎神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E7%85%A7%E5%B4%8E%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "小野照崎神社",
+        "caption": "小野照崎神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "入谷鬼子母神（真源寺）",
+      "category": "寺院・朝顔文化",
+      "address": "東京都台東区下谷1-12-16",
+      "latitude": 35.7198,
+      "longitude": 139.7828,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt720189/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1059",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1659年創建の寺院。鬼子母神は子育ての守護として信仰され、七月の朝顔まつりで周辺の通りが花で彩られる。下谷七福神の福禄寿にもゆかりがある。",
+      "visit_note": "門前や公開範囲で確認する。祭礼時は係員の指示に従い、車道や混雑した通路で立ち止まらない。",
+      "wikipedia": [
+        {
+          "title": "真源寺",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E6%BA%90%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "真源寺",
+        "caption": "入谷鬼子母神（真源寺）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "三島神社（下谷）",
+      "category": "神社・伝承",
+      "address": "東京都台東区下谷3-7-5",
+      "latitude": 35.7246,
+      "longitude": 139.7861,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt720189/",
+      "source_url": "https://www.mishimajinjya.or.jp/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "下谷の三島様として親しまれる神社。大山祇命などを祀り、雷を井戸に閉じ込めたという伝承が残る。元三島神社と共通する由来を持ちながら、別の場所で地域の信仰を支えている。",
+      "visit_note": "元三島神社とは別地点。公開参拝範囲または歩道で確認する。建替え等に伴う立入制限がある場合は従う。"
+    }
+  ],
+  "guide": {
+    "place_name": "鶯谷",
+    "region": "東京都台東区",
+    "edition": "山手線駅周辺ガイド Vol.11・JY06／2026年12月",
+    "subtitle": "根岸の文人たちの記憶をたどり、書と俳句、朝顔の街へ。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY06 鶯谷駅から正岡子規、中村不折、根岸の名松と下谷の寺社を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 11,
+    "station_code": "JY06",
+    "station_name": "鶯谷"
+  }
+}
