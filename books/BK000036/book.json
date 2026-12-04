@@ -1,0 +1,334 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000036",
+  "title": "品川駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "品川駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都港区高輪3丁目",
+      "latitude": 35.628135,
+      "longitude": 139.738535,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://postcode.teraren.com/stations/6859",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=788",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1872年に開業した、日本の鉄道の始まりを語るうえで欠かせない駅。現在は新幹線、山手線など多くの路線が集まり、高輪口と港南口では異なる都市の景観を楽しめる。",
+      "visit_note": "駅代表点。改札外の自由通路・公開歩道など安全な場所で取得する。駅周辺では再開発工事に伴う通行経路変更があるため、現地案内に従う。",
+      "wikipedia": [
+        {
+          "title": "品川駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "品川駅",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "マクセル アクアパーク品川",
+      "category": "水族館・娯楽",
+      "address": "東京都港区高輪4-10-30",
+      "latitude": 35.6278266,
+      "longitude": 139.7352004,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3WA%2CJ%2CDW",
+      "source_url": "https://www.aqua-park.jp/aqua/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "品川プリンスホテル内の水族館。海の生きものの展示と光や音を組み合わせた演出が特徴で、都市の中心で水中の世界に親しめる。",
+      "visit_note": "施設代表点。公開歩行者通路で安全に取得する。入館は任意で有料。営業時間・料金は公式サイトで確認。車路や宿泊者専用区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "マクセル アクアパーク品川",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%82%BB%E3%83%AB_%E3%82%A2%E3%82%AF%E3%82%A2%E3%83%91%E3%83%BC%E3%82%AF%E5%93%81%E5%B7%9D",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "マクセル アクアパーク品川",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "高輪森の公園",
+      "category": "公園・都市の自然",
+      "address": "東京都港区高輪3-13-21",
+      "latitude": 35.630242,
+      "longitude": 139.73515,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/30442032.html",
+      "source_url": "https://www.city.minato.tokyo.jp/shisetsu/koen/takanawa/01.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "高輪の斜面に木々が茂る区立公園。サクラやモミジなど季節ごとの変化が楽しめ、駅前のビル群から少し離れて森の雰囲気を味わえる。",
+      "visit_note": "公園代表点。通常10〜4月は7:00〜16:30、5〜9月は7:00〜18:00。駅西口再開発に伴う動線変更・公園の利用制限に注意。公開園路を利用し閉門中は取得を見送る。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "品川インターシティ",
+      "category": "都市建築・再開発",
+      "address": "東京都港区港南2-15-2",
+      "latitude": 35.6268,
+      "longitude": 139.7419,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg504201/",
+      "source_url": "https://www.sicity.co.jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "港南口に広がる高層オフィスと商業施設の複合街区。立体的な歩行者通路や建物の配置から、鉄道ターミナルと働く街をつなぐ都市設計の工夫を観察できる。",
+      "visit_note": "街区代表点。公開歩道・デッキなどから安全に取得する。入館や購入は不要。ビル専用区域や車両通路に入らない。",
+      "wikipedia": [
+        {
+          "title": "品川インターシティ",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "品川インターシティ",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "八ツ山橋",
+      "category": "橋梁・鉄道史・映画",
+      "address": "東京都品川区北品川",
+      "latitude": 35.6247858,
+      "longitude": 139.7384101,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2CBVD0",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/yatsuyamabashi/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "東海道と鉄道を立体交差させるため1872年に架けられた橋をルーツに持つ。映画『ゴジラ』にもゆかりがあり、鉄道の発展と旧東海道の歴史が重なる地点である。",
+      "visit_note": "橋付近の交差点代表点。必ず安全な歩道上で停止して取得する。踏切、車道、線路、工事区域には立ち入らない。工事・通行規制中は無理に取得しない。",
+      "wikipedia": [
+        {
+          "title": "八ツ山橋",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%84%E5%B1%B1%E6%A9%8B",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "八ツ山橋",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "北品川駅（京急本線）",
+      "category": "交通・旧街道",
+      "address": "東京都品川区北品川1丁目",
+      "latitude": 35.622426,
+      "longitude": 139.73931,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://postcode.teraren.com/stations/893",
+      "source_url": "https://www.keikyu.co.jp/ride/kakueki/KK02.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "品川駅の南に位置する京急線の駅。旧東海道の品川宿へ歩く起点として便利で、巨大なターミナル駅とは異なる街と鉄道の距離感を感じられる。",
+      "visit_note": "駅代表点。改札外の公開歩道で取得する。鉄道工事・踏切の現地案内に従い、ホームや線路に入らない。",
+      "wikipedia": [
+        {
+          "title": "北品川駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%93%81%E5%B7%9D%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "北品川駅",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "御殿山庭園",
+      "category": "庭園・江戸の歴史",
+      "address": "東京都品川区北品川4-7-35",
+      "latitude": 35.62084,
+      "longitude": 139.737048,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t828",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/gotenyama-garden/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "江戸時代に花見の名所として知られた御殿山の面影を伝える日本庭園。桜や紅葉、水辺と滝を眺めながら、季節の移ろいと土地の歴史を感じられる。",
+      "visit_note": "庭園代表点。入場無料。開園時間は観光協会と地図情報で異なるため訪問前に施設案内で確認する。公開園路から取得し、植栽・池・閉鎖区域に入らない。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "品川浦・北品川橋",
+      "category": "水辺・漁業史",
+      "address": "東京都品川区北品川1丁目（北品川橋付近）",
+      "latitude": 35.62202,
+      "longitude": 139.741498,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://djq.jp/bridge_liblary/river_shibaura/tokyo_bridge_tennohzu001_kitashinagawa.php",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/shinagawaura/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "かつて江戸の魚や海苔の産地だった品川浦。今も船が並ぶ水辺から古い街並みと近代的な高層ビルを見渡せる。漁村の記憶と都市化の両方を感じる風景である。",
+      "visit_note": "北品川橋を取得基準点とする。橋の歩道や安全な公開歩道から眺め、立ち止まる場合は通行を妨げない。水際、船着場の非公開区域、車道には入らない。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "品海公園",
+      "category": "公園・地域の暮らし",
+      "address": "東京都品川区北品川1-30-9",
+      "latitude": 35.6200195,
+      "longitude": 139.7421587,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC5A%2CJ%2C1L5",
+      "source_url": "https://shinagawa-pocket.city-hc.jp/nursery/detail/P225",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "旧品川宿の近くにある身近な公園。遊具や緩やかな園路、季節の草花があり、歴史ある街での普段の暮らしを感じながら休憩できる。",
+      "visit_note": "園内のトイレの地図代表点を公園の目安に採用。トイレ利用は不要。公開園路で安全に取得し、子どもやほかの利用者の妨げにならないようにする。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "品川神社",
+      "category": "神社・宿場町の歴史",
+      "address": "東京都品川区北品川3-7-15",
+      "latitude": 35.618366,
+      "longitude": 139.740692,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000312700.html",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/shinagawajinja/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "旧東海道の北品川宿の鎮守として親しまれてきた神社。祭礼や文化財、鳥居や石段などを通じて、宿場町から続く地域の信仰と歴史を知ることができる。",
+      "visit_note": "史料データの神社代表点。許可された境内や安全な公開歩道から取得し、参拝者を優先する。階段や混雑中の操作は避ける。座標出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）。",
+      "wikipedia": [
+        {
+          "title": "品川神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "品川神社",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "品川",
+    "region": "東京都港区・品川区",
+    "edition": "山手線駅周辺ガイド Vol.30・JY25／2026年12月",
+    "subtitle": "鉄道の歴史、旧東海道の宿場町と水辺の記憶を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY25 品川駅から都市建築、水族館、公園、旧東海道の品川宿、庭園と水辺を巡る10スポット。山手線シリーズ最終巻。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 30,
+    "station_code": "JY25",
+    "station_name": "品川"
+  }
+}
