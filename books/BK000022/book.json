@@ -1,0 +1,361 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000022",
+  "title": "東京駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "東京駅（丸の内駅舎）",
+      "category": "交通・歴史建築",
+      "address": "東京都千代田区丸の内1-9-1",
+      "latitude": 35.681387,
+      "longitude": 139.766065,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=91001-ani00347",
+      "source_url": "https://www.tokyostationcity.com/sightseeing/",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1914年開業。辰野金吾らの設計による赤レンガ駅舎は、2012年に創建当時の姿を取り戻した。南北のドームや駅前広場から見た建物の左右の広がりに注目したい。",
+      "visit_note": "駅構内の代表点を使用。改札外の公開通路または丸の内駅前広場から測定する。ホームや車道には入らず、通行の妨げにならない場所で操作する。",
+      "wikipedia": [
+        {
+          "title": "東京駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京駅",
+        "caption": "東京駅（丸の内駅舎）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "JPタワー・KITTE丸の内",
+      "category": "歴史建築・商業",
+      "address": "東京都千代田区丸の内2-7-2",
+      "latitude": 35.6797472,
+      "longitude": 139.7647654,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCQQA%2CJ%2CZ70",
+      "source_url": "https://www.gotokyo.org/jp/spot/28/index.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "旧東京中央郵便局舎の一部を保存した商業施設。白い外壁と現代建築の対比、旧局長室、学術標本を展示するインターメディアテクなど、多彩な見どころがある。屋上庭園からは東京駅舎を眺められる。",
+      "visit_note": "屋上庭園は天候等で閉鎖される場合がある。施設代表点のため地上の公開歩道や広場で測定し、入館・開館条件は公式案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "JPタワー",
+          "url": "https://ja.wikipedia.org/wiki/JP%E3%82%BF%E3%83%AF%E3%83%BC",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "JPタワー",
+        "caption": "JPタワー・KITTE丸の内のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "丸の内ビルディング（丸ビル）",
+      "category": "都市建築・商業",
+      "address": "東京都千代田区丸の内2-4-1",
+      "latitude": 35.6810475,
+      "longitude": 139.7638198,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCAQC%2CJ%2CGRYFV0",
+      "source_url": "https://www.gotokyo.org/jp/tourists/topics_event/topics/120918/topics.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "1923年に建てられた旧丸ビルの歴史を引き継ぎ、2002年に建て替えられた複合施設。低層部には旧建築の面影が残り、駅前の近代的な街並みを象徴する。",
+      "visit_note": "商業フロアや公開歩道から見学する。オフィス専用区域には入らず、営業時間と利用条件は施設案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "丸の内ビルディング",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "丸の内ビルディング",
+        "caption": "丸の内ビルディング（丸ビル）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "三菱一号館美術館",
+      "category": "美術館・近代建築",
+      "address": "東京都千代田区丸の内2-6-2",
+      "latitude": 35.6782936,
+      "longitude": 139.7632798,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W5%2CJ%2CLK",
+      "source_url": "https://mimt.jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "明治期に建てられた洋風オフィス建築を復元した赤レンガの美術館。19世紀末の美術を中心とした企画展を楽しめ、隣接する広場の緑とレンガの色合いも印象的。",
+      "visit_note": "展示は原則有料。月曜や年末年始、展示替え期間等の休館日を公式サイトで確認し、屋外の公開部分から測定する。",
+      "wikipedia": [
+        {
+          "title": "三菱一号館美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E4%B8%80%E5%8F%B7%E9%A4%A8%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "三菱一号館美術館",
+        "caption": "三菱一号館美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "東京国際フォーラム",
+      "category": "文化施設・現代建築",
+      "address": "東京都千代田区丸の内3-5-1",
+      "latitude": 35.6766499,
+      "longitude": 139.7642997,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC554%2CJ%2CBX",
+      "source_url": "https://www.t-i-forum.co.jp/access/access/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "舟形のガラス棟と開放的な地上広場が特徴の文化施設。建築家ラファエル・ヴィニオリによる大きな吹き抜けと鉄骨の構造が見どころで、コンサートや展示会の舞台にもなる。",
+      "visit_note": "公開広場や通路から測定する。催事時の入場規制・有料区域・設営場所に注意し、通行を妨げない。",
+      "wikipedia": [
+        {
+          "title": "東京国際フォーラム",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京国際フォーラム",
+        "caption": "東京国際フォーラムのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "明治生命館",
+      "category": "重要文化財・歴史建築",
+      "address": "東京都千代田区丸の内2-1-1",
+      "latitude": 35.679128,
+      "longitude": 139.761486,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02022-1433720",
+      "source_url": "https://www.meijiyasuda.co.jp/profile/meiji-seimeikan/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "昭和初期の古典主義建築を代表する重要文化財。重厚な列柱と外壁の装飾は、近代日本のオフィス建築の歴史を伝える。館内には静嘉堂文庫美術館もあり、建築と美術を合わせて楽しめる。",
+      "visit_note": "一般公開される部分・日時を公式案内で確認する。公開歩道から測定可能な代表点として登録しており、業務区域や閉鎖区域には立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "明治生命館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%94%9F%E5%91%BD%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "明治生命館",
+        "caption": "明治生命館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "和田倉噴水公園",
+      "category": "公園・水辺",
+      "address": "東京都千代田区皇居外苑3-1",
+      "latitude": 35.683046,
+      "longitude": 139.761393,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=07051-0000000099",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/424",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "皇居外苑の一角にある公園。皇室の御結婚を記念して整備された噴水や水の造形が、周囲のビル群と対照的な景色をつくる。散策の途中で休憩にも立ち寄りたい。",
+      "visit_note": "園内の休憩所・カフェ付近の地図代表点を使用。購入や入店は不要。公開された園路で測定し、噴水や水域、植栽に立ち入らない。噴水の運転状況は変わる場合がある。",
+      "wikipedia": [
+        {
+          "title": "皇居外苑",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85%E5%A4%96%E8%8B%91",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "東京ミッドタウン八重洲",
+      "category": "都市再開発・商業",
+      "address": "東京都中央区八重洲2-2-1",
+      "latitude": 35.679219,
+      "longitude": 139.7690404,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCAQC%2CJ%2CU447XW",
+      "source_url": "https://www.yaesu.tokyo-midtown.com/about/facilities",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "東京駅八重洲側の大規模複合施設。商業、オフィス、ホテル、バスターミナルなど異なる機能が集まり、駅の東側で進む都市の変化を身近に感じられる。",
+      "visit_note": "施設の公開歩道や広場で測定する。地下ではGPS精度が低下する場合がある。業務区域、小学校、ホテル専用区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "東京ミッドタウン八重洲",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%83%E3%83%89%E3%82%BF%E3%82%A6%E3%83%B3%E5%85%AB%E9%87%8D%E6%B4%B2",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京ミッドタウン八重洲",
+        "caption": "東京ミッドタウン八重洲のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "アーティゾン美術館",
+      "category": "美術館・近現代美術",
+      "address": "東京都中央区京橋1-7-2",
+      "latitude": 35.6787765,
+      "longitude": 139.7720277,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W5%2CJ%2CVC",
+      "source_url": "https://www.artizon.museum/user-guide/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "旧ブリヂストン美術館を受け継ぐ京橋の美術館。西洋絵画や日本の近現代美術など多様な作品を通して、時代や地域を超えた美術のつながりを楽しめる。",
+      "visit_note": "日時指定予約制。展示によって料金が異なり、月曜や展示替え期間等は休館する。屋外の公開歩道で測定し、訪問時は公式案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "アーティゾン美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%BE%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "アーティゾン美術館",
+        "caption": "アーティゾン美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "日本橋高島屋S.C. 本館",
+      "category": "商業史・歴史建築",
+      "address": "東京都中央区日本橋2-4-1",
+      "latitude": 35.680754,
+      "longitude": 139.77349,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400510",
+      "source_url": "https://www.takashimaya.co.jp/nihombashi/departmentstore/access/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "昭和初期の百貨店建築の面影を伝える日本橋の商業施設。重厚な外観や館内の意匠から、近代の都市と買い物文化の歩みを感じられる。日本橋の街歩きにもつながる。",
+      "visit_note": "本館の施設代表点。公開歩道や一般客向け通路から測定し、混雑時は無理に立ち止まらない。営業時間や休業日は公式案内で確認する。"
+    }
+  ],
+  "guide": {
+    "place_name": "東京",
+    "region": "東京都千代田区・中央区",
+    "edition": "山手線駅周辺ガイド Vol.16・JY01／2026年12月",
+    "subtitle": "赤レンガ駅舎から丸の内の名建築と八重洲・日本橋の街へ。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY01 東京駅から丸の内の近代建築、美術館、皇居外苑の水辺と八重洲・日本橋の都市文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 16,
+    "station_code": "JY01",
+    "station_name": "東京"
+  }
+}
