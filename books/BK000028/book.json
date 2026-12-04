@@ -1,0 +1,354 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000028",
+  "title": "目黒駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "目黒駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都品川区上大崎2丁目",
+      "latitude": 35.6340208,
+      "longitude": 139.7156805,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C900",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1552",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1885年3月16日に開業。山手線と東急目黒線、地下鉄が接続し、品川区に位置しながら目黒の街への玄関口となっている。西側の坂を下れば目黒川、東側には白金台の美術館や緑地が広がる。",
+      "visit_note": "駅の代表点。改札外の公開通路または歩道から測定する。鉄道敷地や車道には入らず、通行を妨げない。",
+      "wikipedia": [
+        {
+          "title": "目黒駅",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "目黒駅",
+        "caption": "目黒駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "大圓寺（行人坂）",
+      "category": "寺院・江戸史",
+      "address": "東京都目黒区下目黒1-8-5",
+      "latitude": 35.6327,
+      "longitude": 139.7137,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99211/",
+      "source_url": "https://meguro-daienji.com/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "急な行人坂の途中にある天台宗の寺院。境内には石造の五百羅漢や大黒天などが祀られ、江戸時代の信仰と災害の記憶を今に伝える。行人坂の地形とともに目黒の歴史を感じたい。",
+      "visit_note": "冬季7時〜17時、夏季（6〜9月）7時〜18時。寺院代表点。スタンプ操作は境内ではなく公開歩道の安全な場所で行う。坂が急で車両通行もあるため、足元と交通に注意する。",
+      "wikipedia": [
+        {
+          "title": "大円寺 (目黒区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%86%E5%AF%BA_(%E7%9B%AE%E9%BB%92%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大円寺 (目黒区)",
+        "caption": "大圓寺（行人坂）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "太鼓橋（目黒川）",
+      "category": "橋・江戸の景観",
+      "address": "東京都目黒区下目黒1・2丁目",
+      "latitude": 35.63228,
+      "longitude": 139.712259,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://djq.jp/bridge_liblary/river_meguro/tokyo_bridge_meguro028_taiko.php",
+      "source_url": "https://www.city.meguro.tokyo.jp/bunkasports/areanavi/sanpo/index.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "行人坂の麓にある目黒川の橋。かつての石造アーチ橋は浮世絵にも描かれた。現在の橋から川沿いの景観を眺め、昔の坂道と川の風景を想像してみよう。近隣の雅叙園・百段階段は休業中のため今回のスタンプ対象外。",
+      "visit_note": "橋の代表座標。公開歩道の安全な場所から測定し、車道・欄干の外・河川敷の立入禁止区域には出ない。雅叙園の最新状況は https://www.hilton.com/ja/hotels/tyoolol-gajoen-tokyo/ で確認する。"
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "目黒新橋",
+      "category": "橋・川沿い散策",
+      "address": "東京都目黒区目黒1・2丁目、下目黒1・2丁目",
+      "latitude": 35.633802,
+      "longitude": 139.710843,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.djq.jp/bridge_liblary/river_meguro/tokyo_bridge_meguro027_meguroshin.php",
+      "source_url": "https://www.city.meguro.tokyo.jp/bunkasports/areanavi/sanpo/index.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "目黒通りが目黒川を渡る橋。駅から続く権之助坂を下ると、川沿いの桜並木や住宅、商店が見える。橋からは川と街の高さの違いを実感できる。",
+      "visit_note": "橋の代表点。公共歩道の安全な場所で測定し、横断歩道・車道で立ち止まらない。桜の季節など混雑時は現地の誘導に従う。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "大鳥神社",
+      "category": "神社・地域文化",
+      "address": "東京都目黒区下目黒3-1-2",
+      "latitude": 35.632158,
+      "longitude": 139.7080921,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W3%2CJ%2CNA",
+      "source_url": "https://www.ootorijinja.or.jp/access/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "目黒通りと山手通りが交わる場所に鎮座する古社。地域の氏神として親しまれ、11月の酉の市でも知られる。近代的な街並みの中に受け継がれた信仰の歴史に触れたい。",
+      "visit_note": "施設代表点。スタンプ操作は公開歩道で行い、参拝者の列・車道を避ける。祭礼や年始の混雑に注意し、公式案内に従う。",
+      "wikipedia": [
+        {
+          "title": "大鳥神社 (目黒区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E7%A5%9E%E7%A4%BE_(%E7%9B%AE%E9%BB%92%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大鳥神社 (目黒区)",
+        "caption": "大鳥神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "目黒寄生虫館",
+      "category": "博物館・生命科学",
+      "address": "東京都目黒区下目黒4-1-1",
+      "latitude": 35.6317143,
+      "longitude": 139.706686,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3WY%2CJ%2C67",
+      "source_url": "https://www.kiseichu.org/information",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1953年に開館した寄生虫学の研究博物館。標本や解説を通じて寄生虫の多様性や宿主との関係を学べる。生き物の関係と人間の健康について考えるきっかけになる。",
+      "visit_note": "通常10時〜17時、月・火曜休館（祝日の場合は開館し直近の平日休館）、年末年始休館。入館無料。6名以上のグループ見学は事前連絡。屋外の公開歩道から測定し、館内の見学マナーを守る。",
+      "wikipedia": [
+        {
+          "title": "目黒寄生虫館",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "目黒寄生虫館",
+        "caption": "目黒寄生虫館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "目黒区美術館",
+      "category": "美術館・近現代美術",
+      "address": "東京都目黒区目黒2-4-36",
+      "latitude": 35.6346,
+      "longitude": 139.7078,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99211/",
+      "source_url": "https://mmat.jp/information/index.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "目黒区民センター内にある美術館。日本の近現代美術を中心に企画展や体験型の活動を行い、地域に芸術を身近にする場を提供している。目黒川沿いの散策と合わせて楽しめる。",
+      "visit_note": "通常10時〜18時、入館17時30分まで。月曜（祝休日の翌日）、12月28日〜1月4日、展示替期間等は休館。観覧料は展覧会ごとに異なる。施設代表点の近くの公開通路で測定する。",
+      "wikipedia": [
+        {
+          "title": "目黒区美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%8C%BA%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "目黒区美術館",
+        "caption": "目黒区美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "東京都庭園美術館",
+      "category": "美術館・歴史建築",
+      "address": "東京都港区白金台5-21-9",
+      "latitude": 35.636847,
+      "longitude": 139.719403,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1405051",
+      "source_url": "https://www.teien-art-museum.ne.jp/visit/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "旧朝香宮邸を活用した美術館。1930年代のアール・デコ様式の建築と、日本庭園・芝庭などの緑が見どころ。建物そのものと展示作品の関係を楽しみたい。",
+      "visit_note": "施設代表点で正門の実測位置ではない。展覧会・庭園の利用には料金が必要な場合がある。月曜（祝日の場合翌日）・年末年始休館。10〜3月は日本庭園の一部園路が16時30分まで。開館時間・公開範囲を公式案内で確認し、閉鎖区域へ入らない。",
+      "wikipedia": [
+        {
+          "title": "東京都庭園美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%AD%E5%9C%92%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京都庭園美術館",
+        "caption": "東京都庭園美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "国立科学博物館附属自然教育園",
+      "category": "自然・生態学",
+      "address": "東京都港区白金台5-21-5",
+      "latitude": 35.6385281,
+      "longitude": 139.7195883,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S434%2CJ%2CUAKF0",
+      "source_url": "https://ins.kahaku.go.jp/riyou/nyuen.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "都心に残る約20ヘクタールの森林緑地。雑木林や湿地、池を歩きながら四季の動植物を観察できる。かつての屋敷跡を伝える土塁も残り、自然と歴史を同時に学べる。",
+      "visit_note": "園内代表点で正門ではない。入園料一般・大学生320円（現金のみ）、高校生以下・65歳以上は無料。9〜4月9時〜16時30分、5〜8月9時〜17時、最終入園16時。月曜等・12月28日〜1月4日休園。公開園路から取得できなければ見送る。植物保護区域・柵内には絶対に入らない。",
+      "wikipedia": [
+        {
+          "title": "国立科学博物館附属自然教育園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%99%84%E5%B1%9E%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "国立科学博物館附属自然教育園",
+        "caption": "国立科学博物館附属自然教育園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "五百羅漢寺",
+      "category": "寺院・仏像文化",
+      "address": "東京都目黒区下目黒3-20-11",
+      "latitude": 35.6289,
+      "longitude": 139.7093,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99211/",
+      "source_url": "https://rakan.or.jp/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "江戸時代に制作された多数の羅漢像で知られる寺院。1908年に目黒へ移転し、仏像文化と地域の歴史を伝える。近隣の目黒不動尊も江戸の信仰を知る重要な寺院である。",
+      "visit_note": "通常9時〜17時（拝観受付16時30分まで）、大人500円・学生等の割引あり。施設代表点。スタンプ操作は境内でなく公開歩道から行い、拝観者の妨げにならないようにする。目黒不動尊は参拝以外の境内利用を控える旨の案内があるためスタンプ対象外（https://megurofudo.love/keidaizu/）。",
+      "wikipedia": [
+        {
+          "title": "五百羅漢寺",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%99%BE%E7%BE%85%E6%BC%A2%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "五百羅漢寺",
+        "caption": "五百羅漢寺のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "目黒",
+    "region": "東京都品川区・目黒区・港区",
+    "edition": "山手線駅周辺ガイド Vol.22・JY22／2026年12月",
+    "subtitle": "坂道と川の歴史から、白金台の芸術と自然へ。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY22 目黒駅から行人坂と目黒川、江戸の寺社、近現代美術と白金台の自然を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 22,
+    "station_code": "JY22",
+    "station_name": "目黒"
+  }
+}
