@@ -1,0 +1,306 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000027",
+  "title": "大崎駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "大崎駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都品川区大崎1-21-4",
+      "latitude": 35.619945,
+      "longitude": 139.728245,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://postcode.teraren.com/stations/6857",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=319",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1901年2月25日開業。山手線、埼京線、湘南新宿ラインなどが乗り入れ、りんかい線ともつながる。製造業の街からオフィス街へと変化した大崎の姿を駅前の高層建築や歩行者デッキから感じられる。",
+      "visit_note": "駅代表点。改札外の公開通路や歩道で測定し、ホーム、線路、車道には入らない。",
+      "wikipedia": [
+        {
+          "title": "大崎駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大崎駅",
+        "caption": "大崎駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "O美術館",
+      "category": "美術館・地域芸術",
+      "address": "東京都品川区大崎1-6-2 大崎ニューシティ2号館2階",
+      "latitude": 35.62074,
+      "longitude": 139.7293,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/103043/%EF%BD%8F%E7%BE%8E%E8%A1%93%E9%A4%A8",
+      "source_url": "https://www.shinagawa-culture.or.jp/o-art/facility/guide.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "1987年開館の美術館。大崎の頭文字と山手線の輪に由来する名称を持ち、絵画、彫刻、写真など、地元作家を含む多様な作品発表の場として使われている。",
+      "visit_note": "通常10時〜18時30分、入館18時まで。木曜・年末年始（12月29日〜1月3日）休館。展示ごとの時間・料金を確認する。屋外の公開通路で測定し、入館は必須ではない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "ゲートシティ大崎",
+      "category": "都市建築・庭園",
+      "address": "東京都品川区大崎1-11-1",
+      "latitude": 35.618848,
+      "longitude": 139.731382,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=00004-13118900001",
+      "source_url": "https://www.gatecity.jp/about/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "大崎駅南改札とつながる複合施設。吹き抜けのアトリウム、地下のサンクンガーデン、季節の植栽が楽しめる屋外庭園など、働く街の中で緑と水を身近に感じられる。",
+      "visit_note": "施設代表点。屋外の公開通路や広場で測定する。営業時間やイベントの利用制限を確認し、地下でGPSが不安定な場合は屋外に移動する。",
+      "wikipedia": [
+        {
+          "title": "ゲートシティ大崎",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%B7%E3%83%86%E3%82%A3%E5%A4%A7%E5%B4%8E",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "ゲートシティ大崎",
+        "caption": "ゲートシティ大崎のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "居木神社",
+      "category": "神社・地域史",
+      "address": "東京都品川区大崎3-8-20",
+      "latitude": 35.61988693,
+      "longitude": 139.7249924,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://osanpo.yokohama/location.php?L_ID=5079&O_ID=0",
+      "source_url": "https://irugijinjya.jp/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "大崎の鎮守として親しまれる神社。創建年代は明らかでないが、かつて居木橋付近に鎮座していたと伝わる。境内の緑と周囲の高層ビルとの対照から、街の歴史を感じたい。",
+      "visit_note": "公開参道や境内で測定する。社務所受付は9時〜17時。参拝者の動線を妨げず、祭事や閉鎖時の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "居木神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%85%E6%9C%A8%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "居木神社",
+        "caption": "居木神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "貴船神社",
+      "category": "神社・水の信仰",
+      "address": "東京都品川区西品川3-16-31",
+      "latitude": 35.6153631,
+      "longitude": 139.7263614,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2CQ7XH0",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/kifunejinja/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "709年創建と伝わる西品川の神社。水をつかさどる神への信仰を受け継ぎ、境内には江戸時代の文政11年銘の道標が残る。大崎の昔の地名や道の歴史に触れられる。",
+      "visit_note": "公開参道や境内から測定する。参拝者の通行を妨げず、石碑に登ったり触れたりしない。祭礼時の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "貴船神社 (品川区)",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B2%B4%E8%88%B9%E7%A5%9E%E7%A4%BE_(%E5%93%81%E5%B7%9D%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "貴船神社 (品川区)",
+        "caption": "貴船神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "居木橋（目黒川）",
+      "category": "橋・水辺",
+      "address": "東京都品川区大崎1丁目〜北品川4・5丁目",
+      "latitude": 35.618087,
+      "longitude": 139.734285,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.djq.jp/bridge_liblary/river_meguro/tokyo_bridge_meguro044_inoki.php",
+      "source_url": "https://irugijinjya.jp/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "目黒川を渡る山手通りの橋。居木神社の旧鎮座地とされる周辺の地名を伝える。川面や河岸の建物を眺め、かつての村から現在の都市への変化に思いを巡らせたい。",
+      "visit_note": "橋の代表点。車道や欄干外には出ず、公開歩道の安全な場所から測定する。通行量が多い場合は取得を見送る。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "小関橋公園",
+      "category": "公園・都市再開発",
+      "address": "東京都品川区北品川5-7-18",
+      "latitude": 35.62098,
+      "longitude": 139.73104,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/20467/%E5%B0%8F%E9%96%A2%E6%A9%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://shinagawa-pocket.city-hc.jp/nursery/detail/P078",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "目黒川沿いの再開発地区への入口に整備された公園。ボトルツリーやオリーブの木を目印に、川と高層建築が隣り合う大崎の新しい街並みを眺められる。",
+      "visit_note": "公開された公園部分から測定する。植栽、川沿いの柵の外、立入禁止区域に入らない。イベント時は混雑や通行規制に注意する。"
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "品川区立大崎図書館",
+      "category": "図書館・地域文化",
+      "address": "東京都品川区北品川5-2-1",
+      "latitude": 35.62338,
+      "longitude": 139.73158,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/104044/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%A4%A7%E5%B4%8E%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+      "source_url": "https://magazine.metro.tokyo.lg.jp/Libraries/view/109",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "2018年に北品川へ移転した区立図書館。読書や調べ物を通じて地域の歴史や文化を深く知ることができる。大崎の街歩きと本を結ぶ公共施設として訪ねたい。",
+      "visit_note": "通常9時〜20時、日曜・祝日は19時まで。第2木曜・特別整理期間・年末年始休館。屋外の公開歩道で測定し、静かな閲覧環境と利用者のプライバシーを尊重する。分館とは別施設。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "大崎光の滝公園",
+      "category": "公園・鉄道風景",
+      "address": "東京都品川区大崎1-1-2",
+      "latitude": 35.62384,
+      "longitude": 139.72563,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/16857/%E5%85%89%E3%81%AE%E6%BB%9D%E5%85%AC%E5%9C%92",
+      "source_url": "https://shinagawa-pocket.city-hc.jp/nursery/detail/P049",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "目黒川沿いの公園。噴水や石畳の広場、川を行き交う船や鉄道の風景が見どころ。川沿いでは季節の桜も楽しめる。2026年12月4日〜2027年1月31日には目黒川沿道等で冬のイルミネーションが開催予定（17〜22時、https://www.minna-no-illumi.com/about）。",
+      "visit_note": "公開園路から測定し、噴水・線路・河岸の柵内には入らない。夜間は明るい歩道を利用し、催事や点灯状況は公式案内を確認する。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "御殿山庭園",
+      "category": "庭園・自然",
+      "address": "東京都品川区北品川4-7-35",
+      "latitude": 35.62084,
+      "longitude": 139.737048,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t828",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/gotenyama-garden/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "御殿山は江戸時代から桜の名所として知られる。現代の複合施設内に整えられた庭園では池や滝、季節の樹木が都市の景観と調和する。高層建築と緑の対比を眺めながら散策したい。",
+      "visit_note": "入場無料。開園時間は施設案内を確認する（資料間に開始時刻の差があるため現地掲示を優先）。庭園の公開園路で測定し、池・斜面・閉鎖区域に入らない。"
+    }
+  ],
+  "guide": {
+    "place_name": "大崎",
+    "region": "東京都品川区",
+    "edition": "山手線駅周辺ガイド Vol.21・JY24／2026年12月",
+    "subtitle": "ものづくりの街の記憶と、目黒川・現代建築・地域文化を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY24 大崎駅から駅前の美術館、地域の寺社、目黒川の水辺と御殿山の緑を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 21,
+    "station_code": "JY24",
+    "station_name": "大崎"
+  }
+}
