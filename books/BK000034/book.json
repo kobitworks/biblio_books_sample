@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000034",
+  "title": "新大久保駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "新大久保駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都新宿区百人町1丁目",
+      "latitude": 35.7009771,
+      "longitude": 139.7002507,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CH00",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=857",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1914年に開業した山手線の駅。大久保通りに面する改札の周辺には、世界各地の料理や食材を扱う店が集まる。街の文化が交差する入口として、散策を始めよう。",
+      "visit_note": "駅の代表点。混雑する改札前では立ち止まらず、改札外の安全な公開歩道で取得する。",
+      "wikipedia": [
+        {
+          "title": "新大久保駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新大久保駅",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "皆中稲荷神社",
+      "category": "神社・地域史",
+      "address": "東京都新宿区百人町1-11-16",
+      "latitude": 35.7010258,
+      "longitude": 139.6994371,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCAQC%2CJ%2CLRN3V0",
+      "source_url": "https://www.kaichuinari-jinja.or.jp/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "江戸時代の鉄炮組にまつわる伝承が残る神社。的中を願う人々が訪れ、百人町の歴史を今に伝えている。鳥居の周辺から街の成り立ちを想像してみよう。",
+      "visit_note": "参拝者を優先し、外の公開歩道で安全に取得する。祭事・混雑時は無理に近づかない。",
+      "wikipedia": [
+        {
+          "title": "皆中稲荷神社",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9A%86%E4%B8%AD%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "皆中稲荷神社",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "大久保駅（JR）",
+      "category": "交通・街並み",
+      "address": "東京都新宿区百人町1丁目",
+      "latitude": 35.700456,
+      "longitude": 139.6975349,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CD20",
+      "source_url": "https://www.jreast.co.jp/estation/stations/316.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "中央・総武線各駅停車が利用できる駅。新大久保駅とは異なる路線の玄関口で、西側の商店や住宅地へと街の表情が変わっていく。",
+      "visit_note": "駅代表点。改札外の公開歩道で取得。車道やホームに入らない。",
+      "wikipedia": [
+        {
+          "title": "大久保駅 (東京都)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B9%85%E4%BF%9D%E9%A7%85_(%E6%9D%B1%E4%BA%AC%E9%83%BD)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大久保駅 (東京都)",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "全龍寺",
+      "category": "寺院・地域の歴史",
+      "address": "東京都新宿区大久保1-16-15",
+      "latitude": 35.7007365,
+      "longitude": 139.7027186,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://toku-p.earth-car.com/parking-search/35.7007365-139.7027186-16/%E5%85%A8%E9%BE%8D%E5%AF%BA",
+      "source_url": "https://tesshow.jp/shinjuku/temple_index.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "大久保にある曹洞宗系の寺院。商業地のすぐそばに信仰の場が残っており、多様な時代が重なる街の姿を知る手がかりとなる。",
+      "visit_note": "寺院の代表点。門前の公共歩道から取得し、墓地・境内の非公開部分には入らない。",
+      "wikipedia": [
+        {
+          "title": "全龍寺",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E9%BE%8D%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "全龍寺",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "小泉八雲記念公園",
+      "category": "文学・公園",
+      "address": "東京都新宿区大久保1-7",
+      "latitude": 35.7,
+      "longitude": 139.705,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://poiexplorer.com/asia/japan/tokyo-metropolis/shinjuku/arakicho/recreation",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/midori01_002040.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "『怪談』で知られる小泉八雲（ラフカディオ・ハーン）を記念する公園。ギリシャを思わせる白い柱や胸像、生涯を紹介する碑から、異なる文化を結んだ作家の足跡をたどれる。",
+      "visit_note": "座標は小数第3位までの概略代表点。4〜9月は8〜18時、10〜3月は8〜17時が通常の開園時間。公開園路や歩道で操作し、閉門時やGPS誤差が大きい場合は見送る。",
+      "wikipedia": [
+        {
+          "title": "小泉八雲記念公園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E5%85%AB%E9%9B%B2%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "小泉八雲記念公園",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "高麗博物館",
+      "category": "博物館・日韓交流",
+      "address": "東京都新宿区大久保1-12-1 第2韓国広場ビル7階",
+      "latitude": 35.6984988,
+      "longitude": 139.7037031,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3WY%2CJ%2C0L",
+      "source_url": "https://kouraihakubutsukan.org/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "日本と朝鮮半島の歴史的な交流を紹介する博物館。企画展示などを通じて、現代の新大久保の多文化的な街並みをより長い時間軸から考えることができる。",
+      "visit_note": "建物代表点。外の公開歩道で取得できる想定で入館は任意。開館日・観覧料は公式サイトを確認する。",
+      "wikipedia": [
+        {
+          "title": "高麗博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%BA%97%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "高麗博物館",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "稲荷鬼王神社",
+      "category": "神社・祭礼",
+      "address": "東京都新宿区歌舞伎町2-17-5",
+      "latitude": 35.6978898,
+      "longitude": 139.7053491,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2CSZEG0",
+      "source_url": "https://www.kiou-jinja.or.jp/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "東新宿に近い神社。独特の社名と地域の祭礼が、繁華街に息づく信仰の歴史を伝えている。境内の案内を通じて地域の文化を学べる。",
+      "visit_note": "参拝者の邪魔にならない公開歩道から取得。祭礼や工事など現地の案内を優先する。",
+      "wikipedia": [
+        {
+          "title": "稲荷鬼王神社",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E8%8D%B7%E9%AC%BC%E7%8E%8B%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "稲荷鬼王神社",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "大久保図書館",
+      "category": "図書館・地域文化",
+      "address": "東京都新宿区大久保2-12-7",
+      "latitude": 35.7014395,
+      "longitude": 139.7067895,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3AC%2CJ%2C8E0",
+      "source_url": "https://www.library.shinjuku.tokyo.jp/facility/okubo/index.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "区立の公共図書館。地域の日常を支える読書の拠点であり、観光のにぎわいとは異なる大久保の生活文化を感じられる。",
+      "visit_note": "建物代表点。公開歩道で取得し、入館・貸出利用は不要。開館カレンダーを確認し、館内では静かに過ごす。",
+      "wikipedia": [
+        {
+          "title": "新宿区立図書館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新宿区立図書館",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "戸山公園（大久保地区）",
+      "category": "公園・都市の自然",
+      "address": "東京都新宿区大久保3丁目",
+      "latitude": 35.7074576,
+      "longitude": 139.7049774,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC34A%2CJ%2CTU",
+      "source_url": "https://www.tokyo-park.or.jp/park/toyama/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "大久保地区と箱根山地区に分かれる都立公園のうち、新大久保から歩いて訪ねやすい大久保地区。広場や緑のある園路で、にぎやかな商店街から離れてひと息つける。",
+      "visit_note": "大久保地区の代表点。入園無料、公開園路で取得する。閉鎖区画・植栽・スポーツ利用区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "戸山公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "戸山公園",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "大久保公園",
+      "category": "公園・地域の交流",
+      "address": "東京都新宿区歌舞伎町2-43",
+      "latitude": 35.69741,
+      "longitude": 139.70133,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15506/%E5%A4%A7%E4%B9%85%E4%BF%9D%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/midori02_000105.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "歌舞伎町の北側にある区立公園。スポーツや催しなどに利用され、都心の限られた屋外空間の活用を知ることができる。",
+      "visit_note": "公園代表点。昼間の公開歩道から取得する。催事や利用制限がある場合は現地の案内に従い、混雑や夜間の無理な訪問は避ける。",
+      "wikipedia": [
+        {
+          "title": "大久保公園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B9%85%E4%BF%9D%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大久保公園",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "新大久保",
+    "region": "東京都新宿区",
+    "edition": "山手線駅周辺ガイド Vol.28・JY16／2026年12月",
+    "subtitle": "多文化の街、百人町の歴史と文学の足跡を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY16 新大久保駅から百人町の神社、文学ゆかりの公園、日韓交流の博物館、図書館、都市の緑を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 28,
+    "station_code": "JY16",
+    "station_name": "新大久保"
+  }
+}
