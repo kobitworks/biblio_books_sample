@@ -1,0 +1,330 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000030",
+  "title": "渋谷駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "渋谷駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都渋谷区道玄坂1丁目",
+      "latitude": 35.658082,
+      "longitude": 139.701724,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://postcode.teraren.com/stations/6862",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=808",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1885年3月1日開業。山手線・埼京線・湘南新宿ラインのほか私鉄や地下鉄が集まる。複数の階層を結ぶ通路と周囲の高層建築から、谷地形の上に発展した交通の街の姿を感じられる。",
+      "visit_note": "駅代表点。改札外の公開通路または屋外の安全な歩道から測定する。改良工事による動線変更が続くためJRの構内図・現地誘導に従い、工事区画、ホーム、車道に入らない。",
+      "wikipedia": [
+        {
+          "title": "渋谷駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "渋谷駅",
+        "caption": "渋谷駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "忠犬ハチ公像・スクランブル交差点",
+      "category": "モニュメント・街の文化",
+      "address": "東京都渋谷区道玄坂2-1（渋谷駅前）",
+      "latitude": 35.659084,
+      "longitude": 139.70106,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-pn0001510",
+      "source_url": "https://www.gotokyo.org/jp/kanko/shibuya/spot/p_0050.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "飼い主を待ち続けた秋田犬ハチの姿を伝える駅前の銅像。1934年に最初の像が建てられ、戦後に再建された。近くのスクランブル交差点とともに、渋谷を象徴する風景となっている。",
+      "visit_note": "ハチ公像の代表点。像の周囲や交差点が混雑する場合は安全な公開歩道へ移動する。横断歩道内で立ち止まらず、行列・誘導員の指示・工事規制に従う。像の写真は収録しない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "渋谷ヒカリエ",
+      "category": "都市建築・舞台芸術",
+      "address": "東京都渋谷区渋谷2-21-1",
+      "latitude": 35.6590186,
+      "longitude": 139.7035659,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCQQA%2CJ%2C8E0",
+      "source_url": "https://www.hikarie.jp/access/index.php",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "駅東側に建つ高層複合施設。商業施設のほか劇場や展示スペースを備え、ファッションと舞台芸術が交わる。駅を結ぶデッキと周辺の地形にも注目したい。",
+      "visit_note": "建物の代表点。屋外の公開歩道や通路で測定し、店舗や劇場への入場は不要。地下や建物内ではGPS精度が下がる場合がある。営業日や公演情報は公式案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "渋谷ヒカリエ",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%83%92%E3%82%AB%E3%83%AA%E3%82%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "渋谷ヒカリエ",
+        "caption": "渋谷ヒカリエのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "渋谷ストリーム",
+      "category": "水辺・都市再開発",
+      "address": "東京都渋谷区渋谷3-21-3",
+      "latitude": 35.657296,
+      "longitude": 139.702883,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=00004-13118930261",
+      "source_url": "https://shibuyastream.jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "旧東横線渋谷駅周辺の再開発で生まれた複合施設。渋谷川沿いの広場と遊歩道を通じて、鉄道の跡地と水辺が新しい街の空間へ変わった様子を楽しめる。冬季の光の展示は2026年11月10日〜2027年2月14日予定（https://shibuyastream.jp/）。",
+      "visit_note": "公開広場や屋外歩道から測定する。展示・イベントで混雑しているときは無理に立ち止まらない。河岸の柵外、業務区域や車両通路には入らない。",
+      "wikipedia": [
+        {
+          "title": "渋谷ストリーム",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%A0",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "渋谷ストリーム",
+        "caption": "渋谷ストリームのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "MIYASHITA PARK（宮下公園）",
+      "category": "公園・現代建築",
+      "address": "東京都渋谷区神宮前6-20-10（複合施設）",
+      "latitude": 35.663338,
+      "longitude": 139.701824,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-pn0001507",
+      "source_url": "https://www.seibu-la.co.jp/park/miyashita-park/about/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "旧宮下公園の土地を立体的に活用し、公園と商業施設などを一体化した複合空間。屋上の緑やスポーツ施設は、限られた都心の土地を使う都市設計の一例である。",
+      "visit_note": "複合施設の代表点。公園所在地は渋谷1-26-5。屋上公園は通常8〜23時、12月29日〜1月3日休園。地上の公開歩道からの取得を優先し、スポーツ施設内や閉鎖区域へ入らない。",
+      "wikipedia": [
+        {
+          "title": "MIYASHITA PARK",
+          "url": "https://ja.wikipedia.org/wiki/MIYASHITA_PARK",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "MIYASHITA PARK",
+        "caption": "MIYASHITA PARK（宮下公園）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "渋谷PARCO",
+      "category": "芸術・商業文化",
+      "address": "東京都渋谷区宇田川町15-1",
+      "latitude": 35.661989,
+      "longitude": 139.698784,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-nt00001",
+      "source_url": "https://shibuya.parco.jp/info/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "ファッション、ゲーム、アート、舞台芸術などの文化が集まる商業施設。ギャラリーや劇場を通じて、渋谷が新しい表現を発信してきた街であることを感じられる。",
+      "visit_note": "施設代表点。公開歩道から安全に測定し、購入や入館は不要。店舗・展示・劇場ごとの営業時間と入場条件は公式案内を確認する。車路、入場待ちの列を避ける。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "金王八幡宮",
+      "category": "神社・中世史",
+      "address": "東京都渋谷区渋谷3-5-12",
+      "latitude": 35.6575916,
+      "longitude": 139.7062464,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2CWJ1K0",
+      "source_url": "https://www.konno-hachimangu.jp/yuisho.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "1092年の鎮座と伝えられる神社。中世の渋谷氏にゆかりがあり、金王丸にまつわる伝承や金王桜でも知られる。ビル街に残る緑と社殿を通じ、渋谷の長い歴史に触れたい。",
+      "visit_note": "神社代表点。スタンプ操作は境内外の公共歩道で行い、参拝者の通行を妨げない。祭事の際は現地の案内に従う。安全な場所で取得できなければ見送る。",
+      "wikipedia": [
+        {
+          "title": "金王八幡宮",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%8E%8B%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "金王八幡宮",
+        "caption": "金王八幡宮のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "渋谷区文化総合センター大和田",
+      "category": "文化施設・天文学",
+      "address": "東京都渋谷区桜丘町23-21",
+      "latitude": 35.6554334,
+      "longitude": 139.699858,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3AH%2CJ%2CSK0",
+      "source_url": "https://shibu-cul.jp/access",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "ホールやプラネタリウムを備える区の文化拠点。コスモプラネタリウム渋谷では星空解説やテーマ別の投影を楽しめる。駅南側の桜丘の坂道と文化施設をあわせて訪ねたい。",
+      "visit_note": "施設代表点。屋外の公開歩道から測定する。プラネタリウムの観覧は有料で、投影ごとの予約・残席・休館日を https://shibu-cul.jp/planetarium で確認する。施設利用は取得条件ではない。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "渋谷区立松濤美術館",
+      "category": "美術館・建築",
+      "address": "東京都渋谷区松濤2-14-14",
+      "latitude": 35.6586857,
+      "longitude": 139.6917817,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W5%2CJ%2CP5",
+      "source_url": "https://shoto-museum.jp/aboutthemuseum/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1981年開館。建築家白井晟一の設計による石材の外壁と中央の吹き抜けが印象的な美術館。展示作品だけでなく、光の取り入れ方や空間そのものも楽しめる。",
+      "visit_note": "施設代表点。渋谷駅から徒歩15分程度。展示ごとの開館日・観覧料を確認する。スタンプ操作は公開歩道から行い、住宅地の通行や鑑賞者の妨げにならないようにする。",
+      "wikipedia": [
+        {
+          "title": "渋谷区立松濤美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%AB%8B%E6%9D%BE%E6%BF%A4%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "渋谷区立松濤美術館",
+        "caption": "渋谷区立松濤美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "鍋島松濤公園",
+      "category": "公園・茶園の歴史",
+      "address": "東京都渋谷区松濤2-10-7",
+      "latitude": 35.659716,
+      "longitude": 139.691207,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02300-0002681",
+      "source_url": "https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/park_nabesima.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "鍋島家が明治期に開いた茶園にゆかりのある公園。湧水を生かした池や水車、樹木が住宅街の中に落ち着いた風景をつくる。松濤の地名の由来にも触れられる。",
+      "visit_note": "公園代表点。公開園路で測定し、池や植栽の内部、住宅敷地に入らない。遊具利用者や子どものプライバシーに配慮し、撮影や通行の妨げになる操作は避ける。"
+    }
+  ],
+  "guide": {
+    "place_name": "渋谷",
+    "region": "東京都渋谷区",
+    "edition": "山手線駅周辺ガイド Vol.24・JY20／2026年12月",
+    "subtitle": "交通の街から水辺と芸術、中世の記憶を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY20 渋谷駅からハチ公、都市再開発、水辺と公園、舞台・美術・天文学、金王八幡宮の歴史を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 24,
+    "station_code": "JY20",
+    "station_name": "渋谷"
+  }
+}
