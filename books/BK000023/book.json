@@ -1,0 +1,354 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000023",
+  "title": "有楽町駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "有楽町駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都千代田区有楽町2丁目",
+      "latitude": 35.6749067,
+      "longitude": 139.7630824,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CU00",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1617",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1910年6月25日開業の山手線・京浜東北線の駅。高架下の商店や飲食店、駅前の商業施設が、交通の結節点として発展した街の姿を伝える。日比谷と銀座の散策をここから始めよう。",
+      "visit_note": "駅の代表点を使用。改札外の公開通路や歩道で測定し、鉄道敷地・車道には立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "有楽町駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A5%BD%E7%94%BA%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "有楽町駅",
+        "caption": "有楽町駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "東京交通会館",
+      "category": "商業・地域文化",
+      "address": "東京都千代田区有楽町2-10-1",
+      "latitude": 35.674923,
+      "longitude": 139.764407,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=20794-13",
+      "source_url": "https://www.gotokyo.org/jp/spot/732/index.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "全国各地のアンテナショップや展示スペースが集まる駅前の複合施設。地方の食や物産に触れられるほか、3階には緑のある屋上庭園が設けられている。東京にいながら各地の文化を知ることができる。",
+      "visit_note": "同館内店舗の地図代表点であり、店舗入店や購入は不要。屋外の公開歩道で測定する。屋上庭園の石のテラスは管理上の都合で閉鎖中のため、公開範囲を公式サイトで確認する。",
+      "wikipedia": [
+        {
+          "title": "東京交通会館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E4%BA%A4%E9%80%9A%E4%BC%9A%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京交通会館",
+        "caption": "東京交通会館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "日比谷ゴジラスクエア",
+      "category": "映画・モニュメント",
+      "address": "東京都千代田区有楽町1-2-2",
+      "latitude": 35.6736,
+      "longitude": 139.7602,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99202/",
+      "source_url": "https://www.toho.co.jp/our-moments/2026/09/2.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "日比谷シャンテ前に立つゴジラ像は、2016年公開の映画『シン・ゴジラ』をモチーフにしている。映画館や劇場が集まる日比谷の文化を象徴する広場で、街と映画との関わりを感じたい。",
+      "visit_note": "広場の代表点。車道・駐車場の出入口を避け、通行可能な広場で安全に測定する。像の台座に登らない。キャラクター像の写真は本書には収録しない。"
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "東京ミッドタウン日比谷",
+      "category": "都市建築・映画文化",
+      "address": "東京都千代田区有楽町1-1-2",
+      "latitude": 35.673754,
+      "longitude": 139.759151,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-ni0000322",
+      "source_url": "https://www.hibiya.tokyo-midtown.com/jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "劇場街の中にある複合施設。映画館、ショップ、飲食店、広場が集まり、街と建物の中を歩いて楽しめる。6階のパークビューガーデンからは日比谷公園方面の眺望も楽しめる。",
+      "visit_note": "屋外の公開広場・歩道で測定する。地下や建物内ではGPS精度が低下する場合がある。営業時間や公開範囲は公式案内に従う。",
+      "wikipedia": [
+        {
+          "title": "東京ミッドタウン日比谷",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%83%E3%83%89%E3%82%BF%E3%82%A6%E3%83%B3%E6%97%A5%E6%AF%94%E8%B0%B7",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京ミッドタウン日比谷",
+        "caption": "東京ミッドタウン日比谷のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "日生劇場",
+      "category": "舞台芸術・近代建築",
+      "address": "東京都千代田区有楽町1-1-1",
+      "latitude": 35.6731528,
+      "longitude": 139.758425,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%9F%E5%8A%87%E5%A0%B4",
+      "source_url": "https://www.nissaytheatre.or.jp/theater/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "1963年開場、村野藤吾設計の日本生命日比谷ビル内にある劇場。石材を用いた外装と、曲面や貝殻で装飾された客席の対比が見どころ。オペラや演劇などの舞台芸術を支えてきた。",
+      "visit_note": "施設代表点。公演観覧には原則チケットが必要。入口外の安全な公開歩道で測定し、劇場利用者の動線を妨げない。",
+      "wikipedia": [
+        {
+          "title": "日生劇場",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%9F%E5%8A%87%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "日生劇場",
+        "caption": "日生劇場のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "日比谷公園",
+      "category": "公園・歴史",
+      "address": "東京都千代田区日比谷公園1-6",
+      "latitude": 35.67494,
+      "longitude": 139.756513,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1404368",
+      "source_url": "https://www.gotokyo.org/jp/spot/26/index.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1903年開園の近代洋風公園。都心にありながら大きな樹木や花壇があり、周辺の劇場や商業施設とは異なる風景を楽しめる。公園の歴史や都市の緑の役割にも目を向けたい。",
+      "visit_note": "公園の地図代表点を使用。2033年を目標とした段階的な再整備が進行中で、一部の園路・広場に閉鎖や利用制限がある。訪問前に東京都建設局の最新案内を確認し、工事区域や立入禁止区域に入らない。範囲外なら取得を見送る。",
+      "wikipedia": [
+        {
+          "title": "日比谷公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E8%B0%B7%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "日比谷公園",
+        "caption": "日比谷公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "Ginza Sony Park",
+      "category": "現代建築・文化交流",
+      "address": "東京都中央区銀座5-3-1",
+      "latitude": 35.672112,
+      "longitude": 139.763167,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-r071024",
+      "source_url": "https://www.ginzasonypark.com/visit/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "ソニービルの跡地に生まれた、街に開かれた文化施設。建物の余白を生かした展示やイベントを通して、銀座の新しい楽しみ方を提案している。屋上から地下まで異なる空間構成にも注目したい。",
+      "visit_note": "通常11時〜19時、年末年始・メンテナンス時は休園。催事による変更もある。屋外の公開歩道から測定し、地下通路でGPS測定を続けない。",
+      "wikipedia": [
+        {
+          "title": "Ginza Sony Park",
+          "url": "https://ja.wikipedia.org/wiki/Ginza_Sony_Park",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "Ginza Sony Park",
+        "caption": "Ginza Sony ParkのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "和光・SEIKO HOUSE",
+      "category": "時計・歴史建築",
+      "address": "東京都中央区銀座4-5-11",
+      "latitude": 35.671591,
+      "longitude": 139.765017,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400759",
+      "source_url": "https://www.seiko.co.jp/seiko_house_ginza/access/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "銀座四丁目の交差点に面する時計塔の建物。1932年に完成した二代目時計塔は街の象徴として時を刻み、時計や工芸の文化と銀座の商業史を伝えている。",
+      "visit_note": "施設代表点。歩道の安全な場所から外観を眺めて測定する。交差点や車道で立ち止まらず、入館条件や営業時間は公式案内を確認する。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "GINZA SIX",
+      "category": "商業・現代美術",
+      "address": "東京都中央区銀座6-10-1",
+      "latitude": 35.669563,
+      "longitude": 139.764004,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t684",
+      "source_url": "https://ginza6.tokyo/access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "銀座六丁目の大規模商業施設。買い物や食事だけでなく、吹き抜けの空間を活用したアート展示や建築など、現代の銀座らしい文化に触れられる。",
+      "visit_note": "施設代表点。屋外の公開歩道から測定する。イベント、屋上庭園、店舗の利用時間や入場条件は最新案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "GINZA SIX",
+          "url": "https://ja.wikipedia.org/wiki/GINZA_SIX",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "GINZA SIX",
+        "caption": "GINZA SIXのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "歌舞伎座",
+      "category": "伝統芸能・劇場建築",
+      "address": "東京都中央区銀座4-12-15",
+      "latitude": 35.669437,
+      "longitude": 139.7679113,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3AH%2CJ%2CF00",
+      "source_url": "https://www.shochiku.co.jp/play/theater/kabukiza/map/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "東銀座の歌舞伎専用劇場。瓦屋根や唐破風を取り入れた外観が、周辺の現代建築と対照をなす。伝統芸能の公演を通して、江戸以来の演劇文化を現代に伝えている。",
+      "visit_note": "観劇には原則チケットが必要。施設代表点を使用するため、入口外の公開歩道から測定する。観客の列や車の乗降を妨げない。",
+      "wikipedia": [
+        {
+          "title": "歌舞伎座",
+          "url": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E8%88%9E%E4%BC%8E%E5%BA%A7",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "歌舞伎座",
+        "caption": "歌舞伎座のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "有楽町",
+    "region": "東京都千代田区・中央区",
+    "edition": "山手線駅周辺ガイド Vol.17・JY30／2026年12月",
+    "subtitle": "日比谷の劇場街から銀座の名建築と文化を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY30 有楽町駅から日比谷の映画・舞台芸術、歴史ある公園、銀座の時計塔と現代文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 17,
+    "station_code": "JY30",
+    "station_name": "有楽町"
+  }
+}
