@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000033",
+  "title": "新宿駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "新宿駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都新宿区新宿3丁目",
+      "latitude": 35.6899573,
+      "longitude": 139.7005071,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CS20",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=866",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1885年3月1日に開業した新宿駅は、山手線や中央線をはじめ多数の路線が集まる交通の要所。東西で異なる街並みや複雑な乗換通路から、東京の都市の発展を感じられる。",
+      "visit_note": "JR中央線の駅代表座標を共通の新宿駅の基準点とする。改札外の公開通路や屋外歩道で安全に測定する。工事による通行経路変更に従い、ホーム・車道・工事区画には入らない。",
+      "wikipedia": [
+        {
+          "title": "新宿駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新宿駅",
+        "caption": "新宿駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "バスタ新宿",
+      "category": "交通・都市整備",
+      "address": "東京都渋谷区千駄ヶ谷5-24-55",
+      "latitude": 35.68855,
+      "longitude": 139.70075,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1404524",
+      "source_url": "https://shinjuku-busterminal.co.jp/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "鉄道駅に直結する高速バス・タクシーの交通拠点。各地に分散していた乗り場をまとめた施設で、新宿から全国へ旅立つ人々が集まる。駅と道路交通を立体的につなぐ構造にも注目したい。",
+      "visit_note": "施設代表点。屋外の公開歩行者通路から測定し、乗車やチケット購入は不要。バス・タクシー専用車路と乗客の列に入らない。",
+      "wikipedia": [
+        {
+          "title": "バスタ新宿",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%BF%E6%96%B0%E5%AE%BF",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "バスタ新宿",
+        "caption": "バスタ新宿のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "モード学園コクーンタワー",
+      "category": "現代建築・教育",
+      "address": "東京都新宿区西新宿1-7-3",
+      "latitude": 35.691853,
+      "longitude": 139.697349,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=60007-REP0004392",
+      "source_url": "https://www.gotokyo.org/jp/spot/476/index.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "繭のような曲面と網目状の外観が特徴の専門学校の校舎。ファッションやIT、医療の学びの場を一つの高層建築に集めている。西新宿の直線的なビル群と比べながら外観を観察したい。",
+      "visit_note": "同施設の駐車場代表点を目安とするが、駐車場へ入らず外側の公開歩道で取得する。校舎内は学校関係者向けであり、立入・見学を求めない。車両出入口で止まらない。",
+      "wikipedia": [
+        {
+          "title": "モード学園コクーンタワー",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%83%89%E5%AD%A6%E5%9C%92%E3%82%B3%E3%82%AF%E3%83%BC%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "モード学園コクーンタワー",
+        "caption": "モード学園コクーンタワーのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "SOMPO美術館",
+      "category": "美術館・近現代美術",
+      "address": "東京都新宿区西新宿1-26-1",
+      "latitude": 35.692598,
+      "longitude": 139.696478,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-pn0000366",
+      "source_url": "https://www.sompo-museum.org/information/visit/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "2020年に専用の新しい建物で開館した美術館。ゴッホの《ひまわり》を所蔵し、さまざまな展覧会を通じて国内外の芸術を紹介している。建物の外観にも目を向けてみよう。",
+      "visit_note": "施設代表点。通常10時〜18時、入場締切は閉館30分前。月曜（祝日の場合は翌平日）・展示替え・年末年始等に休館する。開館日・観覧料は公式案内で確認し、公開歩道から操作する。入館は任意。",
+      "wikipedia": [
+        {
+          "title": "SOMPO美術館",
+          "url": "https://ja.wikipedia.org/wiki/SOMPO%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "SOMPO美術館",
+        "caption": "SOMPO美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "東京都庁第一本庁舎",
+      "category": "行政・近代建築",
+      "address": "東京都新宿区西新宿2-8-1",
+      "latitude": 35.689751,
+      "longitude": 139.691636,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02300-1009192",
+      "source_url": "https://www.yokoso.metro.tokyo.lg.jp/tenbou/index.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "西新宿の街を象徴する都庁舎。二つの塔がそびえる建物から、周辺の都市計画や建築の特徴を感じられる。地上約202mの展望室からは東京の広がりを見渡せる。",
+      "visit_note": "庁舎代表点。展望室は無料。南は通常9時30分〜22時、北は17時30分まで、入室は閉室30分前まで。年末12月29〜31日・年始1月2〜3日は休室。元日は初日の出時間帯に抽選制、その後は一般開室予定。都民広場周辺の工事に伴い中央通りから一部通行制限あり（https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/koji-access）。安全な公開歩道で取得し、入庁や展望室利用は不要。",
+      "wikipedia": [
+        {
+          "title": "東京都庁舎",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京都庁舎",
+        "caption": "東京都庁第一本庁舎のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "新宿中央公園",
+      "category": "公園・都市の自然",
+      "address": "東京都新宿区西新宿2-11",
+      "latitude": 35.689736,
+      "longitude": 139.689391,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t438",
+      "source_url": "https://shinjukuchuo-park.jp/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "高層ビルの足元に広がる区立公園。樹木や草花、広場を眺めながら都市の緑の役割を考えられる。2026年11月28日から2027年1月11日まで冬のイルミネーションが予定されている。",
+      "visit_note": "公園代表点。花のもり円形広場のウッドチップ部分は2026年11月24日〜2027年1月31日利用規制予定。12月の広場利用規制も公式案内で確認する。公開園路で測定し、植栽や池、閉鎖区画には入らない。",
+      "wikipedia": [
+        {
+          "title": "新宿中央公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新宿中央公園",
+        "caption": "新宿中央公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "東急歌舞伎町タワー",
+      "category": "都市建築・エンターテインメント",
+      "address": "東京都新宿区歌舞伎町1-29-1",
+      "latitude": 35.695838,
+      "longitude": 139.700647,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02022-1478946",
+      "source_url": "https://www.tokyu-kabukicho-tower.jp/access/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "映画館や劇場、ライブ会場などが集まる複合施設。新宿の娯楽文化の変遷と、街の再開発によって生まれた新しい建築を眺められる。周辺の広場から高さや外観を観察したい。",
+      "visit_note": "施設代表点。屋外の公開歩道・広場から測定する。施設入場・購入は不要。催事や混雑時は誘導に従い、客引きや非公開の店舗へ近づかない。車路や搬入口を避ける。",
+      "wikipedia": [
+        {
+          "title": "東急歌舞伎町タワー",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東急歌舞伎町タワー",
+        "caption": "東急歌舞伎町タワーのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "花園神社",
+      "category": "神社・宿場町の歴史",
+      "address": "東京都新宿区新宿5-17-3",
+      "latitude": 35.693572,
+      "longitude": 139.705149,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1404208",
+      "source_url": "https://www.kanko-shinjuku.jp/minispecial/history/article_6011.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "甲州街道の宿場町として栄えた内藤新宿の鎮守。商売や芸能にゆかりがあり、酉の市でも知られる。ビルの間に残る信仰の空間から、繁華街の長い歴史を感じたい。",
+      "visit_note": "神社代表点。境内ではスタンプ操作をせず、境内外の安全な公共歩道から取得する。参拝者の動線を妨げず、祭礼・年始の混雑時は無理に取得しない。",
+      "wikipedia": [
+        {
+          "title": "花園神社",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%9C%92%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "花園神社",
+        "caption": "花園神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "新宿末廣亭",
+      "category": "寄席・伝統芸能",
+      "address": "東京都新宿区新宿3-6-12",
+      "latitude": 35.69117,
+      "longitude": 139.70581,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.aroundus.com/p/164478881-xin-su-mo-guang-ting",
+      "source_url": "https://suehirotei.com/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "落語や漫才、曲芸などの話芸・演芸を楽しめる寄席。木造の建物や桟敷席は昔ながらの寄席の雰囲気を伝える。映画館や劇場が集まる新宿の芸能文化を知る場所でもある。",
+      "visit_note": "施設代表点。外の公開歩道で測定し、入場は任意。通常の公演時間は昼12時〜16時15分、夜16時45分〜20時30分。特別興行・指定席・入場制限等は公式案内で確認する。行列や通行を妨げず、車道に出ない。",
+      "wikipedia": [
+        {
+          "title": "新宿末廣亭",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E6%9C%AB%E5%BB%A3%E4%BA%AD",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新宿末廣亭",
+        "caption": "新宿末廣亭のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "新宿御苑",
+      "category": "庭園・自然文化",
+      "address": "東京都新宿区内藤町11",
+      "latitude": 35.686709,
+      "longitude": 139.708168,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=00011-030122503",
+      "source_url": "https://fng.or.jp/shinjuku/access/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "日本庭園、風景式庭園、整形式庭園など多様な風景を備える国民公園。高層建築を背景に四季の自然を楽しめる。新宿門から入る散策では、代々木編の千駄ヶ谷門とは異なる方向から庭園を訪ねることができる。",
+      "visit_note": "園内の施設代表点であり新宿門の座標ではない。通常の入園手続きが必要な場合があり、冬季は原則9時〜16時30分、一般500円。年末年始・休園日・利用規則は公式案内を確認する。公開園路から安全に取得し、柵・植栽・池・閉鎖区画に入らない。範囲に到達できなければ取得を見送る。",
+      "wikipedia": [
+        {
+          "title": "新宿御苑",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新宿御苑",
+        "caption": "新宿御苑のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "新宿",
+    "region": "東京都新宿区・渋谷区",
+    "edition": "山手線駅周辺ガイド Vol.27・JY17／2026年12月",
+    "subtitle": "交通と高層建築、芸能文化と都市の緑を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY17 新宿駅から交通拠点、西新宿の高層建築・美術館、歌舞伎町と寄席の芸能文化、寺社・公園を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 27,
+    "station_code": "JY17",
+    "station_name": "新宿"
+  }
+}
