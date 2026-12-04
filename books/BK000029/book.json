@@ -1,0 +1,306 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000029",
+  "title": "恵比寿駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.0",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "恵比寿駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都渋谷区恵比寿南1丁目",
+      "latitude": 35.6467124,
+      "longitude": 139.710008,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CS00",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=290",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1906年10月30日開業。現在は山手線、埼京線、湘南新宿ラインなどが停車する。駅名はかつてこの地で造られたビールにゆかりがあり、鉄道と産業の歴史が街の名前にも残る。",
+      "visit_note": "駅の代表点。改札外の公開通路や歩道で測定し、ホームや車道には入らない。",
+      "wikipedia": [
+        {
+          "title": "恵比寿駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "恵比寿駅",
+        "caption": "恵比寿駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "恵比寿神社（恵比寿西）",
+      "category": "神社・地域史",
+      "address": "東京都渋谷区恵比寿西1-11-1",
+      "latitude": 35.6472431,
+      "longitude": 139.7077396,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://migrade.jinja.in/kanto/tokyo/gy1388",
+      "source_url": "https://tesshow.jp/shibuya/shrine_ebisu_ebisu.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "古くは天津神社と呼ばれたと伝わる神社。戦後の区画整理を機に恵比寿神を合祀し、現在の社名になった。駅西側の商店街に残る地域の信仰を訪ねたい。ガーデンプレイス内の同名の神社とは別の場所である。",
+      "visit_note": "スタンプ操作は境内外の公開歩道で安全に行い、参拝者の通行を妨げない。祭礼時は混雑や交通規制に従う。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "恵比寿東公園（タコ公園）",
+      "category": "公園・水辺",
+      "address": "東京都渋谷区恵比寿1-2-16",
+      "latitude": 35.64812,
+      "longitude": 139.71177,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/17900/%E6%81%B5%E6%AF%94%E5%AF%BF%E6%9D%B1%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/park_ebisuhigashi.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "渋谷川沿いの戦災復興公園として整備された。タコをかたどった遊具が地域の目印となっており、桜や水辺のある緑地が街の暮らしを支えている。",
+      "visit_note": "公園代表点。園外の公開歩道または通行可能な園路から測定する。遊具の利用を妨げず、子どもや利用者の撮影は行わない。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "アメリカ橋公園",
+      "category": "公園・街の歴史",
+      "address": "東京都渋谷区恵比寿4-20-55",
+      "latitude": 35.64346,
+      "longitude": 139.71284,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/W661344557",
+      "source_url": "https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/americabashi_park.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "1994年開園。ガーデンプレイスへの途中にあり、アメリカ橋と呼ばれる恵比寿南橋に隣接する。鉄道の線路と都市再開発の景観をつなぐ小さな緑地として、散策の区切りにしたい。",
+      "visit_note": "公開歩道や園路で測定する。車道、鉄道の柵内、植栽の内部に入らない。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "恵比寿ガーデンプレイス",
+      "category": "都市再開発・建築",
+      "address": "東京都渋谷区恵比寿4-20",
+      "latitude": 35.64246,
+      "longitude": 139.713904,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1300507",
+      "source_url": "https://gardenplace.jp/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "かつての工場跡地に1994年開業した複合施設。赤レンガを思わせる建築や広場、並木道と高層タワーが調和する。近代産業の街が文化・商業の街へと変化した様子を眺められる。2026年11月14日〜2027年1月11日はセンター広場で冬の光の展示が予定されている。",
+      "visit_note": "施設代表点。公開広場・歩道から測定する。催事による混雑、通行制限、年末年始の営業変更に注意する。冬季展示は公式案内で確認する。",
+      "wikipedia": [
+        {
+          "title": "恵比寿ガーデンプレイス",
+          "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "恵比寿ガーデンプレイス",
+        "caption": "恵比寿ガーデンプレイスのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "YEBISU BREWERY TOKYO",
+      "category": "産業史・博物館",
+      "address": "東京都渋谷区恵比寿4-20-1",
+      "latitude": 35.643231,
+      "longitude": 139.714405,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-r071006",
+      "source_url": "https://www.sapporobeer.jp/brewery/y_museum/access/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "2024年に開業した醸造設備を備える展示施設。恵比寿の地名にゆかりのある産業の歴史や醸造技術を知ることができる。ミュージアムを通じて工場跡地の歴史にも目を向けたい。",
+      "visit_note": "入場は原則無料、平日12〜20時、土日祝11〜19時（最終入館30分前）、火曜（祝日の場合は翌日）・年末年始休館。混雑時の入場制限あり。スタンプ取得に入館・飲酒・購入は不要。公開屋外通路から測定し、業務区域に入らない。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "東京都写真美術館",
+      "category": "美術館・写真映像",
+      "address": "東京都目黒区三田1-13-3",
+      "latitude": 35.641583,
+      "longitude": 139.713197,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1406299",
+      "source_url": "https://topmuseum.jp/access/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "写真と映像を専門とする美術館。記録としての写真、表現としての映像など、多様な視点から作品に触れられる。恵比寿映像祭2027は2027年2月5日〜21日開催予定。街の風景を見直すきっかけにもなる。",
+      "visit_note": "通常10〜18時、木・金曜20時まで、入館は閉館30分前まで。月曜（祝休日の場合翌平日）・年末年始等休館。展覧会・上映ごとに料金が異なる。屋外の公開通路から測定し、館内撮影・鑑賞マナーを守る。催事は https://topmuseum.jp/ で確認。",
+      "wikipedia": [
+        {
+          "title": "東京都写真美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%86%99%E7%9C%9F%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京都写真美術館",
+        "caption": "東京都写真美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "恵比寿南一公園",
+      "category": "公園・地域交流",
+      "address": "東京都渋谷区恵比寿南1-26-1",
+      "latitude": 35.64258,
+      "longitude": 139.7117,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/27286/%E6%81%B5%E6%AF%94%E5%AF%BF%E5%8D%97%E4%B8%80%E5%85%AC%E5%9C%92",
+      "source_url": "https://ebisuminamiichi-park.com/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "山手線の線路を挟んでガーデンプレイスに向かい合う区立公園。子どもが自由に遊ぶプレーパークなどがあり、住民の交流と都市の緑を支える場所である。",
+      "visit_note": "園内設備付近の代表点。公開歩道・園路から測定し、子どもの遊び場には立ち入らない。公園は24時間利用可能、プレーパークは木・金曜休園。営業行為・業としての撮影等は管理者の許可が必要。子どもや利用者の撮影は行わない。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "山種美術館",
+      "category": "美術館・日本画",
+      "address": "東京都渋谷区広尾3-12-36",
+      "latitude": 35.65317,
+      "longitude": 139.71364,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/101343/%E5%B1%B1%E7%A8%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+      "source_url": "https://www.yamatane-museum.jp/ticket-access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1966年に日本画専門の美術館として開館し、2009年に広尾へ移転。近現代日本画などを所蔵し、企画展では自然や人々の暮らしを描いた多彩な作品に出会える。写真美術館とは異なる表現の世界を楽しみたい。",
+      "visit_note": "通常10〜17時（入館16時30分まで）、月曜（祝日の場合は翌日）・展示替期間・年末年始休館。観覧料は展示により異なる。屋外の公開歩道から安全に測定する。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。",
+      "wikipedia": [
+        {
+          "title": "山種美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%A8%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "山種美術館",
+        "caption": "山種美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "渋谷氷川神社",
+      "category": "神社・地域史",
+      "address": "東京都渋谷区東2-5-6",
+      "latitude": 35.65507,
+      "longitude": 139.710733,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1405164",
+      "source_url": "https://www.tokyu.co.jp/area/shibuya/article/arti-01KE8BVM4Z275S4KXBP11FM08V/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "渋谷の古い神社の一つで、素盞鳴尊などを祀る。住宅地と大学の近くに広い緑地があり、かつての金王相撲にゆかりのある場所も残る。恵比寿から少し足を延ばして地域の歴史を感じたい。",
+      "visit_note": "神社代表点。スタンプ操作は境内外の公開歩道で行う。階段・坂道に注意し、参拝者や大学関係者の通行を妨げない。範囲内で安全に取得できなければ見送る。"
+    }
+  ],
+  "guide": {
+    "place_name": "恵比寿",
+    "region": "東京都渋谷区・目黒区",
+    "edition": "山手線駅周辺ガイド Vol.23・JY21／2026年12月",
+    "subtitle": "産業の記憶と街の緑、写真・日本画の文化を訪ねる。",
+    "modified": "2026-12-04T00:00:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY21 恵比寿駅から産業の歴史、ガーデンプレイス、写真・日本画の美術館と地域の公園・寺社を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 23,
+    "station_code": "JY21",
+    "station_name": "恵比寿"
+  }
+}
