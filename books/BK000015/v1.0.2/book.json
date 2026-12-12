@@ -1,0 +1,357 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000015",
+  "title": "西日暮里駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "西日暮里駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都荒川区西日暮里5丁目22-1",
+      "latitude": 35.7320063,
+      "longitude": 139.7667958,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C500",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1167",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1971年に開業した山手線JY08の駅。京浜東北線、地下鉄千代田線、日暮里・舎人ライナーと接続する。駅の西側には坂道の多い諏訪台の高台があり、東側の街並みとの高低差が散策の見どころになる。",
+      "visit_note": "改札外の安全な公開通路や歩道から測定する。駅の代表座標を採用。駅前再開発等による通行規制に従い、ホームや鉄道敷地に入らない。",
+      "wikipedia": [
+        {
+          "title": "西日暮里駅",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "西日暮里駅",
+        "caption": "西日暮里駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "西日暮里公園",
+      "category": "公園・鉄道風景",
+      "address": "東京都荒川区西日暮里3-5-5",
+      "latitude": 35.7315,
+      "longitude": 139.7665,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99219/",
+      "source_url": "https://www.library.city.arakawa.tokyo.jp/contents?1=&pid=769",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "諏訪台の高台に広がる緑の公園。駅に近いのに木々が多く、線路を見下ろす地形から街の成り立ちを感じられる。周辺の道灌山は江戸の頃、虫の声を楽しむ場所として親しまれていた。",
+      "visit_note": "園内の公開園路で確認する。斜面・柵の外・鉄道敷地には立ち入らず、遊具の利用者を優先する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Nishi-Nippori Park 06.jpg",
+        "caption": "西日暮里公園（2021年）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "諏方神社",
+      "category": "寺社・地域史",
+      "address": "東京都荒川区西日暮里3-4-8",
+      "latitude": 35.7308593,
+      "longitude": 139.7668983,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2C9EDL0",
+      "source_url": "https://d3nu0ovbfpktls.cloudfront.net/a022/shisetsuannai/jinja/nippori006.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "鎌倉時代に創建されたと伝わる日暮里・谷中の総鎮守。かつて見晴らしの良かった諏訪台にあり、鳥居や手水鉢などには地域の文化財も残る。三年に一度の御神幸祭では神輿が町を巡る。",
+      "visit_note": "公開範囲または安全な門前の歩道から測定。祭礼時は案内に従い、閉鎖区域や非公開文化財へ無断で近づかない。",
+      "wikipedia": [
+        {
+          "title": "諏方神社 (荒川区)",
+          "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E6%96%B9%E7%A5%9E%E7%A4%BE_(%E8%8D%92%E5%B7%9D%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "諏方神社 (荒川区)",
+        "caption": "諏方神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "青雲寺",
+      "category": "寺院・文学",
+      "address": "東京都荒川区西日暮里3-6-4",
+      "latitude": 35.7312,
+      "longitude": 139.766,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99219/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1231",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "江戸の行楽地だった日暮里で花見寺と呼ばれた寺院。四季の花を眺める庭園が知られ、境内には『南総里見八犬伝』の作者・滝沢馬琴の筆塚の碑もある。文学と寺町の歴史を結ぶ散策先。",
+      "visit_note": "門前の公開歩道などから確認する。参拝者や法要を優先し、墓地や立入禁止区域にスタンプ目的で入らない。",
+      "wikipedia": [
+        {
+          "title": "曲亭馬琴",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9B%B2%E4%BA%AD%E9%A6%AC%E7%90%B4",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Seiun-ji (Arakawa).JPG",
+        "caption": "荒川区の青雲寺"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "修性院",
+      "category": "寺院・信仰",
+      "address": "東京都荒川区西日暮里3-7-12",
+      "latitude": 35.730083,
+      "longitude": 139.766056,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E6%80%A7%E9%99%A2",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1211",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "かつて青雲寺と並び花見寺として知られた日蓮宗の寺院。谷中七福神の布袋尊を祀り、日ぐらしの布袋の呼び名が伝わる。寺院の周囲には台地を下る坂道も多い。",
+      "visit_note": "参拝可能な範囲や門前の歩道で測定する。閉門・法要中は無理に入らない。石段と道路の往来に注意する。",
+      "wikipedia": [
+        {
+          "title": "修性院",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E6%80%A7%E9%99%A2",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "修性院",
+        "caption": "修性院のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "富士見坂",
+      "category": "坂道・景観史",
+      "address": "東京都荒川区西日暮里3丁目7番付近",
+      "latitude": 35.7296,
+      "longitude": 139.7666,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99219/",
+      "source_url": "https://www.library.city.arakawa.tokyo.jp/contents?1=&pid=769",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "かつて富士山の山容を望む名所だった坂。冬のダイヤモンド富士を楽しむ人もいたが、2013年頃から建物に遮られ見えなくなった。今も坂の地形や住宅街の風景から、江戸の名所の面影を考えられる。",
+      "visit_note": "坂の途中の代表点。安全に立ち止まれる場所で操作する。車道・階段の途中で画面を見ながら歩かない。現在の富士山の眺望は期待しない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Nippori-Fujimi-zaka (Nishi-Nippori, Arakawa) 01.jpg",
+        "caption": "西日暮里の富士見坂"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "夕やけだんだん",
+      "category": "坂道・街歩き",
+      "address": "東京都荒川区西日暮里3-13付近",
+      "latitude": 35.7276,
+      "longitude": 139.7669,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99219/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1314",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "谷中銀座につながる階段は、一般公募で夕やけだんだんと名付けられた。高台から商店街へと歩くと、住宅街と商いの街がつながる谷中の地形が分かる。夕方以外も散策の目印になる。",
+      "visit_note": "階段の上端または下端の安全な場所で確認する。階段上で立ち止まったり、混雑時に通行を妨げたりしない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Yuyake dandan yanaka taito tokyo 2009 Apr.JPG",
+        "caption": "夕やけだんだん（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "谷中銀座商店街",
+      "category": "商店街・下町文化",
+      "address": "東京都台東区谷中3丁目",
+      "latitude": 35.727692,
+      "longitude": 139.765302,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-pn0000300",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1039",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "戦後に形づくられた全長約170メートルの商店街。惣菜店、菓子店や日用品の店などが並び、地域の人々の普段の暮らしと観光客の街歩きが交差する。店先の看板や商品から商店街の個性を楽しもう。",
+      "visit_note": "通りの代表点。各店舗の営業時間・定休日は異なる。買い物客の流れを妨げない安全な場所で取得する。購入はスタンプの条件ではない。",
+      "wikipedia": [
+        {
+          "title": "谷中 (台東区)",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E4%B8%AD_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)",
+          "kind": "related"
+        },
+        {
+          "title": "谷中銀座商店街",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E4%B8%AD%E9%8A%80%E5%BA%A7%E5%95%86%E5%BA%97%E8%A1%97",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Yanaka Ginza (53149736031).jpg",
+        "caption": "谷中銀座商店街（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "岡倉天心記念公園",
+      "category": "美術史・公園",
+      "address": "東京都台東区谷中5-7-10",
+      "latitude": 35.7262,
+      "longitude": 139.7664,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99207/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1105",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "日本の近代美術を支えた岡倉天心の旧宅と日本美術院跡に設けられた公園。六角堂があり、横山大観らとともに伝統美術の新しい表現を切り開いた時代を思い起こせる。",
+      "visit_note": "公開された園路で確認する。六角堂の内部への立入りは不要。住宅地のため静かに利用する。",
+      "wikipedia": [
+        {
+          "title": "岡倉天心",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "旧安田楠雄邸庭園",
+      "category": "近代建築・庭園",
+      "address": "東京都文京区千駄木5-20-18",
+      "latitude": 35.72708,
+      "longitude": 139.7602,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://heritagemap.nabunken.go.jp/statistic/95009753-%E6%97%A7%E5%AE%89%E7%94%B0%E6%A5%A0%E9%9B%84%E9%82%B8%E5%BA%AD%E5%9C%92.html",
+      "source_url": "https://www.national-trust.or.jp/protection/index.php?c=protection_view&pk=1491201890",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "1919年から1920年にかけて造られた和風住宅と庭園。後に安田家の住まいとなり、大正から昭和の住宅文化を伝える東京都指定名勝として保存されている。座敷から庭を眺める造りに注目したい。",
+      "visit_note": "通常水曜・土曜10時30分〜16時（受付15時30分まで）、一般700円（2026年10月改定後）。臨時休館は公式案内を確認。代表座標は入口と一致する保証がない。公道から確認し、範囲外なら正規公開時に入館して取得する。閉館時や非公開の庭園に入らない。",
+      "wikipedia": [
+        {
+          "title": "安田楠雄",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%94%B0%E6%A5%A0%E9%9B%84",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "YasudaHouse Sendagi.jpg",
+        "caption": "旧安田楠雄邸庭園（Wikimedia Commons）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "西日暮里",
+    "region": "東京都荒川区・台東区・文京区",
+    "edition": "山手線駅周辺ガイド Vol.09・JY08／2026年12月",
+    "subtitle": "台地の緑と寺町の坂道、下町の商店街を訪ねる10の小さな旅。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY08 西日暮里駅を起点に、諏訪台・花見寺・谷中の商店街・近代美術と住宅文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 9,
+    "station_code": "JY08",
+    "station_name": "西日暮里"
+  }
+}

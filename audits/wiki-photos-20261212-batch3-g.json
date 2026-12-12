@@ -1,0 +1,93 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000035",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "2b57a464aa7faf7a36e658425cd55ee3232892cc0a2a4e253df78ea593ab65e1",
+        "3e538432d4e4831a6dfc2880ce3dae6e2f22500f263ce627031867cdda01fc1a",
+        46745,
+        15219
+      ],
+      "hashes": [
+        "6ea5a7374569d3beaf2cf526e1adce8e5cdbac7eb24a97cf0805b9fa47009664",
+        "669a727fa3dfacf7d1e8fd51989a1c5ee020ee6cfbdd50408ef2bd72ef9608c4",
+        46837,
+        15386
+      ],
+      "before": 5,
+      "after": 6,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "BIGBOX高田馬場",
+          "file": "BIG BOX Takadanobaba 2023 July.jpg",
+          "caption": "BIGBOX高田馬場（2023年）",
+          "source": "https://commons.wikimedia.org/wiki/File:BIG_BOX_Takadanobaba_2023_July.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000036",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "9da64c2d2c5e37686377d0481bc51581c7fe8d1ae8a2e3bf76ff106225fdbfad",
+        "da140885387e5f8757cee2c3ddfcf5d2f4a7f91a0923ac62de263b030008611c",
+        47614,
+        15900
+      ],
+      "hashes": [
+        "cfa7132e68737b5169fc671fa7b3a4d552c2fa7faa8f244d063dca3dd4b955a4",
+        "f62542226522269902fa5a1fe0a5e69279b6663aa7b7ed2a674021c94c6b4639",
+        47706,
+        16054
+      ],
+      "before": 6,
+      "after": 7,
+      "added": [
+        {
+          "spot": "SPOT008",
+          "name": "品川浦・北品川橋",
+          "file": "Shinagawa-ura Harbour 01.JPG",
+          "caption": "品川浦の舟だまり",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinagawa-ura_Harbour_01.JPG"
+        }
+      ]
+    },
+    {
+      "id": "BK000038",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "1501a33d9c311a100b9cab83cacac021af9ab48a080340bf71b59e9d67fd93d8",
+        "70d02903baa7f4c1f78973795c7b7de655657065abb933d387ca611c033ac3a0",
+        45996,
+        14087
+      ],
+      "hashes": [
+        "8533f3f52e9b5657bab2ff12c049eb6097b516dcf93b80410b4d5a980e98016f",
+        "b6b8a8db85c31ce0b474092f1fb53dacff4ea13ad3f120794bcb4ed75ed3be17",
+        46088,
+        14273
+      ],
+      "before": 3,
+      "after": 4,
+      "added": [
+        {
+          "spot": "SPOT003",
+          "name": "駅前児童公園（D51）",
+          "file": "D51 724 in Ekimae Children Park-2.jpg",
+          "caption": "渋川駅前児童公園のD51 724（2021年）",
+          "source": "https://commons.wikimedia.org/wiki/File:D51_724_in_Ekimae_Children_Park-2.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

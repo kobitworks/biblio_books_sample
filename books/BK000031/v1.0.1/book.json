@@ -1,0 +1,371 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000031",
+  "title": "原宿駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "原宿駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都渋谷区神宮前1丁目",
+      "latitude": 35.6713755,
+      "longitude": 139.7027016,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C800",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=1256",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1906年10月30日開業。2020年に新駅舎の供用が始まった。竹下口と表参道口から、若者のファッション文化と明治神宮の杜という対照的な景観に出会える。",
+      "visit_note": "山手線駅の代表点。改札外の公開通路や安全な歩道で測定する。ホーム・鉄道敷地・車道には入らず、混雑時は現地案内に従う。",
+      "wikipedia": [
+        {
+          "title": "原宿駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%AE%BF%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "原宿駅",
+        "caption": "原宿駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "明治神宮（原宿口・神宮橋付近）",
+      "category": "神社・近代史",
+      "address": "東京都渋谷区神宮前1丁目・代々木神園町（原宿口付近）",
+      "latitude": 35.669454,
+      "longitude": 139.7028709,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2CRMD0",
+      "source_url": "https://www.meijijingu.or.jp/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "明治天皇と昭憲皇太后を祀る神社。全国から寄せられた樹木による杜と参道が、都会の中に静かな景観をつくる。神宮橋から原宿口へ続く道を眺め、街と神域の境界を感じたい。",
+      "visit_note": "座標は神宮橋交差点付近であり本殿ではない。神域外の安全な公共歩道から操作し、横断歩道・車道で立ち止まらない。参拝は任意。12月の通常開門6時40分・閉門16時、年末年始は最新案内を確認。林内への立入や無許可の営業・宣伝撮影は禁止（https://www.meijijingu.or.jp/sanpai/2.php）。",
+      "wikipedia": [
+        {
+          "title": "明治神宮",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Jingubashi (Shibuya, Tokyo).jpg",
+        "caption": "明治神宮原宿口の神宮橋"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "竹下通り",
+      "category": "商店街・ポップカルチャー",
+      "address": "東京都渋谷区神宮前1丁目（1-16-7付近）",
+      "latitude": 35.671011,
+      "longitude": 139.704629,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=06125-10000575",
+      "source_url": "https://www.gotokyo.org/jp/spot/48/index.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "原宿駅竹下口から続く約350mの商店街。小規模なファッション店や菓子店などが並び、若者の流行や個性の表現を身近に感じられる。通りの変化を観察しながら、原宿の街文化に触れよう。",
+      "visit_note": "沿道店舗の地図代表点を基準とし、店舗入店や購入は不要。公共通路の安全な場所から測定する。混雑時は立ち止まらず、人の顔や子どもの撮影を避ける。",
+      "wikipedia": [
+        {
+          "title": "竹下通り",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "竹下通り",
+        "caption": "竹下通りのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "東郷神社",
+      "category": "神社・近代史",
+      "address": "東京都渋谷区神宮前1-5-3",
+      "latitude": 35.6717835,
+      "longitude": 139.7056992,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W3%2CJ%2C99",
+      "source_url": "https://www.togojinja.or.jp/access",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "東郷平八郎を祀る神社。竹下通りに近い一方で緑に囲まれ、にぎやかな街並みと異なる空間が広がる。境内の案内を通して近代の歴史と地域の信仰に触れられる。",
+      "visit_note": "施設代表点。境内外の公開歩道で測定する。通常11〜3月は6時30分、4〜10月は6時開門、17時閉門。正月は特別時間。混雑する竹下通りを避ける経路が公式サイトに掲載されている。取得のために閉門区域や婚礼施設へ入らない。",
+      "wikipedia": [
+        {
+          "title": "東郷神社",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東郷神社",
+        "caption": "東郷神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "代々木公園",
+      "category": "公園・都市史",
+      "address": "東京都渋谷区代々木神園町・神南2丁目",
+      "latitude": 35.67164,
+      "longitude": 139.696704,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1300514",
+      "source_url": "https://www.tokyo-park.or.jp/park/yoyogi/news/2026/park_info_73.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "1964年東京オリンピックの選手村跡を利用して整備された都立公園。広い芝生や樹木の間を歩くと、周囲の高密度な街並みとは違う景色が楽しめる。季節ごとの自然を観察したい。",
+      "visit_note": "公園代表点。公開園路で測定し、植栽や工事区域に入らない。2026年12月11〜17日は陸上競技場の利用停止予定、水回廊（大）の整備は2027年1月中旬まで予定。最新の公園公式案内と現地掲示を確認し、規制があれば取得を見送る。",
+      "wikipedia": [
+        {
+          "title": "代々木公園",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "代々木公園",
+        "caption": "代々木公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "国立代々木競技場 第一体育館",
+      "category": "スポーツ史・近代建築",
+      "address": "東京都渋谷区神南2-1-1",
+      "latitude": 35.6676421,
+      "longitude": 139.700141,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCCQ4%2CJ%2CY80",
+      "source_url": "https://www.jpnsport.go.jp/yoyogi/access.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1964年東京オリンピックに合わせて建設された丹下健三設計の体育館。吊り屋根の曲線が特徴で、スポーツやコンサートの会場として使われ続けている。外観から大規模建築の構造を考えてみよう。",
+      "visit_note": "建物代表点。公開歩道または一般開放された広場から測定し、チケット購入は不要。催事による通行規制や車両動線を優先し、範囲内の安全な場所に行けなければ取得を見送る。",
+      "wikipedia": [
+        {
+          "title": "国立代々木競技場",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "国立代々木競技場",
+        "caption": "国立代々木競技場 第一体育館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "太田記念美術館",
+      "category": "美術館・浮世絵",
+      "address": "東京都渋谷区神宮前1-10-10",
+      "latitude": 35.6694162,
+      "longitude": 139.704891,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W5%2CJ%2CE5",
+      "source_url": "https://www.ukiyoe-ota-muse.jp/information/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "浮世絵を専門とする美術館。江戸の人々の暮らし、名所、役者やファッションなどを描いた作品を通じて、現代の原宿とは異なる都市文化を知ることができる。展覧会ごとにテーマが変わる。",
+      "visit_note": "通常10時30分〜17時30分、入館17時まで。月曜（祝日の場合翌日）、展示替え、年末年始は休館。観覧料は展示ごとに異なる。スタンプは屋外の公開歩道から取得し、入館は任意。",
+      "wikipedia": [
+        {
+          "title": "太田記念美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "太田記念美術館",
+        "caption": "太田記念美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "ラフォーレ原宿",
+      "category": "ファッション・芸術",
+      "address": "東京都渋谷区神宮前1-11-6",
+      "latitude": 35.6691496,
+      "longitude": 139.705412,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S3CI4%2CJ%2C15TK0",
+      "source_url": "https://www.laforet.ne.jp/access_info/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "神宮前交差点近くにあるファッションの発信拠点。若い世代のデザインや多様な装いを紹介する店舗、展示・イベントの空間があり、竹下通りとは違う原宿の文化を楽しめる。",
+      "visit_note": "施設代表点。公開歩道で安全に測定する。交差点・車道での操作は行わない。通常11〜20時、変更は公式案内を確認。購入や入館は不要。",
+      "wikipedia": [
+        {
+          "title": "ラフォーレ原宿",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AC%E5%8E%9F%E5%AE%BF",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "ラフォーレ原宿",
+        "caption": "ラフォーレ原宿のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "東急プラザ原宿 ハラカド",
+      "category": "都市建築・クリエイティブ文化",
+      "address": "東京都渋谷区神宮前6-31-21",
+      "latitude": 35.668339,
+      "longitude": 139.704769,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=21029-42",
+      "source_url": "https://www.tokyu-plaza.com/harakado/access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "2024年開業の複合施設。表参道と明治通りが交わる角地に立ち、さまざまなクリエイターや商業文化が集まる。建築の立体的な外観とテラスが、街の新しい風景をつくっている。",
+      "visit_note": "館内店舗の地図代表点を使用。公開歩道で測定し、店舗への入店・購入は不要。横断歩道や駐車場出入口では立ち止まらず、催事時は現地誘導に従う。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Tokyu plaza omote-sando \"Harakado\".jpg",
+        "caption": "東急プラザ表参道ハラカド（2024年）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "表参道ヒルズ",
+      "category": "都市建築・住宅史",
+      "address": "東京都渋谷区神宮前4-12-10",
+      "latitude": 35.6673027,
+      "longitude": 139.7088209,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCQQA%2CJ%2CS6",
+      "source_url": "https://www.omotesandohills.com/access/train.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "旧同潤会青山アパートの跡地に誕生した複合施設。表参道の坂やケヤキ並木に沿う建築、内部の緩やかなスロープなどから、歴史ある街路と現代建築の関係を考えられる。",
+      "visit_note": "施設代表点。沿道の公開歩道から測定し、車道や住宅専用区域へ入らない。営業時間は店舗や催事によって異なる。混雑時は通行を優先し、購入は不要。",
+      "wikipedia": [
+        {
+          "title": "表参道ヒルズ",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A1%A8%E5%8F%82%E9%81%93%E3%83%92%E3%83%AB%E3%82%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "表参道ヒルズ",
+        "caption": "表参道ヒルズのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "原宿",
+    "region": "東京都渋谷区",
+    "edition": "山手線駅周辺ガイド Vol.25・JY19／2026年12月",
+    "subtitle": "杜の静けさと、若者文化・浮世絵・現代建築を訪ねる。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY19 原宿駅から明治神宮の杜、代々木公園と近代建築、竹下通り・表参道のファッション、浮世絵を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 25,
+    "station_code": "JY19",
+    "station_name": "原宿"
+  }
+}

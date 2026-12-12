@@ -1,0 +1,135 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000025",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "4e44dd4d8a5d720f4ca1d0d9da1337fac629c41a08402b56c16d2918491b6682",
+        "070af80b7d83466d2194d50b43ead7f93d427240ea3fed341e4243912f5f2dad",
+        48455,
+        17232
+      ],
+      "hashes": [
+        "6bf159da47c7fe5af9f5f3e64ad04540195b06f4d722876f5cf8b2d160c56d54",
+        "9ec1feabe6a3e16326d71d886f1ea18375314ab8440573b8d7722f8e7141f255",
+        48639,
+        17569
+      ],
+      "before": 8,
+      "after": 10,
+      "added": [
+        {
+          "spot": "SPOT008",
+          "name": "竹芝客船ターミナル",
+          "file": "竹芝客船ターミナル.jpg",
+          "caption": "竹芝客船ターミナル",
+          "source": "https://commons.wikimedia.org/wiki/File:%E7%AB%B9%E8%8A%9D%E5%AE%A2%E8%88%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB.jpg"
+        },
+        {
+          "spot": "SPOT010",
+          "name": "イタリア公園",
+          "file": "Italy Park in Tokyo, 2019 - 721.jpg",
+          "caption": "港区立イタリア公園（2019年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Italy_Park_in_Tokyo%2C_2019_-_721.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000026",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "9481b0c2d6ac3e24692fe466b828480f8d89228fb9e7160f85a5724cd25a2f7d",
+        "26a125bb85084b8455679bbd692f683ec429feb2ee3c77d38653fbbf8aa61890",
+        47018,
+        15016
+      ],
+      "hashes": [
+        "9f03a095c81f63199aa7d60ff922f42a7412908be60846e82ad54befd017df7a",
+        "d623ce1610d9c753d744965330d3b3fa36c097214ee07aa5e6f0f08d2b4b10b8",
+        47110,
+        15213
+      ],
+      "before": 3,
+      "after": 4,
+      "added": [
+        {
+          "spot": "SPOT008",
+          "name": "慶應義塾大学 三田キャンパス",
+          "file": "Keio University(mita) - East gate.jpg",
+          "caption": "慶應義塾大学三田キャンパス東門（2018年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Keio_University(mita)_-_East_gate.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000029",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "873d9368b1428b7457a402dd505e3991886aaf380451a2f4d3624c1eb8051304",
+        "47a6507cfc7303cf477baf1255b349a2d6b7faf3e76539743e6c95f6f2f2abda",
+        47890,
+        16176
+      ],
+      "hashes": [
+        "6425c695410cf1847732046b70326bae9ab72c2f63c802f01b661149870394db",
+        "d5eba7ac9dc3623e03870fa0c5159bc5053e0441bffd262a08ae0170b9c2b64b",
+        48442,
+        17163
+      ],
+      "before": 4,
+      "after": 10,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "恵比寿神社（恵比寿西）",
+          "file": "Ebisu jinja shrine - Shibuya ku 2025 Jan 7 - various.jpeg",
+          "caption": "恵比寿西の恵比寿神社（2025年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Ebisu_jinja_shrine_-_Shibuya_ku_2025_Jan_7_-_various.jpeg"
+        },
+        {
+          "spot": "SPOT003",
+          "name": "恵比寿東公園（タコ公園）",
+          "file": "Ebisu East Park, Tokyo - Feb 18, 2024.jpg",
+          "caption": "恵比寿東公園（2024年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Ebisu_East_Park%2C_Tokyo_-_Feb_18%2C_2024.jpg"
+        },
+        {
+          "spot": "SPOT004",
+          "name": "アメリカ橋公園",
+          "file": "アメリカ橋公園.jpg",
+          "caption": "アメリカ橋公園",
+          "source": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A9%8B%E5%85%AC%E5%9C%92.jpg"
+        },
+        {
+          "spot": "SPOT006",
+          "name": "YEBISU BREWERY TOKYO",
+          "file": "YEBISU BREWERY TOKYO.jpg",
+          "caption": "YEBISU BREWERY TOKYOの内部（2024年）",
+          "source": "https://commons.wikimedia.org/wiki/File:YEBISU_BREWERY_TOKYO.jpg"
+        },
+        {
+          "spot": "SPOT008",
+          "name": "恵比寿南一公園",
+          "file": "恵比寿南一公園.jpg",
+          "caption": "恵比寿南一公園",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%81%B5%E6%AF%94%E5%AF%BF%E5%8D%97%E4%B8%80%E5%85%AC%E5%9C%92.jpg"
+        },
+        {
+          "spot": "SPOT010",
+          "name": "渋谷氷川神社",
+          "file": "Shibuya Hikawa-jinjya11.JPG",
+          "caption": "渋谷氷川神社",
+          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Hikawa-jinjya11.JPG"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,328 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000021",
+  "title": "神田駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "神田駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都千代田区鍛冶町2丁目",
+      "latitude": 35.69175,
+      "longitude": 139.770833,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C100",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=538",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1919年に開業した駅。山手線、京浜東北線、中央線快速が乗り入れ、周囲に商店街や昔ながらの飲食店が広がる。高架の鉄道風景と働く人々の行き交う街を旅の起点にしたい。",
+      "visit_note": "駅の代表点。改札外の公開通路や歩道の安全な場所で測定し、鉄道敷地や車道に立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "神田駅 (東京都)",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E9%A7%85_(%E6%9D%B1%E4%BA%AC%E9%83%BD)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "神田駅 (東京都)",
+        "caption": "神田駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "佐竹稲荷神社",
+      "category": "神社・江戸文化",
+      "address": "東京都千代田区内神田3-10-1",
+      "latitude": 35.6911813,
+      "longitude": 139.7694137,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://migrade.jinja.in/kanto/tokyo/gy1407",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/255",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "秋田の佐竹藩の江戸屋敷に由来すると伝わる小さな神社。屋敷の移転後にも町の人々が社殿を再建し、火伏せの信仰を受け継いできた。街の路地で江戸の歴史に触れられる。",
+      "visit_note": "公開されている参拝場所または公共歩道から測定し、建物の敷地や通行を妨げない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "神田児童公園",
+      "category": "公園・街歩き",
+      "address": "東京都千代田区神田司町2-2",
+      "latitude": 35.69294,
+      "longitude": 139.76794,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/19087/%E7%A5%9E%E7%94%B0%E5%85%90%E7%AB%A5%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.chiyoda.lg.jp/documents/30242/koen-8.pdf",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "オフィス街にある区立公園。ケヤキやイチョウなどの木々、遊具や水景施設があり、地域の暮らしを感じながら歩く途中の休憩にも利用できる。",
+      "visit_note": "公園の公開範囲で測定し、遊具利用者の妨げにならない。子どもや利用者のプライバシーに配慮する。"
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "絶滅メディア博物館",
+      "category": "博物館・技術文化",
+      "address": "東京都千代田区内神田2-3-6 楓ビル1階",
+      "latitude": 35.68961,
+      "longitude": 139.76786,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/N13284174057",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/971",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "古いカメラや映像・音響機器、コンピューターなど、技術の進化の中で姿を消しつつあるメディアを集めた私設博物館。かつて身近だった機器を通して、情報技術の変遷を振り返れる。",
+      "visit_note": "撮影スタジオとしての利用に伴う一時閉館があるため、訪問前に公式の開館予定・料金を確認する。入口外の公開歩道で安全に測定する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "鎌倉橋",
+      "category": "橋・近代史",
+      "address": "東京都千代田区内神田1・2丁目〜大手町1・2丁目",
+      "latitude": 35.688837,
+      "longitude": 139.766729,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.djq.jp/bridge_liblary/river_nihombashi/tokyo_bridge_nihombashi014_kamakura.php",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/212",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "1929年に完成した日本橋川の震災復興橋。江戸城築城に使う石材の荷揚げ場に由来する地名を受け継ぎ、欄干には戦災の痕跡が残る。都市の歴史を静かに考える場所。",
+      "visit_note": "橋の代表点。公開歩道で立ち止まれる安全な場所から測定し、車道や欄干の外には出ない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kamakurabashi.JPG",
+        "caption": "日本橋川に架かる鎌倉橋"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "常盤橋公園",
+      "category": "史跡・公園",
+      "address": "東京都千代田区大手町2-7-2",
+      "latitude": 35.6861,
+      "longitude": 139.7699,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99202/",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/306",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "日本橋川沿いに残る江戸城常盤橋門跡の石垣と、近代の経済発展に関わった渋沢栄一の像が見どころ。石造りの橋や周囲の近代建築を眺め、時代の重なりを感じたい。",
+      "visit_note": "公園の公開部分で測定する。工事・文化財保護のための規制を守り、石垣や川沿いの立入禁止区域には入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "常盤橋公園.jpg",
+        "caption": "常盤橋公園（2024年）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "日本銀行金融研究所 貨幣博物館",
+      "category": "博物館・経済史",
+      "address": "東京都中央区日本橋本石町1-3-1",
+      "latitude": 35.68546,
+      "longitude": 139.77168,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://aroundus.com/p/171985964-bank-of-japan-currency-museum",
+      "source_url": "https://www.imes.boj.or.jp/cm/index.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "日本の古代から現代までのお金の変化を実物や資料から学べる博物館。古銭や紙幣の形、貨幣制度と社会との関係など、経済の歴史を身近に感じられる。",
+      "visit_note": "入館無料。通常9時30分〜16時30分（入館は16時まで）、月曜は祝休日を除いて休館。年末年始・臨時休館を公式サイトで確認する。座標は施設代表点。入口付近の公開歩道で測定し、警備区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "貨幣博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B2%A8%E5%B9%A3%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "貨幣博物館",
+        "caption": "日本銀行金融研究所 貨幣博物館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "三井記念美術館",
+      "category": "美術館・建築",
+      "address": "東京都中央区日本橋室町2-1-1 三井本館7階",
+      "latitude": 35.68684,
+      "longitude": 139.77307,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/N1420765471",
+      "source_url": "https://mitsui-museum.jp/guide/access.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "歴史ある三井家の美術品を収蔵する美術館。茶道具や絵画、工芸品などを通して日本と東アジアの美を味わえる。重要文化財の三井本館の建築も街歩きの見どころ。",
+      "visit_note": "美術館入口は日本橋三井タワー1階アトリウム。観覧は有料で展示替期間もある。屋外の公開歩道から測定し、営業日・入口と観覧条件を公式案内で確認する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。",
+      "wikipedia": [
+        {
+          "title": "三井記念美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "三井記念美術館",
+        "caption": "三井記念美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "福徳神社（芽吹稲荷）",
+      "category": "神社・商業文化",
+      "address": "東京都中央区日本橋室町2-4-14",
+      "latitude": 35.6872,
+      "longitude": 139.7744,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg505211/",
+      "source_url": "https://mebuki.jp/access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "日本橋室町の商業施設に囲まれながら信仰を伝える神社。芽吹稲荷の名でも親しまれ、かつて富くじが行われた歴史を持つ。現代的な街並みと社殿の対照が印象的。",
+      "visit_note": "参拝者の動線を妨げず、公開部分で測定する。授与所の時間などは公式案内を確認し、夜間は静かに参拝する。",
+      "wikipedia": [
+        {
+          "title": "福徳神社",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "福徳神社",
+        "caption": "福徳神社（芽吹稲荷）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "十思公園（伝馬町牢屋敷跡）",
+      "category": "公園・江戸史跡",
+      "address": "東京都中央区日本橋小伝馬町5-2",
+      "latitude": 35.6911,
+      "longitude": 139.7776,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/photo/2022/11/27/202211-article_68/",
+      "source_url": "https://www.chuo-kanko.or.jp/pages/other_details/119554",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "江戸時代の伝馬町牢屋敷の跡地の一部に設けられた公園。史跡や碑を訪ねながら、幕末までの江戸の社会と、この土地が現在の街へ変わった歴史をたどれる。",
+      "visit_note": "公園の公開部分から測定する。隣接施設の利用者に配慮し、史跡の保存区域や私有地には立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "十思公園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%80%9D%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "十思公園",
+        "caption": "十思公園（伝馬町牢屋敷跡）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "神田",
+    "region": "東京都千代田区・中央区",
+    "edition": "山手線駅周辺ガイド Vol.15・JY02／2026年12月",
+    "subtitle": "江戸の記憶と近代の商業・技術文化を訪ねる。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY02 神田駅から江戸の寺社と史跡、メディア技術、貨幣・美術文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 15,
+    "station_code": "JY02",
+    "station_name": "神田"
+  }
+}

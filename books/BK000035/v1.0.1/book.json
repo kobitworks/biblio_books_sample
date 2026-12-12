@@ -1,0 +1,328 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000035",
+  "title": "高田馬場駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "高田馬場駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都新宿区高田馬場1丁目",
+      "latitude": 35.7126768,
+      "longitude": 139.7037279,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CJ00",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=938",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1910年に開業した山手線の駅。西武新宿線と東京メトロ東西線も集まり、学生街と住宅街を結ぶ玄関口になっている。早稲田口と戸山口では周辺の街の表情が異なる。",
+      "visit_note": "駅の代表点。改札外の公開歩道で取得する。駅構内や改札前の混雑した場所で立ち止まらない。",
+      "wikipedia": [
+        {
+          "title": "高田馬場駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "高田馬場駅",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "BIGBOX高田馬場",
+      "category": "商業・都市文化",
+      "address": "東京都新宿区高田馬場1-35-3",
+      "latitude": 35.7125954,
+      "longitude": 139.7043015,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SA4C%2CJ%2CTWSLY",
+      "source_url": "https://www.seibu-shop.jp/baba/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "駅前を象徴する複合施設。買い物、食事、スポーツなどが一つの建物に集まり、学生や通勤客が行き交う高田馬場の日常を映している。",
+      "visit_note": "建物内のフィットネスクラブの地図代表点を建物の目安に採用。入館・購入は不要。屋外の公開歩道から測定する。駅との判定範囲が重なるため、スタンプはそれぞれ手動で取得する。",
+      "wikipedia": [],
+      "online_photo": {
+        "kind": "commons",
+        "file": "BIG BOX Takadanobaba 2023 July.jpg",
+        "caption": "BIGBOX高田馬場（2023年）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "戸塚地域センター",
+      "category": "地域交流・公共施設",
+      "address": "東京都新宿区高田馬場2-18-1",
+      "latitude": 35.7144215,
+      "longitude": 139.7050891,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S54HI%2CJ%2CW2FZD0",
+      "source_url": "https://www.city.shinjuku.lg.jp/kusei/totsuka01_000109.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "戸塚特別出張所と地域センターが入る地域活動の拠点。駅の北側へ歩くと、学生街のにぎわいから住民の生活を支える施設へと景色が変わる。",
+      "visit_note": "建物代表点。外観のみで楽しめる。施設の利用者・窓口利用者を優先し、公開歩道で操作する。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "早稲田松竹",
+      "category": "映画館・芸術文化",
+      "address": "東京都新宿区高田馬場1-5-16",
+      "latitude": 35.71163,
+      "longitude": 139.70821,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.aroundus.com/p/11749653-zao-dao-tian-song-zhu",
+      "source_url": "https://wasedashochiku.co.jp/access",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "早稲田通りに面した名画座。過去の名作や個性的な作品を二本立てなどで紹介する映画文化の拠点である。上映作品を調べ、街歩きと映画鑑賞を組み合わせても楽しい。",
+      "visit_note": "施設代表点。劇場外の公開歩道で取得する。観賞は任意で、上映日程・料金は公式サイトで確認する。列や入口をふさがない。",
+      "wikipedia": [
+        {
+          "title": "早稲田松竹",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E7%A8%B2%E7%94%B0%E6%9D%BE%E7%AB%B9",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "早稲田松竹",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "諏訪神社",
+      "category": "神社・地域史",
+      "address": "東京都新宿区高田馬場1-12-6",
+      "latitude": 35.708549,
+      "longitude": 139.70755,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.hayashi.asia/hayashi-map/?map_area=28",
+      "source_url": "https://koinomorisuwajinjya.com/access/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "かつて戸塚・大久保・百人町の鎮守とされた神社。街の発展を見守ってきた境内には緑が残り、地域の信仰と歴史を感じられる。",
+      "visit_note": "神社代表点。公式案内の開門時間は通常6時〜16時だが時期により変動する。境内外の公開歩道や許可された場所で取得し、参拝者を優先する。",
+      "wikipedia": [
+        {
+          "title": "諏訪神社 (新宿区)",
+          "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E7%A5%9E%E7%A4%BE_(%E6%96%B0%E5%AE%BF%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "諏訪神社 (新宿区)",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "高田馬場公園",
+      "category": "公園・住宅街",
+      "address": "東京都新宿区高田馬場4-22",
+      "latitude": 35.7107,
+      "longitude": 139.70109,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/20838/%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/midori01_002103.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "住宅街にある区立公園。ケヤキなどの大きな木や遊具があり、地域の人々が休息や運動に使う身近な緑地である。",
+      "visit_note": "公園代表点。公開園路から取得し、遊具を使う子どもや運動中の利用者の妨げにならないよう配慮する。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "下落合図書館",
+      "category": "図書館・地域文化",
+      "address": "東京都新宿区下落合1-9-8",
+      "latitude": 35.71581,
+      "longitude": 139.69894,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/106222/%E4%B8%8B%E8%90%BD%E5%90%88%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+      "source_url": "https://www.library.shinjuku.tokyo.jp/facility/shimoochiai/index.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "旧中央図書館跡地に開設された区立図書館。地域の伝統産業である染色業に関する資料など、地域ならではの情報に触れられる。",
+      "visit_note": "建物代表点。外の公開歩道で取得し、入館は任意。火曜を中心とした休館日や年末年始の開館予定は公式情報で確認する。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "下落合駅（西武新宿線）",
+      "category": "交通・街並み",
+      "address": "東京都新宿区下落合1-16-1",
+      "latitude": 35.7157612,
+      "longitude": 139.695363,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CY8E",
+      "source_url": "https://www.seiburailway.jp/railway/station/shimo-ochiai/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "高田馬場から西武新宿線で一駅の交通拠点。神田川に近く、住宅地の落ち着いた街並みと鉄道が交わる。高田馬場とは異なる駅周辺の生活風景に注目したい。",
+      "visit_note": "駅代表点。改札外の公開歩道で測定する。踏切・線路・車道に立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "下落合駅",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E8%90%BD%E5%90%88%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "下落合駅",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "高田馬場跡",
+      "category": "史跡・江戸の歴史",
+      "address": "東京都新宿区西早稲田3丁目12〜14付近",
+      "latitude": 35.711339,
+      "longitude": 139.713477,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000187600.html",
+      "source_url": "https://www.japan47go.travel/ja/detail/eb390f67-4c00-46b8-a1fb-f1f4a898e04a",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "江戸時代に武士が馬術を練習した馬場の跡。現在の駅名の由来を考える手がかりで、現代の早稲田通り周辺の街並みと昔の土地利用を重ねて想像できる。",
+      "visit_note": "史跡の範囲を示す概略代表点で、石碑や入口そのものの位置ではない。公開歩道のみで取得し、住宅や店舗の敷地に立ち入らない。座標出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）。",
+      "wikipedia": []
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "甘泉園公園",
+      "category": "庭園・江戸の歴史",
+      "address": "東京都新宿区西早稲田3-5",
+      "latitude": 35.711945,
+      "longitude": 139.716232,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t446",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/file15_03_00011.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "かつて徳川御三卿の清水家の下屋敷だった場所に整備された日本庭園。池を巡る園路と季節の草木から、都心に残る庭園文化を味わえる。",
+      "visit_note": "公園代表点。開園時間は3〜10月7〜19時、11〜2月7〜17時。公開園路で取得し、池や植栽に入らない。閉園時に無理に取得しない。",
+      "wikipedia": [
+        {
+          "title": "甘泉園公園",
+          "url": "https://ja.wikipedia.org/wiki/%E7%94%98%E6%B3%89%E5%9C%92%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "甘泉園公園",
+        "caption": "Wikipedia画像候補（対象・権利・出典を取得時に確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "高田馬場",
+    "region": "東京都新宿区",
+    "edition": "山手線駅周辺ガイド Vol.29・JY15／2026年12月",
+    "subtitle": "学生街の映画文化、江戸の馬場跡と地域の緑を訪ねる。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY15 高田馬場駅から駅前施設、名画座、神社、図書館、公園、歴史的な馬場跡を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 29,
+    "station_code": "JY15",
+    "station_name": "高田馬場"
+  }
+}
