@@ -1,0 +1,352 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000019",
+  "title": "御徒町駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "御徒町駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都台東区上野5丁目",
+      "latitude": 35.7069854,
+      "longitude": 139.7746111,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CZW0",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=355",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1925年に開業した山手線・京浜東北線の駅。北口には商店街が広がり、南口からは広場と高架下の工房街へ歩ける。上野とは異なる、商いの街の表情を探してみよう。",
+      "visit_note": "改札外の公開通路・歩道で測定する。ホームや車道へ立ち入らない。駅の代表点であり改札の実測点ではない。",
+      "wikipedia": [
+        {
+          "title": "御徒町駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%BE%92%E7%94%BA%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "御徒町駅",
+        "caption": "御徒町駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "おかちまちパンダ広場",
+      "category": "広場・街歩き",
+      "address": "東京都台東区上野3丁目26番地",
+      "latitude": 35.70675,
+      "longitude": 139.77415,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/W481145389",
+      "source_url": "https://www.city.taito.lg.jp/kenchiku/jutaku/oshirase/okachimachipandahiro.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "御徒町駅南口前の歩行者広場。パンダ像が街の目印となり、イベントの舞台としても親しまれている。人々が待ち合わせたり一息ついたりする駅前の空間だ。",
+      "visit_note": "イベントや設営中の規制を守り、安全な公開部分で測定する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Okachimachi Panda Park Skate rink (38658796105).jpg",
+        "caption": "おかちまちパンダ広場の冬季スケートリンク（2018年）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "摩利支天 徳大寺",
+      "category": "寺院・江戸文化",
+      "address": "東京都台東区上野4-6-2",
+      "latitude": 35.7085611,
+      "longitude": 139.7743917,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%A4%A7%E5%AF%BA",
+      "source_url": "https://marishiten-tokudaiji.com/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "江戸時代初期に創建された日蓮宗の寺院。摩利支天を祀り、古くから商いの街で信仰を集めてきた。アメ横近くのにぎわいの中にある静かな祈りの場。",
+      "visit_note": "寺院の公開時間と参拝者に配慮する。階段・参道の混雑時は無理に測定しない。",
+      "wikipedia": [
+        {
+          "title": "徳大寺",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%A4%A7%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "徳大寺",
+        "caption": "摩利支天 徳大寺のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "燕湯",
+      "category": "銭湯・建築文化",
+      "address": "東京都台東区上野3-14-5",
+      "latitude": 35.7055686,
+      "longitude": 139.772863,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.1010.or.jp/map/item/item-cnt-82",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1324",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "昔ながらの屋根や高い天井が印象的な銭湯。国の登録有形文化財としても知られ、昭和の生活文化が街の日常に残っていることを感じられる。",
+      "visit_note": "外観は公共の歩道から鑑賞する。浴場内での撮影・GPS操作は行わない。入浴は有料で、月曜・火曜休業など最新の営業案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "燕湯",
+          "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E6%B9%AF",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "燕湯",
+        "caption": "燕湯のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "2k540 AKI-OKA ARTISAN",
+      "category": "工芸・ものづくり",
+      "address": "東京都台東区上野5-9",
+      "latitude": 35.70359,
+      "longitude": 139.77411,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/W505280804",
+      "source_url": "https://www.jrtk.jp/2k540/outline/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "秋葉原と御徒町を結ぶ鉄道高架下に、工房を兼ねた店舗が並ぶ。革製品や装身具など、作り手の工夫を身近に感じられる場所。施設名には東京駅からの距離が込められている。",
+      "visit_note": "共用通路の開放時間と水曜定休等を確認し、店舗の作業を妨げない。高架下ではGPSが不安定な場合があるため安全な公開場所で測定する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "2k540 AKI-OKA ARTISAN, Tokyo - Nov 29, 2013.jpg",
+        "caption": "2k540の入口（2013年撮影、keyaki / Wikimedia Commons、CC BY-SA 2.0。取得時に権利確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "松坂屋上野店",
+      "category": "商業史・建築",
+      "address": "東京都台東区上野3-29-5",
+      "latitude": 35.7075,
+      "longitude": 139.77333,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%9D%82%E5%B1%8B%E4%B8%8A%E9%87%8E%E5%BA%97",
+      "source_url": "https://www.culture.city.taito.lg.jp/ja/facilities/00001c0000000000000200000054006f",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "江戸時代からこの街で商いを続ける老舗百貨店。1929年に建てられた本館には、改修を経ながらも昔の建築の面影が残る。買い物だけでなく街の歴史にも目を向けたい。",
+      "visit_note": "外観は公開歩道から確認し、入口をふさがない。営業時間や年始休業は公式案内で確認する。",
+      "wikipedia": [
+        {
+          "title": "松坂屋上野店",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%9D%82%E5%B1%8B%E4%B8%8A%E9%87%8E%E5%BA%97",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "松坂屋上野店",
+        "caption": "松坂屋上野店のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "鈴本演芸場",
+      "category": "寄席・大衆芸能",
+      "address": "東京都台東区上野2-7-12",
+      "latitude": 35.70917,
+      "longitude": 139.77305,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/N1828058916",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1032",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "1857年に始まった歴史ある寄席。落語を中心に漫才や曲芸などの舞台芸能を楽しめる。上野広小路に根付く笑いと語りの文化を感じるスポット。",
+      "visit_note": "公演には入場料が必要。入口の外の安全な歩道で測定し、観客の列を妨げない。演目や開演時刻は公式案内を確認する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。",
+      "wikipedia": [
+        {
+          "title": "鈴本演芸場",
+          "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%AC%E6%BC%94%E8%8A%B8%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "鈴本演芸場",
+        "caption": "鈴本演芸場のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "湯島天満宮（湯島天神）",
+      "category": "神社・学問",
+      "address": "東京都文京区湯島3-30-1",
+      "latitude": 35.7077902,
+      "longitude": 139.7678061,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W3%2CJ%2CVA",
+      "source_url": "https://www.yushimatenjin.or.jp/access/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "学問の神として知られる菅原道真を祀る神社。梅の季節や受験期には参拝者が集まる。台地へ上がる坂や境内の景色も、湯島らしい街歩きの見どころ。",
+      "visit_note": "代表座標は入口の実測値ではない。公開参道・境内で安全に測定し、参拝の列や坂の通行を妨げない。",
+      "wikipedia": [
+        {
+          "title": "湯島天満宮",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "湯島天満宮",
+        "caption": "湯島天満宮（湯島天神）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "旧岩崎邸庭園",
+      "category": "庭園・近代建築",
+      "address": "東京都台東区池之端1-3-45",
+      "latitude": 35.7095121,
+      "longitude": 139.7676391,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC54Q%2CJ%2CN7",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1031",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "三菱の岩崎家の旧邸宅と庭園。洋館と和館が近代の住まいの文化を伝え、ジョサイア・コンドルによる洋館の意匠も見どころ。御徒町から西へ足を延ばす価値がある。",
+      "visit_note": "入園は有料。通常9時〜17時、最終入園16時30分、12月29日〜1月1日休園。施設代表点のため無料範囲から取得できるかは未検証。立入禁止区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "旧岩崎邸庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%B2%A9%E5%B4%8E%E9%82%B8%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "旧岩崎邸庭園",
+        "caption": "旧岩崎邸庭園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "竹町公園",
+      "category": "公園・地域文化",
+      "address": "東京都台東区台東4-21-3",
+      "latitude": 35.70576,
+      "longitude": 139.78033,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/W166180328",
+      "source_url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/shokai/koenshozaichi.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "新御徒町方面にある区立公園。竹を意匠に取り入れた施設や広場があり、住宅街の日常を感じられる。近くの佐竹商店街にも足を延ばして、下町の商いを楽しみたい。",
+      "visit_note": "公園の公開部分から測定する。隣接する学校の敷地には入らず、子どもや利用者のプライバシーに配慮する。 座標出典：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    }
+  ],
+  "guide": {
+    "place_name": "御徒町",
+    "region": "東京都台東区・文京区",
+    "edition": "山手線駅周辺ガイド Vol.13・JY04／2026年12月",
+    "subtitle": "商いと職人の技、江戸の信仰と下町の暮らしを訪ねる。",
+    "modified": "2026-12-12T08:55:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY04 御徒町駅から江戸の寺社、老舗百貨店、寄席、銭湯とものづくりの街を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 13,
+    "station_code": "JY04",
+    "station_name": "御徒町"
+  }
+}

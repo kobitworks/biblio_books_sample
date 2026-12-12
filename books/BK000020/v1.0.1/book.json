@@ -1,0 +1,359 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000020",
+  "title": "秋葉原駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "秋葉原駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都千代田区外神田1丁目",
+      "latitude": 35.6983223,
+      "longitude": 139.7730186,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C400",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=41",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1890年に開業した駅。山手線と京浜東北線、中央・総武線各駅停車が交差し、立体的な鉄道風景が街を特徴づける。電気街口と昭和通り側で異なる街並みを見比べたい。",
+      "visit_note": "駅の代表点。改札外の公開通路や歩道で測定し、鉄道敷地や車道には立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "秋葉原駅",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "秋葉原駅",
+        "caption": "秋葉原駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "秋葉原ラジオ会館",
+      "category": "電気街・ホビー文化",
+      "address": "東京都千代田区外神田1-15-16",
+      "latitude": 35.69787,
+      "longitude": 139.771883,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=21086-8",
+      "source_url": "https://akihabara-radiokaikan.co.jp/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "電気街口のランドマーク。電子機器や音響製品の文化を背景に、模型、カード、フィギュアなど多様な趣味の専門店が集まる。秋葉原の商業文化の変化を感じられる場所。",
+      "visit_note": "同館内店舗の地図代表点を使用。施設入口の実測点ではない。営業時間は公式案内を確認し、入口をふさがず公共の歩道から測定する。",
+      "wikipedia": [
+        {
+          "title": "秋葉原ラジオ会館",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F%E3%83%A9%E3%82%B8%E3%82%AA%E4%BC%9A%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "秋葉原ラジオ会館",
+        "caption": "秋葉原ラジオ会館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "秋葉原UDX",
+      "category": "都市建築・街歩き",
+      "address": "東京都千代田区外神田4-14-1",
+      "latitude": 35.700617,
+      "longitude": 139.772622,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1405388n",
+      "source_url": "https://udx.jp/about/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "2006年に完成した複合施設。駅につながる歩行者動線、飲食店や催事会場、オフィスが集まり、再開発によって生まれた秋葉原の新しい風景を代表する。",
+      "visit_note": "一般公開された広場や通路から測定する。催事の入場条件や営業時間を確認し、オフィス専用区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "秋葉原UDX",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9FUDX",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "秋葉原UDX",
+        "caption": "秋葉原UDXのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "神田明神（神田神社）",
+      "category": "神社・江戸文化",
+      "address": "東京都千代田区外神田2-16-2",
+      "latitude": 35.7021474,
+      "longitude": 139.7679616,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W3%2CJ%2CCA",
+      "source_url": "https://www.kandamyoujin.or.jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "神田や日本橋、秋葉原などの氏神として親しまれてきた神社。華やかな社殿と境内の文化交流施設を通じ、江戸の信仰と現代の街の文化が隣り合う様子を楽しめる。",
+      "visit_note": "参拝者の動線を妨げず、公開参道や境内から測定する。祭礼や年末年始の混雑時は誘導に従う。座標は施設代表点。",
+      "wikipedia": [
+        {
+          "title": "神田神社",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "神田神社",
+        "caption": "神田明神（神田神社）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "湯島聖堂",
+      "category": "史跡・学問",
+      "address": "東京都文京区湯島1-4-25",
+      "latitude": 35.700808,
+      "longitude": 139.766456,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000206200.html",
+      "source_url": "https://www.city.bunkyo.lg.jp/b014/p003755.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "孔子を祀る聖堂。徳川綱吉の時代に整えられ、江戸の幕府直轄の学問所や明治の師範学校へとつながる歴史を持つ。黒を基調とする建築は近隣の神田明神と対照的。",
+      "visit_note": "公開時間・年末年始休業を確認。代表点は門の実測位置ではない。閉門中は外から確認し、立入禁止区域には入らない。座標出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0。",
+      "wikipedia": [
+        {
+          "title": "湯島聖堂",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B3%B6%E8%81%96%E5%A0%82",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "湯島聖堂",
+        "caption": "湯島聖堂のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "万世橋",
+      "category": "橋・近代建築",
+      "address": "東京都千代田区外神田1丁目〜神田須田町1丁目",
+      "latitude": 35.6971,
+      "longitude": 139.770968,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.djq.jp/bridge_liblary/river_kanda/tokyo_bridge_kanda144_mansei.php",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/690",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1930年に完成した神田川の橋。装飾的な橋灯とアーチが特徴で、周囲の赤れんがの鉄道高架とともに、近代東京の交通の歴史を物語る。",
+      "visit_note": "橋の代表点。車道や川へは入らず、橋の公開歩道の安全な場所で操作する。",
+      "wikipedia": [
+        {
+          "title": "万世橋",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E4%B8%96%E6%A9%8B",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "万世橋",
+        "caption": "万世橋のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "昌平橋",
+      "category": "橋・鉄道風景",
+      "address": "東京都千代田区外神田1・2丁目〜神田淡路町2丁目",
+      "latitude": 35.698359,
+      "longitude": 139.768876,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.djq.jp/bridge_liblary/river_kanda/tokyo_bridge_kanda143_syohei.php",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/204",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "神田川を渡る橋で、現在の橋は1928年に架けられたもの。名前は孔子の故郷にちなんでいると伝わる。川と鉄道路線が交わる地形を眺めながら、江戸から近代への移り変わりを考えたい。",
+      "visit_note": "橋の代表点。歩行者用通路の安全な場所で測定し、車道・欄干の外には出ない。",
+      "wikipedia": [
+        {
+          "title": "昌平橋",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%8C%E5%B9%B3%E6%A9%8B",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "昌平橋",
+        "caption": "昌平橋のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "柳森神社",
+      "category": "神社・民俗文化",
+      "address": "東京都千代田区神田須田町2-25",
+      "latitude": 35.696778,
+      "longitude": 139.7729883,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://migrade.jinja.in/single/118796.html",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/88",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "太田道灌にゆかりがあると伝わる神田川沿いの神社。境内の福寿社は狸の信仰でも知られる。高層建築と鉄道に囲まれながら、土地の記憶を今に残している。",
+      "visit_note": "神社の公開時間と参拝者に配慮する。境内が閉まっている場合は公共の歩道から確認する。川沿いの柵を越えない。",
+      "wikipedia": [
+        {
+          "title": "柳森神社",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%A3%AE%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "柳森神社",
+        "caption": "柳森神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "和泉公園",
+      "category": "公園・自然",
+      "address": "東京都千代田区神田和泉町1-300",
+      "latitude": 35.699,
+      "longitude": 139.7791,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506578/",
+      "source_url": "https://www.city.chiyoda.lg.jp/documents/30242/koen-19.pdf",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "駅の東側にある区立公園。芝生や樹木が街の中に開放的な空間をつくり、遊具や健康器具も備える。電気街から少し離れた地域の日常を感じられる。",
+      "visit_note": "公園の公開部分から測定し、隣接する学校・子ども関連施設の敷地には入らない。公園利用者のプライバシーに配慮する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "千代田区立和泉公園.jpg",
+        "caption": "千代田区立和泉公園（2025年）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "佐久間公園（ラジオ体操会発祥の地）",
+      "category": "公園・生活史",
+      "address": "東京都千代田区神田佐久間町3-21",
+      "latitude": 35.6976,
+      "longitude": 139.7792,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506567/",
+      "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/83",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "地元の人々による早朝のラジオ体操会の草分けとなった場所。園内の記念碑は、放送と健康づくりが地域の暮らしに結び付いた歴史を伝えている。",
+      "visit_note": "記念碑の実測点ではなく公園の代表点。公開された園内で測定し、遊具の利用者や体操の参加者の妨げにならないようにする。"
+    }
+  ],
+  "guide": {
+    "place_name": "秋葉原",
+    "region": "東京都千代田区・文京区",
+    "edition": "山手線駅周辺ガイド Vol.14・JY03／2026年12月",
+    "subtitle": "電気街の文化と江戸の記憶、神田川の風景を巡る。",
+    "modified": "2026-12-12T08:55:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY03 秋葉原駅から電気街とホビー文化、神田の寺社、神田川の橋と地域の公園を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 14,
+    "station_code": "JY03",
+    "station_name": "秋葉原"
+  }
+}
