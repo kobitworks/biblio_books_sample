@@ -1,0 +1,216 @@
+{
+  "book_id": "BK000007",
+  "version": "1.0.1",
+  "previous": {
+    "version": "1.0.0",
+    "hashes": [
+      "983786900165f3f7b88526c5a4f789cd9865984d41595b069006baaecf000928",
+      "0734de9042639c9e1986bb04ad5406e0b93575b993fed8c81d61c41a0d808bf2",
+      50841,
+      15692
+    ]
+  },
+  "hashes": [
+    "a2599470e3a5fa44599e6720cb41d795cdc526a4bc7fb63aaed21b0c209e61fa",
+    "fecc067e580b0a3391cabae02904531afe829ec06266378ee52ab179867ec96c",
+    51617,
+    20896
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49034974659",
+  "subject_review": "Matched file descriptions and known place categories/addresses; no claim of live device rendering or on-site GPS verification.",
+  "retired": [
+    {
+      "old_id": "SPOT002",
+      "old_name": "五反田公園",
+      "new_id": "SPOT011",
+      "new_name": "薬師寺東京別院"
+    },
+    {
+      "old_id": "SPOT006",
+      "old_name": "五反田ふれあい水辺広場",
+      "new_id": "SPOT012",
+      "new_name": "大崎広小路駅"
+    },
+    {
+      "old_id": "SPOT007",
+      "old_name": "御成橋公園",
+      "new_id": "SPOT013",
+      "new_name": "立正大学品川キャンパス（外観）"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "五反田文化センター",
+      "new_id": "SPOT014",
+      "new_name": "五反田TOCビル"
+    },
+    {
+      "old_id": "SPOT010",
+      "old_name": "氷川神社（西五反田）",
+      "new_id": "SPOT015",
+      "new_name": "袖ヶ崎神社"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "五反田駅",
+      "stamp_id": "STAMP001",
+      "lat": 35.626389,
+      "lon": 139.723472,
+      "photo_review": {
+        "file": "JR Gotanda Station - East exit - May 1 2021 various 14 23 33 805000.jpeg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JR_Gotanda_Station_-_East_exit_-_May_1_2021_various_14_23_33_805000.jpeg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "薬師寺東京別院",
+      "stamp_id": "STAMP011",
+      "lat": 35.628364,
+      "lon": 139.722183,
+      "photo_review": {
+        "file": "Yakushi-ji Tokyo Betsuin.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yakushi-ji_Tokyo_Betsuin.jpg",
+        "author": "Beryllium Transistor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "ねむの木の庭",
+      "stamp_id": "STAMP003",
+      "lat": 35.630306,
+      "lon": 139.722472,
+      "photo_review": {
+        "file": "Nemunoki no niwa higashigotanda.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nemunoki_no_niwa_higashigotanda.JPG",
+        "author": "Kamemaru2000",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "池田山公園",
+      "stamp_id": "STAMP004",
+      "lat": 35.632361,
+      "lon": 139.7235,
+      "photo_review": {
+        "file": "Ikedayama Park - Shinagawa, Tokyo - DSC00956.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikedayama_Park_-_Shinagawa%2C_Tokyo_-_DSC00956.JPG",
+        "author": "Daderot",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "雉子神社",
+      "stamp_id": "STAMP005",
+      "lat": 35.62889,
+      "lon": 139.726806,
+      "photo_review": {
+        "file": "Kizi jinja.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kizi_jinja.JPG",
+        "author": "Jerry fish tkc",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "大崎広小路駅",
+      "stamp_id": "STAMP012",
+      "lat": 35.622797,
+      "lon": 139.722869,
+      "photo_review": {
+        "file": "Osaki-Hirokoji Station - 2022 Dec 4 various.jpeg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaki-Hirokoji_Station_-_2022_Dec_4_various.jpeg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT013",
+      "name": "立正大学品川キャンパス（外観）",
+      "stamp_id": "STAMP013",
+      "lat": 35.6207155,
+      "lon": 139.7230359,
+      "photo_review": {
+        "file": "Rissho Shinagawa Yamate ave.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rissho_Shinagawa_Yamate_ave.jpg",
+        "author": "Kaze315",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "五反田JPビルディング",
+      "stamp_id": "STAMP008",
+      "lat": 35.6224583,
+      "lon": 139.7219589,
+      "photo_review": {
+        "file": "Gotanda JP Building.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gotanda_JP_Building.jpg",
+        "author": "運動会プロテインパワー",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT014",
+      "name": "五反田TOCビル",
+      "stamp_id": "STAMP014",
+      "lat": 35.621434,
+      "lon": 139.718477,
+      "photo_review": {
+        "file": "TOC buildings in Gotanda.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOC_buildings_in_Gotanda.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT015",
+      "name": "袖ヶ崎神社",
+      "stamp_id": "STAMP015",
+      "lat": 35.6304167,
+      "lon": 139.7291111,
+      "photo_review": {
+        "file": "Sodegasaki shrine, Shinagawa, Tokyo - Jul 9, 2005 (1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sodegasaki_shrine%2C_Shinagawa%2C_Tokyo_-_Jul_9%2C_2005_(1).jpg",
+        "author": "Colin McMillen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
