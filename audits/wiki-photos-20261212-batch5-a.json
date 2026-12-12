@@ -1,0 +1,93 @@
+{
+  "sourceCommit": "c009d4dfe5f70ddd7a687dc57416239fff4f15c1",
+  "appBase": "9788f09d9dc19e71f614b932c91ef2c96c9410f8",
+  "checked": "2026-12-12",
+  "note": "Matched individual Commons file page and license; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000019",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "9ee2fe657729ff18e2c736c5ee56dad5725f1e79a664dc3fd0b49e919f0b9384",
+        "0bba8cac1a7240889efeedc77368360de74b49ca0de3f7d80ec149224f8af9c7",
+        47374,
+        16254
+      ],
+      "hashes": [
+        "7655902befa18ceb9198539cf58c2aa76f0ccb3c8a36584bede87aa53cdedffe",
+        "98ae02320a18263fd848a3df857547cfa86d346b8cf2978803b95ac676ba1c12",
+        47466,
+        16480
+      ],
+      "before": 8,
+      "after": 9,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "おかちまちパンダ広場",
+          "file": "Okachimachi Panda Park Skate rink (38658796105).jpg",
+          "caption": "おかちまちパンダ広場の冬季スケートリンク（2018年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Okachimachi_Panda_Park_Skate_rink_(38658796105).jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000020",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "e9cd99b91057f49254920a787fbb1383059713c95cdc61730a458355f6f61abc",
+        "9e628378200a81cb34f395bef4bf2846392076ae3b4adbeeed3ac3addcccfb0e",
+        47440,
+        16245
+      ],
+      "hashes": [
+        "52745c09cde3e31be57124894155e4c2e65de6b7e6c669d1fd9d0a175704b176",
+        "1c4971f5bb0f92d0d0ed7fa7d7903a2d4ace0138c0c0098c30a754ae37b9bcb2",
+        47532,
+        16418
+      ],
+      "before": 8,
+      "after": 9,
+      "added": [
+        {
+          "spot": "SPOT009",
+          "name": "和泉公園",
+          "file": "千代田区立和泉公園.jpg",
+          "caption": "千代田区立和泉公園（2025年）",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%AB%8B%E5%92%8C%E6%B3%89%E5%85%AC%E5%9C%92.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000028",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "20a7e0673acb753ea7aba2ff74541ed2ae396e511276444ae136662f1a7c3736",
+        "fa93ca8541343d0f231be10edd9055a9a780f8b87ba9b7f3375f6934d1b6e126",
+        48770,
+        17621
+      ],
+      "hashes": [
+        "59024663be8e712f8101fb44f79d0f6e72bade32a3b45b8a3b5be278b4a372f2",
+        "7abddc07447a84d13b7620f43e3f09c366d70ba844440b4b329d9e0548d827d1",
+        48862,
+        17803
+      ],
+      "before": 8,
+      "after": 9,
+      "added": [
+        {
+          "spot": "SPOT004",
+          "name": "目黒新橋",
+          "file": "Meguro-shimbashi 2023-10-01 01.jpg",
+          "caption": "目黒川に架かる目黒新橋（2023年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Meguro-shimbashi_2023-10-01_01.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
