@@ -1,0 +1,364 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000025",
+  "title": "浜松町駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "浜松町駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都港区海岸1丁目",
+      "latitude": 35.6555397,
+      "longitude": 139.7572286,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C200",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=1248",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1909年12月16日開業の駅。山手線と京浜東北線が停車し、東京モノレールへの乗り換えもできる。西へ向かえば芝の寺社、東へ向かえば庭園と東京湾の水辺が広がる。交通と文化が交わる街の散策をここから始めたい。",
+      "visit_note": "駅の代表点。改札外の公開通路・歩道で測定し、ホーム、鉄道敷地や車道に入らない。駅周辺の工事や通行案内に従う。",
+      "wikipedia": [
+        {
+          "title": "浜松町駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E7%94%BA%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "浜松町駅",
+        "caption": "浜松町駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "旧芝離宮恩賜庭園（サービスセンター付近）",
+      "category": "庭園・江戸文化",
+      "address": "東京都港区海岸1-4-1",
+      "latitude": 35.655798,
+      "longitude": 139.758038,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://tokyotouristinfo.com/detail/M0128",
+      "source_url": "https://www.tokyo-park.or.jp/park/kyu-shiba-rikyu/index.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "江戸初期の大名庭園を受け継ぐ国指定名勝。池を巡る園路から、山や渓谷を小さな空間に表現した石組を見比べると面白い。近代的なビル群の足元に、庭園の長い歴史が残る。",
+      "visit_note": "サービスセンター付近の代表点。入園は一般有料、通常9時〜17時（最終入園16時30分）、12月29日〜1月1日休園。護岸補修は2026年11月26日に終了。八ッ橋は2026年12月14〜23日補修予定（早期開放の場合あり、https://www.tokyo-park.or.jp/park/kyu-shiba-rikyu/news/2026/park_info_32.html）。公開園路または入口付近の安全な場所で測定し、閉鎖区画・水辺に立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "旧芝離宮恩賜庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E8%8A%9D%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "旧芝離宮恩賜庭園",
+        "caption": "旧芝離宮恩賜庭園（サービスセンター付近）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "芝大神宮",
+      "category": "神社・地域文化",
+      "address": "東京都港区芝大門1-12-7",
+      "latitude": 35.65762,
+      "longitude": 139.753072,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-pn0000374",
+      "source_url": "https://www.shibadaijingu.com/access/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "天照大御神と豊受大神を祀る神社。関東のお伊勢さまとして親しまれ、芝の街の暮らしに深く結びついてきた。ビルの間の石段を上がると、オフィス街とは異なる静かな空間に出会える。",
+      "visit_note": "施設代表点。公開参道や境内から測定し、参拝者の動線を妨げない。祭事・授与所の時間は公式案内を確認する。",
+      "wikipedia": [
+        {
+          "title": "芝大神宮",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "芝大神宮",
+        "caption": "芝大神宮のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "増上寺",
+      "category": "寺院・江戸史",
+      "address": "東京都港区芝公園4-7-35",
+      "latitude": 35.657348,
+      "longitude": 139.748157,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1401790",
+      "source_url": "https://www.zojoji.or.jp/keidai/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "浄土宗の大本山で、徳川家の菩提寺としても知られる。大殿と東京タワーが重なる景色は、江戸の歴史と現代の東京が同じ場所に息づくことを感じさせる。宝物展示室や将軍家墓所も歴史を知る手がかりになる。",
+      "visit_note": "大殿周辺の施設代表点。三解脱門は2032年頃まで保存修理中で通路が狭い（https://www.zojoji.or.jp/news/1339.html）。門付近で立ち止まらず、広い公開部分で測定する。墓所・展示室は別途拝観料等を確認。工事区域、法要・非公開区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "増上寺",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E4%B8%8A%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "増上寺",
+        "caption": "増上寺のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "芝東照宮",
+      "category": "神社・歴史",
+      "address": "東京都港区芝公園4-8-10",
+      "latitude": 35.6551028,
+      "longitude": 139.7485972,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.shibatoshogu.com/access/",
+      "source_url": "https://www.shibatoshogu.com/access/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "1617年創建とされる徳川家康を祀る神社。芝公園の緑のそばで江戸幕府の始まりに思いを巡らせることができる。増上寺とは別の境内なので、案内を確かめながら訪れたい。",
+      "visit_note": "公式サイトの度分秒座標を十進度に換算。公開参道や境内から安全に測定する。参拝者の通行を妨げず、閉門時や祭事の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "芝東照宮",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%9D%B1%E7%85%A7%E5%AE%AE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "芝東照宮",
+        "caption": "芝東照宮のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "芝丸山古墳（都立芝公園）",
+      "category": "史跡・公園",
+      "address": "東京都港区芝公園4丁目",
+      "latitude": 35.655438,
+      "longitude": 139.747816,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000123800.html",
+      "source_url": "https://www.gotokyo.org/jp/spot/423/index.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "都立芝公園に残る大規模な前方後円墳。都心の樹木に囲まれた丘には、江戸よりもはるかに古い時代の記憶が残っている。周辺の公開園路から地形を観察してみよう。",
+      "visit_note": "古墳群の代表座標。公開園路から測定し、斜面や植栽、保護柵の内側には入らない。取得できなければ見送る。座標出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0。",
+      "wikipedia": [
+        {
+          "title": "芝丸山古墳",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E4%B8%B8%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "芝丸山古墳",
+        "caption": "芝丸山古墳（都立芝公園）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "東京タワー",
+      "category": "展望塔・近代建築",
+      "address": "東京都港区芝公園4-2-8",
+      "latitude": 35.658636,
+      "longitude": 139.745407,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1300505",
+      "source_url": "https://www.tokyotower.co.jp/access/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "1958年に完成した高さ333mの電波塔。鉄骨の格子と白・オレンジの塗装が東京の景観を形づくってきた。展望台から街を見渡すだけでなく、足元から塔の構造を眺めても楽しめる。",
+      "visit_note": "駅から少し離れた施設代表点。地上の公開歩道や広場で測定する。展望台の利用は有料だがスタンプ取得のための展望台入場は不要。駐車場の車路・業務区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "東京タワー",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京タワー",
+        "caption": "東京タワーのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "竹芝客船ターミナル",
+      "category": "港湾・島しょ文化",
+      "address": "東京都港区海岸1-16-1",
+      "latitude": 35.654009,
+      "longitude": 139.762563,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t251",
+      "source_url": "https://www.tptc.co.jp/terminal/access",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "伊豆諸島・小笠原方面の船旅の玄関口。船の発着や湾岸の景色、島々の物産から、東京が海と島を含む地域であることを実感できる。旅の出発を待つ人々が集まる港の雰囲気も見どころ。",
+      "visit_note": "ターミナル内の物産店「東京愛らんど」の地図代表点を使用。入店や乗船は不要。公開された陸側の広場や通路で測定し、乗船専用区画や岸壁・車路には入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "竹芝客船ターミナル.jpg",
+        "caption": "竹芝客船ターミナル"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "ウォーターズ竹芝",
+      "category": "水辺・舞台芸術",
+      "address": "東京都港区海岸1-10-30",
+      "latitude": 35.6562681,
+      "longitude": 139.7623649,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCCWH%2CJ%2C320",
+      "source_url": "https://waters-takeshiba.jp/access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "劇場、商業施設、ホテルなどが集まる水辺の複合施設。公開デッキから湾岸のビル群や船を眺め、舞台芸術と水辺の再開発が結びついた街並みを楽しめる。",
+      "visit_note": "施設代表点。公開デッキや歩道から測定し、劇場の入場列を妨げない。閉鎖区域や船着場の専用区画、岸壁の柵の外には入らない。",
+      "wikipedia": [
+        {
+          "title": "WATERS takeshiba",
+          "url": "https://ja.wikipedia.org/wiki/WATERS_takeshiba",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "WATERS takeshiba",
+        "caption": "ウォーターズ竹芝のWikipedia代表画像（取得時に出典・権利を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "イタリア公園",
+      "category": "公園・国際交流",
+      "address": "東京都港区東新橋1-10-20",
+      "latitude": 35.6595,
+      "longitude": 139.759194,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.wikidata.org/wiki/Q76860005",
+      "source_url": "https://www.city.minato.tokyo.jp/shisetsu/koen/shiba/03.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "日本におけるイタリア2001年を記念して整備された公園。整然とした花壇や噴水、彫刻を備えた庭園風の空間で、旧芝離宮の日本庭園とは異なる造形を見比べられる。",
+      "visit_note": "公園の代表点。公開部分から測定し、花壇や噴水の内部には入らない。座標出典：Wikidata Q76860005（CC0）、参照 https://www.ikou-go-to-japan.com/en/spot/q76860005/。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Italy Park in Tokyo, 2019 - 721.jpg",
+        "caption": "港区立イタリア公園（2019年）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "浜松町",
+    "region": "東京都港区",
+    "edition": "山手線駅周辺ガイド Vol.19・JY28／2026年12月",
+    "subtitle": "芝の歴史と東京タワー、竹芝の水辺を訪ねる。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY28 浜松町駅から旧芝離宮、芝の寺社・古墳、東京タワーと竹芝の水辺を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 19,
+    "station_code": "JY28",
+    "station_name": "浜松町"
+  }
+}
