@@ -1,0 +1,323 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000013",
+  "title": "駒込駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "駒込駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区駒込2丁目",
+      "latitude": 35.7368973,
+      "longitude": 139.7480841,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C000",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=712",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1910年11月開業の山手線JY10の駅。南北線との乗換駅で、江戸の庭園や染井の植木文化を訪ねる散策の出発点。東口と本郷通り側では街の表情が異なる。",
+      "visit_note": "改札外の安全な公開通路・歩道で操作する。駅の代表位置を登録しており、線路やホームへの立入りは不要。",
+      "wikipedia": [
+        {
+          "title": "駒込駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E8%BE%BC%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "駒込駅",
+        "caption": "駒込駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "染井吉野桜記念公園",
+      "category": "公園・園芸文化",
+      "address": "東京都豊島区駒込2-2-1",
+      "latitude": 35.736888,
+      "longitude": 139.74689,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/30276373.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/002.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "駒込駅前にある桜の発祥を記念した公園。染井の植木屋から全国に広まったソメイヨシノをしのぶ碑があり、交配親とされる桜にも出会える。花の季節以外も園芸史を学べる。",
+      "visit_note": "駅前の公開広場から確認する。通勤者の動線や植栽を妨げない。開花は年ごとに異なる。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "六義園",
+      "category": "日本庭園・特別名勝",
+      "address": "東京都文京区本駒込6-16-3",
+      "latitude": 35.7324473,
+      "longitude": 139.7481997,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC4I%2CJ%2CHE",
+      "source_url": "https://www.tokyo-park.or.jp/park/rikugien/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "柳沢吉保ゆかりの江戸の大名庭園。池を囲む園路、築山、和歌の世界を表現した景観を味わう回遊式庭園で、しだれ桜や紅葉も見どころ。国の特別名勝に指定されている。",
+      "visit_note": "通常9〜17時（入園16時30分まで）、一般300円、12月29日〜1月1日休園。代表座標は入口と一致するとは限らない。正門・公開園路など安全に入れる場所で距離を確認し、範囲外なら正規入園時に取得する。閉園・立入禁止区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "六義園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "六義園",
+        "caption": "六義園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "東洋文庫ミュージアム",
+      "category": "博物館・書籍文化",
+      "address": "東京都文京区本駒込2-28-21",
+      "latitude": 35.7313631,
+      "longitude": 139.7485805,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S3QC5%2CJ%2C2QAG0",
+      "source_url": "https://toyo-bunko.or.jp/museum/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "東洋学研究図書館の貴重書を紹介するミュージアム。岩崎久彌が購入したモリソンの蔵書を背景に設立された東洋文庫は、アジアの歴史と文化を知る手掛かりとなる。書架や古地図、企画展を通して書物の世界に触れよう。",
+      "visit_note": "10〜17時（入館16時30分まで）、原則火曜休館。入館料・臨時休館は公式案内を確認。安全な公開歩道や一般入口付近で測定し、閉鎖区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "東洋文庫",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B4%8B%E6%96%87%E5%BA%AB",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東洋文庫",
+        "caption": "東洋文庫ミュージアムのWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "駒込東公園",
+      "category": "公園・地形",
+      "address": "東京都豊島区駒込1-22-1",
+      "latitude": 35.735478,
+      "longitude": 139.749724,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/30287601.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/001.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "武蔵野台地の東端の起伏を生かした公園。戦災復興の区画整理に伴い整備され、坂のある園路と緑の木陰から街並みを眺められる。春は桜も楽しめる。",
+      "visit_note": "公開園路の安全な場所で操作する。段差・階段に注意し、子どもの遊びを妨げない。"
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "木戸孝允駒込別邸跡",
+      "category": "史跡・明治史",
+      "address": "東京都豊島区駒込1-10-1",
+      "latitude": 35.7343,
+      "longitude": 139.75,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://tokyo-trip.org/spot/visiting/tk1653/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "明治維新の政治家・木戸孝允が明治初期に別邸を構えた場所。現在は旧邸を伝える標石が残り、住宅街の一角から近代史を想像できる。",
+      "visit_note": "登録座標は標石付近の代表点。建物・住宅の敷地には入らず、公道から標石を確認する。通行者の迷惑にならない場所で操作する。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "駒込公園",
+      "category": "公園・鉄道史",
+      "address": "東京都豊島区駒込2-3-23",
+      "latitude": 35.737625,
+      "longitude": 139.74708,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02300-0000129",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/003.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "都電の駒込車庫跡に由来する公園。住宅街の中の木陰とベンチが散策の休憩に向いている。いまの街並みから、かつて路面電車が走っていた時代を思い浮かべよう。",
+      "visit_note": "一般の園路で操作する。遊具利用者や周辺住民に配慮し、立入制限がある場合は従う。"
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "妙義神社",
+      "category": "神社・地域史",
+      "address": "東京都豊島区駒込3-16-16",
+      "latitude": 35.738639,
+      "longitude": 139.745028,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://newikis.com/ja/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29",
+      "source_url": "https://myogi.tokyo/access",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "日本武尊を祀る駒込の神社。太田道灌の戦勝祈願にちなむ伝承から、勝負の神として知られている。街の坂道を登った先で、地域の信仰と歴史に触れられる。",
+      "visit_note": "公式案内では北口から徒歩5分。参拝可能範囲または安全な公開歩道から測定する。授与所は原則9〜16時、休務日等は公式サイトを確認。",
+      "wikipedia": [
+        {
+          "title": "妙義神社 (豊島区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE_(%E8%B1%8A%E5%B3%B6%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "妙義神社 (豊島区)",
+        "caption": "妙義神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "染井稲荷神社",
+      "category": "神社・染井の歴史",
+      "address": "東京都豊島区駒込6-11-5",
+      "latitude": 35.738697,
+      "longitude": 139.74205,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.hayashi.asia/hayashi-map/?map_area=28",
+      "source_url": "https://jinjamegurijapan.jp/1768/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "染井の村の鎮守として伝わる神社。かつて境内にあったとされる泉に染井の地名の由来を求める伝承が残り、桜の里の歴史を伝える。",
+      "visit_note": "境内の公開範囲または公道で確認する。参拝や祭礼を妨げず、立入禁止区域・隣接寺院の墓地へは入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Religious buildings near Sugamo 10.jpg",
+        "caption": "染井稲荷神社（2022年）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "旧古河庭園",
+      "category": "洋館・庭園・名勝",
+      "address": "東京都北区西ヶ原1-27-39",
+      "latitude": 35.742956,
+      "longitude": 139.746689,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://tokyotouristinfo.com/detail/M0129",
+      "source_url": "https://www.tokyo-park.or.jp/park/kyu-furukawa/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "洋館と洋風庭園、日本庭園が一つの敷地に調和する近代の名園。バラと池の景観の対比が特徴で、六義園とは異なる時代の庭園文化を味わえる。",
+      "visit_note": "通常9〜17時（入園16時30分まで）、一般150円、12月29日〜1月1日休園。登録点はサービスセンターの代表座標。入口付近または正規入園後の公開園路で測定する。洋館見学は別途案内を確認。",
+      "wikipedia": [
+        {
+          "title": "旧古河庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "旧古河庭園",
+        "caption": "旧古河庭園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "駒込",
+    "region": "東京都豊島区・文京区・北区",
+    "edition": "山手線駅周辺ガイド Vol.07・JY10／2026年12月",
+    "subtitle": "江戸の庭園から近代の洋館へ。桜の里と本の文化を訪ねる旅。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY10 駒込駅を起点に、二つの名庭園、染井の桜、古書と地域の歴史を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 7,
+    "station_code": "JY10",
+    "station_name": "駒込"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000009",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "196d667a6ca66f38bd9a58659d586a7eb64f3bbb6123f9e4336db499f5fc921b",
+        "ec175e06721024eabb96e38ed970d0da2fc0b5855c5390e9d5b5ad24a3dd6886",
+        48095,
+        16386
+      ],
+      "hashes": [
+        "1fc5fa773639ef0aa579242915ac491035960787990fb169ea9dd5d31443ec62",
+        "f34263a0f8d22d3349405472eb6bf0605aa0740660c76563050c9116f8dac2db",
+        48187,
+        16576
+      ],
+      "before": 7,
+      "after": 8,
+      "added": [
+        {
+          "spot": "SPOT006",
+          "name": "中池袋公園",
+          "file": "Ikebukuro-Tokyo---2025-04-19 015.jpg",
+          "caption": "中池袋公園から見たHareza池袋（2025年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Ikebukuro-Tokyo---2025-04-19_015.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000013",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "fb02f17fe8564d0c7d6c45191a566da1838cb208d5af7c7befa64bddc3a25145",
+        "8a329af0ca0446513aff1beaf5b2284c7fd1840d575fd8d109290142cd894f53",
+        46384,
+        15120
+      ],
+      "hashes": [
+        "325fe81d3511061c7778c45d59c9a81ed6b2dc8808408c9469094e0669e7e83d",
+        "9279cb0f473cd98fe8b451f6d355800d737620112c8b76d340eace20df64b7d7",
+        46476,
+        15291
+      ],
+      "before": 5,
+      "after": 6,
+      "added": [
+        {
+          "spot": "SPOT009",
+          "name": "染井稲荷神社",
+          "file": "Religious buildings near Sugamo 10.jpg",
+          "caption": "染井稲荷神社（2022年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Religious_buildings_near_Sugamo_10.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
