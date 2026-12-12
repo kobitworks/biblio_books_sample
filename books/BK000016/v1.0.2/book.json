@@ -1,0 +1,340 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000016",
+  "title": "日暮里駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "日暮里駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都荒川区西日暮里2丁目",
+      "latitude": 35.7277879,
+      "longitude": 139.7710546,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CE00",
+      "source_url": "https://timetables.jreast.co.jp/2611/timetable/tt1184/1184030.html",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "山手線JY07の駅。JR線、京成線、日暮里・舎人ライナーが集まる交通の要所。西側は谷中の台地と寺町、東側には繊維関連の商店が集まる街が広がり、駅を境に異なる文化を楽しめる。",
+      "visit_note": "駅の代表点。改札外の公開通路や安全な歩道から確認する。ホーム・線路・車道では操作しない。",
+      "wikipedia": [
+        {
+          "title": "日暮里駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "日暮里駅",
+        "caption": "日暮里駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "下御隠殿橋（トレインミュージアム）",
+      "category": "交通・鉄道風景",
+      "address": "東京都荒川区西日暮里2-58",
+      "latitude": 35.72858,
+      "longitude": 139.770383,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-t319",
+      "source_url": "https://www.city.arakawa.tokyo.jp/a022/shisetsuannai/kankouspot/nippori006.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "日暮里駅の東西を結ぶ跨線橋。橋の中ほどには列車を眺められるバルコニーがあり、新幹線や山手線など多彩な鉄道が行き交う様子を楽しめる。屋外の鉄道観察スポットである。",
+      "visit_note": "歩行者の通行に配慮し、安全に立ち止まれるバルコニー等で操作する。柵から身を乗り出さず、鉄道施設には入らない。",
+      "wikipedia": [
+        {
+          "title": "日暮里駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Rail tracks in Arakawa, Tokyo.jpg",
+        "caption": "下御隠殿橋から見た鉄道線路（2018年）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "太田道灌騎馬像",
+      "category": "彫刻・地域史",
+      "address": "東京都荒川区西日暮里2-19",
+      "latitude": 35.7287,
+      "longitude": 139.7714,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506686/",
+      "source_url": "https://www.city.arakawa.tokyo.jp/a022/shisetsuannai/kankouspot/nippori011.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "駅東口の広場にある騎馬像。江戸城を築いた武将・太田道灌の姿を表し、そばの回天一枝の碑は山吹の花にまつわる伝承を題材としている。武将だけでなく和歌や学問との関わりにも目を向けてみよう。",
+      "visit_note": "駅前広場の安全な場所で確認する。タクシーやバスの動線を妨げず、像の台座に登らない。",
+      "wikipedia": [
+        {
+          "title": "太田道灌",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E9%81%93%E7%81%8C",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "本行寺（月見寺）",
+      "category": "寺院・文学",
+      "address": "東京都荒川区西日暮里3-1-3",
+      "latitude": 35.7284,
+      "longitude": 139.7692,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/photo/2023/12/23/202312-article_512/",
+      "source_url": "https://www.city.arakawa.tokyo.jp/a022/shisetsuannai/jinja/nippori002.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "1526年に建立され、1709年に現在地へ移転した日蓮宗の寺院。景勝地だったことから月見寺と呼ばれ、小林一茶や種田山頭火の句碑が文人との関わりを伝えている。",
+      "visit_note": "門前の公開歩道または参拝可能な場所で確認する。非公開文化財や墓地にはスタンプ目的で入らず、法要と参拝者を優先する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Hongyō-ji (Nishi-Nippori, Arakawa) 07.jpg",
+        "caption": "西日暮里の本行寺"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "経王寺",
+      "category": "寺院・幕末史",
+      "address": "東京都荒川区西日暮里3-2-6",
+      "latitude": 35.7282,
+      "longitude": 139.7685,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/photo/2023/05/04/202305-article_361/",
+      "source_url": "https://kyo-ouji.jp/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "1655年創建の寺院。1836年建立の山門には、幕末の上野戦争の痕跡として弾痕が残る。寺町の静かな街並みの中で、歴史の出来事を伝える建築を観察できる。",
+      "visit_note": "門前の安全な歩道で確認する。山門や文化財に触れず、寺の行事や参拝者の妨げにならないようにする。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kyoo-ji gate.JPG",
+        "caption": "経王寺の山門"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "朝倉彫塑館",
+      "category": "美術・建築",
+      "address": "東京都台東区谷中7-18-10",
+      "latitude": 35.7268925,
+      "longitude": 139.7688434,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-EKBK-KVSJ-SB3Q",
+      "source_url": "https://www.taitogeibun.net/asakura/guidance/nyukanryo/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "彫刻家・朝倉文夫が設計した住居兼アトリエを公開する美術館。彫刻作品とともに中庭や屋上庭園、生活空間の意匠にも注目できる。敷地全体は国の名勝に指定されている。",
+      "visit_note": "通常9時30分〜16時30分（入館16時まで）、一般500円、月・木曜等休館。2027年1月は工事休館予定。入館には靴下が必要。施設代表点のため入口との一致は未確認。公開歩道で測定し、範囲外なら正式開館時に入館する。閉館中は敷地に入らない。",
+      "wikipedia": [
+        {
+          "title": "朝倉彫塑館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E5%80%89%E5%BD%AB%E5%A1%91%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "朝倉彫塑館",
+        "caption": "朝倉彫塑館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "天王寺（毘沙門天）",
+      "category": "寺院・文学",
+      "address": "東京都台東区谷中7-14-8",
+      "latitude": 35.726498,
+      "longitude": 139.770813,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000234600.html",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1074",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "鎌倉時代に創建されたと伝わる古寺で、谷中七福神の毘沙門天を祀る。かつて富くじでも知られた。幸田露伴の『五重塔』のモデルとなった塔は1957年に焼失し、その跡が近くの谷中霊園に残る。",
+      "visit_note": "門前または参拝可能な範囲で確認。墓地への立入りを取得条件とせず、法要や参拝者を優先する。座標出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）。",
+      "wikipedia": [
+        {
+          "title": "天王寺 (台東区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E5%AF%BA_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "天王寺 (台東区)",
+        "caption": "天王寺（毘沙門天）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "善性寺",
+      "category": "寺院・地域史",
+      "address": "東京都荒川区東日暮里5-41-14",
+      "latitude": 35.7272,
+      "longitude": 139.7738,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt720189/",
+      "source_url": "https://www.zensyouji.website/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "東日暮里の住宅街にある日蓮宗の寺院。地域の信仰を支え、季節の法要が行われる。駅西側の寺町とは異なる東側の街の歴史にも触れられる。",
+      "visit_note": "寺の公開入口周辺の安全な歩道で確認する。墓地や非公開区域には入らず、参拝と法要を優先する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Zensho-ji (Arakawa).JPG",
+        "caption": "荒川区の善性寺（2020年）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "日暮里繊維街（駅側の入口付近）",
+      "category": "商店街・ものづくり",
+      "address": "東京都荒川区東日暮里6丁目・5丁目付近",
+      "latitude": 35.7284817,
+      "longitude": 139.7731506,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2C07J0",
+      "source_url": "https://www.city.arakawa.tokyo.jp/a022/kankoleisure/kankou/fashion.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "日暮里中央通り沿いに約1kmにわたって布地や手芸用品の専門店が並ぶ。生地だけでなくボタンや服飾資材なども扱う街で、ものづくりの文化を感じられる。通りの中ほどのふらっとにっぽりには観光案内や創作スペースもある。",
+      "visit_note": "日暮里駅前交差点の公開地図代表座標を駅側の目印として採用（繊維街のアーチそのものの実測点ではない）。交差点内や車道に立ち止まらず、安全な歩道で確認する。購入は不要。店舗の営業日時は各店で確認。",
+      "wikipedia": [
+        {
+          "title": "日暮里繊維街",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9A%AE%E9%87%8C%E7%B9%8A%E7%B6%AD%E8%A1%97",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "日暮里繊維街",
+        "caption": "日暮里繊維街（駅側の入口付近）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "日暮里南公園",
+      "category": "公園・地域の暮らし",
+      "address": "東京都荒川区東日暮里5-19-1",
+      "latitude": 35.72677,
+      "longitude": 139.77691,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/17099/%E6%97%A5%E6%9A%AE%E9%87%8C%E5%8D%97%E5%85%AC%E5%9C%92",
+      "source_url": "https://famimap.jp/place/17099/%E6%97%A5%E6%9A%AE%E9%87%8C%E5%8D%97%E5%85%AC%E5%9C%92",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "東日暮里の街の中に広がる約6000平方メートルの公園。駅や繊維街を歩いた後に緑の空間で休憩できる。季節や時間帯によって地域の人々の日常の風景が変わる。",
+      "visit_note": "公開園路など安全な場所で確認する。遊具を使う子どもや公園利用者を優先し、工事・利用制限は現地掲示に従う。"
+    }
+  ],
+  "guide": {
+    "place_name": "日暮里",
+    "region": "東京都荒川区・台東区",
+    "edition": "山手線駅周辺ガイド Vol.10・JY07／2026年12月",
+    "subtitle": "列車の行き交う街から、彫刻のアトリエと布の商店街へ。",
+    "modified": "2026-12-12T08:55:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY07 日暮里駅を起点に、鉄道風景、寺町の歴史、近代彫刻と繊維文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 10,
+    "station_code": "JY07",
+    "station_name": "日暮里"
+  }
+}
