@@ -1,0 +1,107 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000030",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "b62b9b3ab9d059a36b743b4f31c7346f0d9f6f608840b1cf38f33f70025de977",
+        "298abae023809cfbeb027b5855dfe7b105749ae9ca88b76fe916777d34dd9980",
+        48619,
+        17357
+      ],
+      "hashes": [
+        "6c327332b62a6d0e1b71059634b350ad28fb9aabc2a013aa90197e9cce52a1a8",
+        "fd12b523072d4cf2091ac3b5c0f555f18bf234c72535436a6699671da80e245c",
+        48803,
+        17686
+      ],
+      "before": 8,
+      "after": 10,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "忠犬ハチ公像・スクランブル交差点",
+          "file": "Shibuya Crossing in 2025.jpg",
+          "caption": "渋谷スクランブル交差点（2025年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_2025.jpg"
+        },
+        {
+          "spot": "SPOT006",
+          "name": "渋谷PARCO",
+          "file": "Shibuya PARCO 2026-0807.jpg",
+          "caption": "渋谷PARCO（2026年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_PARCO_2026-0807.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000031",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "8e7cbd7332e999f62c6d969d8c36c0cd2883adc4860224c15c34b73329020f2a",
+        "0796f1d15534ab1862006a19230dbbe83095e54936c1742ebf50c413a3c6c807",
+        48987,
+        17707
+      ],
+      "hashes": [
+        "7d61d1d4277452ceeafd963a64a80979effec999323af8c77328907b636b3687",
+        "9a39822e280cfb09061d73605382e207f5f5a255f9fd32edcec7e01e2ec7fdad",
+        49171,
+        18064
+      ],
+      "before": 8,
+      "after": 10,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "明治神宮（原宿口・神宮橋付近）",
+          "file": "Jingubashi (Shibuya, Tokyo).jpg",
+          "caption": "明治神宮原宿口の神宮橋",
+          "source": "https://commons.wikimedia.org/wiki/File:Jingubashi_(Shibuya%2C_Tokyo).jpg"
+        },
+        {
+          "spot": "SPOT009",
+          "name": "東急プラザ原宿 ハラカド",
+          "file": "Tokyu plaza omote-sando \"Harakado\".jpg",
+          "caption": "東急プラザ表参道ハラカド（2024年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyu_plaza_omote-sando_%22Harakado%22.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000032",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "97c2c22f6bbb26899d814ec3cb3abf8813efab5c00b6c06c338fa2a3be2e4cf9",
+        "58aa61224269ddbad58064ab022299efa83c39909c4b2ce1696e8a867a1ab57a",
+        48347,
+        16360
+      ],
+      "hashes": [
+        "d1c42e0a0c406eb96f8b0ce8fd18b2d698d1e3c3a7ed4d64e48d7c0ba7971fab",
+        "879609e1e92c6599cc1567cd76b96d223f4e7b2c84fa3964e1625296b607c0aa",
+        48439,
+        16556
+      ],
+      "before": 3,
+      "after": 4,
+      "added": [
+        {
+          "spot": "SPOT005",
+          "name": "文化学園服飾博物館",
+          "file": "Exterior view - Bunka Gakuen Costume Museum - DSC04718.jpg",
+          "caption": "文化学園服飾博物館の外観",
+          "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_-_Bunka_Gakuen_Costume_Museum_-_DSC04718.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

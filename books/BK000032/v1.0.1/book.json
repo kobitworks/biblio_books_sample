@@ -1,0 +1,313 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000032",
+  "title": "代々木駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "代々木駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都渋谷区代々木1丁目",
+      "latitude": 35.683795,
+      "longitude": 139.70221,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://postcode.teraren.com/stations/6866",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=1654",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1906年開業の駅。山手線と中央・総武線各駅停車が交わり、都営大江戸線とも接続する。新宿の高層建築と代々木の商店・住宅街が隣り合う場所から、千駄ヶ谷と代々木の文化を訪ねよう。",
+      "visit_note": "駅代表点。北口・東口・西口のうち安全な公開通路や歩道を利用する。ホーム、鉄道敷地や車道には入らず、通行の妨げにならない場所で測定する。",
+      "wikipedia": [
+        {
+          "title": "代々木駅",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "代々木駅",
+        "caption": "代々木駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "代々木みどり公園",
+      "category": "公園・地域交流",
+      "address": "東京都渋谷区代々木1-37-10",
+      "latitude": 35.683129,
+      "longitude": 139.700706,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mimomiaihara.blog.jp/archives/23251238.html",
+      "source_url": "https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/koen_list.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "代々木駅の西側にある小さな区立公園。広さは約520平方メートルで、住宅と商店の間にある身近な緑地である。大きな観光施設だけでなく、地域の日常を支える街の空間にも目を向けたい。",
+      "visit_note": "公園代表点。公開歩道や園路から測定する。子どもの遊びや利用者の休憩を妨げず、利用者の撮影は行わない。"
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "平田神社",
+      "category": "神社・学問史",
+      "address": "東京都渋谷区代々木3-8-10",
+      "latitude": 35.6828107,
+      "longitude": 139.6962395,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://migrade.jinja.in/kanto/tokyo/gy1388",
+      "source_url": "https://jinjamegurijapan.jp/609/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "江戸後期の国学者・平田篤胤を祀る神社。古典や思想を研究した人物の足跡を知り、近代に至る日本の学問文化を考えるきっかけになる。街の中の小さな信仰の場として訪ねたい。",
+      "visit_note": "施設代表点。スタンプ操作は境内外の安全な公共歩道で行う。参拝者や近隣住民の通行を妨げず、閉鎖区域・私有地に入らない。"
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "渋谷区立代々木図書館",
+      "category": "図書館・地域文化",
+      "address": "東京都渋谷区代々木3-51-8 代々木区民施設4階",
+      "latitude": 35.682281,
+      "longitude": 139.695756,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:%E4%BB%A3%E3%80%85%E6%9C%A8%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%81%A7%E3%81%AE%E9%81%B8%E6%8C%99%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC.jpg",
+      "source_url": "https://www.lib.city.shibuya.tokyo.jp/library/yoyogi/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "2003年に出張図書室として始まった地域の図書施設。一般書・児童書を備え、近隣の歴史や文化を調べる拠点にもなる。代々木の街歩きを読書につなげてみたい。",
+      "visit_note": "図書館近傍の屋外撮影地点の座標を使用（Syced、Wikimedia Commons、CC0）。入口実測点ではない。屋外の公共歩道で測定し、入館は任意。通常月・水〜金曜11〜19時、土日祝9〜17時。火曜・第3日曜・第2木曜等休館。最新の開館カレンダーを確認する。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "文化学園服飾博物館",
+      "category": "博物館・服飾文化",
+      "address": "東京都渋谷区代々木3-22-7 新宿文化クイントビル1階",
+      "latitude": 35.6862532,
+      "longitude": 139.6950409,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3WY%2CJ%2C27",
+      "source_url": "https://museum.bunka.ac.jp/guide/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "衣服を通じて時代や地域の文化を考える博物館。展覧会では素材、技法、装いの歴史などに触れられる。原宿の現代ファッションとは異なる視点から衣服の文化を楽しみたい。",
+      "visit_note": "施設代表点。一般1000円、中高大生500円、小学生以下無料、支払は現金のみ。通常月〜金10〜16時30分、土曜10〜15時（最終入館30分前）。日祝・展示替期間等休館。屋外の公開歩道から取得し、入館は任意。料金・開館日は公式案内を優先する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Exterior view - Bunka Gakuen Costume Museum - DSC04718.jpg",
+        "caption": "文化学園服飾博物館の外観"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "代々木二丁目あおい公園",
+      "category": "公園・都市の緑",
+      "address": "東京都渋谷区代々木2-13-3",
+      "latitude": 35.68706,
+      "longitude": 139.69634,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/25651/%E4%BB%A3%E3%80%85%E6%9C%A8%E4%BA%8C%E4%B8%81%E7%9B%AE%E3%81%82%E3%81%8A%E3%81%84%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/koen_list.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "新宿南口のビル街に近い代々木二丁目の区立公園。約1547平方メートルの公共緑地で、都市の密集した街並みの中で一息つける。商業地と生活圏の境界を感じながら歩こう。",
+      "visit_note": "公園内の設備付近の代表点。設備利用は不要。公開歩道・園路で測定し、利用者や子どものプライバシーに配慮する。座標データの出典表示：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "新宿御苑（千駄ヶ谷門）",
+      "category": "庭園・自然",
+      "address": "東京都新宿区内藤町11（千駄ヶ谷門付近）",
+      "latitude": 35.682183,
+      "longitude": 139.708664,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://anime-tourism.jp/t/128/139-40/",
+      "source_url": "https://policies.env.go.jp/national-garden/shinjukugyoen/guide/access/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "新宿御苑は日本庭園、整形式庭園、風景式庭園などを備えた広大な緑地。千駄ヶ谷門は代々木・千駄ヶ谷方面から訪れる入口の一つである。四季の植物と都市の景観を楽しみたい。",
+      "visit_note": "千駄ヶ谷門付近の地図代表点。門の外の安全な公開歩道から取得できる範囲を優先し、入園は任意。冬季は通常9〜16時30分（最終入園16時）、一般500円。2026年12月28日〜2027年1月4日は閉園（https://fng.or.jp/shinjuku/2026/11/27/20261127-10/）。通常月曜等休園。入園には正式な入口を使い、柵や閉鎖区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "新宿御苑",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "国立能楽堂",
+      "category": "舞台芸術・伝統文化",
+      "address": "東京都渋谷区千駄ヶ谷4-18-1",
+      "latitude": 35.68028,
+      "longitude": 139.708139,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://en.wikipedia.org/wiki/National_Noh_Theatre",
+      "source_url": "https://www.ntj.jac.go.jp/nou/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "1983年に開場した能と狂言のための劇場。能舞台や展示を通して、長く受け継がれてきた日本の舞台芸術の表現を知ることができる。公演のほか収蔵資料の展示なども行われる。",
+      "visit_note": "施設代表点。屋外の公開歩道から測定する。公演観覧にはチケットが必要であり、展示・公演日時は公式案内を確認する。観客の列や搬入車両の動線を妨げず、業務区域に立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "国立能楽堂",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E8%83%BD%E6%A5%BD%E5%A0%82",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "国立能楽堂",
+        "caption": "国立能楽堂のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "東京・将棋会館（新会館）",
+      "category": "将棋・伝統文化",
+      "address": "東京都渋谷区千駄ヶ谷1-18-5",
+      "latitude": 35.68,
+      "longitude": 139.710917,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://newikis.com/ja/%E5%B0%86%E6%A3%8B%E4%BC%9A%E9%A4%A8",
+      "source_url": "https://www.shogi.or.jp/about/base/tokyo/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "2024年に千駄ヶ谷駅近くへ移転した日本将棋連盟の拠点。対局の場だけでなく、将棋に触れられる道場や店舗が設けられている。盤上の思考を楽しむ文化が街に息づく。",
+      "visit_note": "新会館の代表点。旧会館ではない。公開歩道から測定し、棋士や利用者の通行を妨げない。一般公開施設の時間・利用料を公式案内で確認し、対局室や業務区域に入らない。購入や施設利用は不要。",
+      "wikipedia": [
+        {
+          "title": "将棋会館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B%E4%BC%9A%E9%A4%A8",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "鳩森八幡神社",
+      "category": "神社・富士塚",
+      "address": "東京都渋谷区千駄ヶ谷1-1-24",
+      "latitude": 35.677599,
+      "longitude": 139.7094288,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2C6627W",
+      "source_url": "https://www.hatonomori-shrine.or.jp/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "千駄ヶ谷の氏神として親しまれる神社。境内の富士塚には、富士山への信仰と、身近な場所で登拝する文化が伝えられている。将棋にゆかりのある施設もあり、周囲の文化施設とのつながりを楽しめる。",
+      "visit_note": "神社代表点。スタンプは境内外の安全な公共歩道から取得し、参拝は任意。参拝は原則終日、授与所9〜17時。富士塚に登る必要はなく、祭事・閉鎖や足元の危険に注意する。取得のために保護区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "八幡神社 (渋谷区千駄ヶ谷)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%8D%83%E9%A7%84%E3%83%B6%E8%B0%B7)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "八幡神社 (渋谷区千駄ヶ谷)",
+        "caption": "鳩森八幡神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "代々木",
+    "region": "東京都渋谷区・新宿区",
+    "edition": "山手線駅周辺ガイド Vol.26・JY18／2026年12月",
+    "subtitle": "地域の読書・服飾文化から庭園、能楽と将棋の世界へ。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY18 代々木駅から地域の緑と学問、服飾博物館、新宿御苑、能楽と将棋、千駄ヶ谷の富士塚を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 26,
+    "station_code": "JY18",
+    "station_name": "代々木"
+  }
+}
