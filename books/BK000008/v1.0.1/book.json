@@ -1,0 +1,347 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000008",
+  "title": "高輪ゲートウェイ駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 50,
+    "max_accuracy_m": 50,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "高輪ゲートウェイ駅",
+      "category": "交通・建築",
+      "address": "東京都港区港南2丁目",
+      "latitude": 35.6355406,
+      "longitude": 139.7407245,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CSYX",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1750",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "山手線JY26と京浜東北線が停車する駅。2020年3月14日に開業し、高輪の新しい街づくりの玄関口となった。大きな屋根と光の入る駅舎を眺め、江戸の玄関口だった高輪大木戸とのつながりを考えながら散策を始めよう。",
+      "visit_note": "改札外の公開通路や駅前の安全な広場で確認する。ホームや線路には入らず、高架・建物の影響によるGPS誤差に注意。",
+      "wikipedia": [
+        {
+          "title": "高輪ゲートウェイ駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%BC%AA%E3%82%B2%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Takanawa Gateway Station 200314i.jpg",
+        "caption": "高輪ゲートウェイ駅（開業時・2020年撮影）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "MoN Takanawa",
+      "category": "文化・建築",
+      "address": "東京都港区三田3-16-1",
+      "latitude": 35.63969,
+      "longitude": 139.741829,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://en.wikipedia.org/wiki/MoN_Takanawa",
+      "source_url": "https://montakanawa.jp/access/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "2026年3月に開館した文化施設。展示、上演、ワークショップなど多彩な表現を通じて、伝統と未来の文化をつなぐ。高輪の「門」と新しい問いを重ねた名称に注目し、木を感じさせる外観や公開スペースを楽しもう。",
+      "visit_note": "北改札から徒歩約6分（公式案内）。駅からの公開デッキまたは一般入口付近で安全に確認する。開館時間は原則10時〜21時、プログラムごとの利用条件を確認。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "MoN Takanawa：The Museum of Narratives 01.jpg",
+        "caption": "MoN Takanawa外観（2026年撮影）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "高輪大木戸跡",
+      "category": "史跡・街道",
+      "address": "東京都港区高輪2丁目19番先",
+      "latitude": 35.6394444,
+      "longitude": 139.7406389,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.dbpedia.org/page/%E9%AB%98%E8%BC%AA%E5%A4%A7%E6%9C%A8%E6%88%B8%E8%B7%A1",
+      "source_url": "https://kunishitei.bunka.go.jp/bsys/maindetails/401/696",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "1710年に東海道の江戸側の出入口に置かれた大木戸の跡。かつては通行の管理に使われ、伊能忠敬の測量にもゆかりがある。現在残る石積みは1928年に国の史跡に指定された。新しい駅と江戸の玄関口を結ぶ歴史を感じる場所。",
+      "visit_note": "第一京浜沿いの公開歩道から見学する。車道を横断する際は横断歩道を使用し、石垣や植栽に立ち入らない。",
+      "wikipedia": [
+        {
+          "title": "高輪大木戸跡",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%BC%AA%E5%A4%A7%E6%9C%A8%E6%88%B8%E8%B7%A1",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Takanawa Okido Site 191224.jpg",
+        "caption": "高輪大木戸跡の石積み"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "泉岳寺",
+      "category": "寺院・歴史",
+      "address": "東京都港区高輪2-11-1",
+      "latitude": 35.636955,
+      "longitude": 139.736984,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000129500.html",
+      "source_url": "https://www.sengakuji.or.jp/access/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "曹洞宗の寺院。浅野家の菩提寺として知られ、赤穂義士の墓所がある。門前から山門へ向かう道には、江戸時代の歴史を思い起こさせる風情が残る。記念館では義士ゆかりの資料に触れられる。",
+      "visit_note": "開門は通年7時〜16時（公式案内）。門前の一般に通行できる場所で確認し、墓所への参拝や記念館入館は必要に応じて別途利用条件・料金を確認。法要や行事を妨げない。座標参考：『日本歴史地名大系』施設・地点項目データセット（CODH作成、CC BY 4.0、doi:10.20676/00000456）。",
+      "wikipedia": [
+        {
+          "title": "泉岳寺",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E5%B2%B3%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "泉岳寺",
+        "caption": "泉岳寺（Wikipedia記事の代表画像）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "高輪神社",
+      "category": "神社・歴史",
+      "address": "東京都港区高輪2-14-18",
+      "latitude": 35.6354004,
+      "longitude": 139.7379142,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SAYC%2CJ%2CJ4WQW",
+      "source_url": "https://japaniche.org/ja/places/takanawa-shrine",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "第一京浜から少し入った場所に鎮座する地域の神社。明応年間に創建されたと伝わり、境内には力石など地域の生活史を伝えるものが残る。ビルの多い駅周辺で、古くからの信仰を感じられる。",
+      "visit_note": "参拝者の通行を妨げない安全な公開動線で確認する。階段に注意し、閉門時には無理に入らない。",
+      "wikipedia": [
+        {
+          "title": "高輪神社",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%BC%AA%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "高輪神社",
+        "caption": "高輪神社（Wikipedia記事の代表画像）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "東禅寺",
+      "category": "寺院・外交史",
+      "address": "東京都港区高輪3-16-16",
+      "latitude": 35.6342449,
+      "longitude": 139.7352744,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SWQY%2CJ%2CYM5WW",
+      "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003659",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "幕末に最初の英国公使館が置かれた寺院。江戸と海外をつないだ外交の歴史を伝え、2010年に国の史跡に指定された。高輪の谷と緑に囲まれた寺町の景観にも注目したい。",
+      "visit_note": "門前など一般に通行できる場所から見学する。非公開の建物や墓地には入らず、寺院の案内を優先する。",
+      "wikipedia": [
+        {
+          "title": "東禅寺 (東京都港区)",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A6%85%E5%AF%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東禅寺 (東京都港区)",
+        "caption": "東禅寺のWikipedia代表画像（取得時に出典・権利を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "高野山東京別院",
+      "category": "寺院・文化",
+      "address": "東京都港区高輪3-15-18",
+      "latitude": 35.634996,
+      "longitude": 139.734029,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.geonames.org/advanced-search.html?q=Toki%2F&startRow=3950",
+      "source_url": "https://www.musubidaishi.jp/access/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "高野山真言宗総本山金剛峯寺の東京別院。高輪の坂を上った先にあり、都心にいながら静かな参拝の時間を過ごせる。街歩きの途中で、寺院の建築や参道に目を向けてみよう。",
+      "visit_note": "公式案内では開門6時・閉門17時。一般参拝の範囲で確認し、法要中の建物や立入制限区域には入らない。駅から徒歩約10分。",
+      "wikipedia": [
+        {
+          "title": "高野山東京別院",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%B1%B1%E6%9D%B1%E4%BA%AC%E5%88%A5%E9%99%A2",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "KoyasanTokyoBetsuin20120204.jpg",
+        "caption": "高野山東京別院（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "高輪公園",
+      "category": "公園・自然",
+      "address": "東京都港区高輪3-18-18",
+      "latitude": 35.633,
+      "longitude": 139.7358,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15931/%E9%AB%98%E8%BC%AA%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.minato.tokyo.jp/shisetsu/koen/takanawa/04.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "ケヤキやコナラなどの大木がある区立公園。池や休憩場所、遊び場があり、季節ごとに梅や桜、紅葉が楽しめる。入口付近の水景とブロンズ像「渚」にも注目。坂の多い高輪で休憩するのに適した場所。",
+      "visit_note": "園内の公開園路で確認。水辺や遊具、投球場の利用者に配慮し、歩行中のスマートフォン操作は避ける。座標参考：FamiMap掲載のOpenStreetMapデータ（© OpenStreetMap contributors）。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "高輪森の公園",
+      "category": "公園・自然",
+      "address": "東京都港区高輪3-13-21",
+      "latitude": 35.63037,
+      "longitude": 139.73476,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/17023/%E9%AB%98%E8%BC%AA%E6%A3%AE%E3%81%AE%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.minato.tokyo.jp/shisetsu/koen/takanawa/01.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "斜面の緑を生かした区立公園。木々に囲まれた園路を歩くと、駅やホテルが並ぶ都心とは異なる景色が広がる。四季の草木や木陰を楽しみ、高輪の地形を体感しよう。",
+      "visit_note": "開園7時〜16時30分（10〜4月）、7時〜18時（5〜9月）。傾斜や落ち葉に注意し、閉園時は訪問を見合わせる。座標は代表点のため現地で公開園路から測位できるか確認。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "御田八幡神社",
+      "category": "神社・歴史",
+      "address": "東京都港区三田3-7-16",
+      "latitude": 35.64313,
+      "longitude": 139.74162,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/36448194",
+      "source_url": "https://mitahachiman.net/about",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "三田・高輪・芝浦などの地域で崇敬される神社。709年の鎮祀に由来するとされ、釜鳴神事が伝わる。高輪の丘陵と第一京浜の間にある参道から、歴史ある街の高低差を感じられる。",
+      "visit_note": "高輪ゲートウェイ駅から徒歩約13分（公式案内）。参拝可能な範囲で確認する。階段や車両用通路には注意し、祭典を妨げない。",
+      "wikipedia": [
+        {
+          "title": "御田八幡神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%94%B0%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "御田八幡神社",
+        "caption": "御田八幡神社（Wikipedia記事の代表画像）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "高輪ゲートウェイ",
+    "region": "東京都港区",
+    "edition": "山手線駅周辺ガイド Vol.02・JY26／2026年12月",
+    "subtitle": "新しい街と江戸の玄関口、寺社と緑をめぐる10の小さな旅。",
+    "modified": "2026-12-12T01:15:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY26 高輪ゲートウェイ駅を起点に、新しい街と江戸の玄関口、寺社と緑を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 2,
+    "station_code": "JY26",
+    "station_name": "高輪ゲートウェイ"
+  }
+}
