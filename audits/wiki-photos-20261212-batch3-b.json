@@ -1,0 +1,100 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000010",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "dbe914ff10bf84706eca5bda5ab4e74d4151257ab6e8d12421d7ec505fac2e06",
+        "fbeef38d34d4a0b68b40a645770894f0ea03833871ae1445199ab77b29278ef3",
+        47680,
+        15771
+      ],
+      "hashes": [
+        "4698ac7be02db8bcdf6f90e6b8cdeddac1529c5cd5296a935292539eb3216bbf",
+        "bdc8c3bbdaf68305977f596ef0afc361513087491f6742005bdac4d178b298d1",
+        47864,
+        16146
+      ],
+      "before": 5,
+      "after": 7,
+      "added": [
+        {
+          "spot": "SPOT007",
+          "name": "中村彝アトリエ記念館",
+          "file": "Nakamura Tsune Atelier Museum.JPG",
+          "caption": "中村彝アトリエ記念館（2019年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Nakamura_Tsune_Atelier_Museum.JPG"
+        },
+        {
+          "spot": "SPOT010",
+          "name": "雑司ヶ谷鬼子母神堂（大イチョウ）",
+          "file": "雑司ヶ谷鬼子母神のイチョウ.jpg",
+          "caption": "雑司ヶ谷鬼子母神のイチョウ（2026年）",
+          "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%91%E5%8F%B8%E3%83%B6%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E%E3%81%AE%E3%82%A4%E3%83%81%E3%83%A7%E3%82%A6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000011",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "f6934c0dcda8601a6443b402c46e27af9881174414f677fc86e8ba39903ac822",
+        "3c018166d66883922b3d35d34b31bbc4258373b2e06bc3708087cba73465fff6",
+        47167,
+        15358
+      ],
+      "hashes": [
+        "e58113be421d049f79175d28d913d531a1ea2e83cd9aea2a6dc2c4432369ed51",
+        "199a23c739e687da46c08ea70396d61022e49d5cb4e151b11b8dd8b3fe712fab",
+        47259,
+        15543
+      ],
+      "before": 3,
+      "after": 4,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "巣鴨天祖神社",
+          "file": "Tenso Jinja (Minamiotsuka, Toshima, Tokyo).JPG",
+          "caption": "南大塚の天祖神社（2021年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Tenso_Jinja_(Minamiotsuka%2C_Toshima%2C_Tokyo).JPG"
+        }
+      ]
+    },
+    {
+      "id": "BK000012",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "2fc9f92a99ba8516aa8b93489160f103917e655fc1ce1d8ceeaabc2d035abb78",
+        "5def97f824b0cf69005e7722aa350a84d05d179077bee06ed7c4f3692de0b2d3",
+        47136,
+        15292
+      ],
+      "hashes": [
+        "3691700fc35e92a1bb107ca142101027bee18d2689a28ba1e961a91dec568504",
+        "bca27bdc5faa6237eea1d7021f99c373d5428ef3cea65672f8a33481fba1dff5",
+        47228,
+        15427
+      ],
+      "before": 5,
+      "after": 6,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "眞性寺（江戸六地蔵尊）",
+          "file": "Shinshouji2.jpg",
+          "caption": "巣鴨の眞性寺",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinshouji2.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

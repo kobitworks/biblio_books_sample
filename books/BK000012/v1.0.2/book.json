@@ -1,0 +1,323 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000012",
+  "title": "巣鴨駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "巣鴨駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区巣鴨1丁目",
+      "latitude": 35.733445,
+      "longitude": 139.739303,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://place.0rz.org/station/1130214",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=896",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1903年4月に開業した山手線JY11の駅。都営三田線との乗換駅でもあり、白山通りから旧中山道へ歩くと、商店街と寺社の連なる巣鴨の街へ入る。",
+      "visit_note": "改札外の公開通路・安全な歩道から確認する。登録点は駅の代表位置。ホーム、鉄道敷地、車道に入る必要はない。",
+      "wikipedia": [
+        {
+          "title": "巣鴨駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%A3%E9%B4%A8%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "巣鴨駅",
+        "caption": "巣鴨駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "眞性寺（江戸六地蔵尊）",
+      "category": "寺社・文化財",
+      "address": "東京都豊島区巣鴨3-21-21",
+      "latitude": 35.7341,
+      "longitude": 139.7364,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://www.city.toshima.lg.jp/349/bunka/bunka/bunkazai/sculpture/2209261122.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "旧中山道の江戸への出入口を守る江戸六地蔵の一つが安置された寺院。1714年に造られた銅造の地蔵菩薩坐像は高さ約2.7メートルで、東京都の指定有形文化財。江戸時代の街道と信仰の結びつきを感じる場所である。",
+      "visit_note": "参拝者の動線を妨げず、公開範囲または寺の前の安全な歩道から確認する。閉門時は立ち入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Shinshouji2.jpg",
+        "caption": "巣鴨の眞性寺"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "高岩寺（とげぬき地蔵尊）",
+      "category": "寺社・信仰",
+      "address": "東京都豊島区巣鴨3-35-2",
+      "latitude": 35.73584,
+      "longitude": 139.73553,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://togenuki.jp/access.html",
+      "source_url": "https://www.togenuki.jp/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "とげぬき地蔵尊で知られる曹洞宗の寺院。延命地蔵尊や洗い観音をめぐる信仰を背景に、多くの人が健康を願って訪れる。毎月4・14・24日の縁日には門前の商店街もにぎわう。",
+      "visit_note": "本堂は6〜17時、縁日は20時まで（公式）。参拝者の列や階段で立ち止まらず、公共歩道などの安全な場所で確認する。信仰上の伝承は医学的効果を保証するものではない。",
+      "wikipedia": [
+        {
+          "title": "高岩寺",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A9%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "高岩寺",
+        "caption": "高岩寺（とげぬき地蔵尊）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "巣鴨地蔵通り商店街（北側）",
+      "category": "商店街・街道文化",
+      "address": "東京都豊島区巣鴨4丁目",
+      "latitude": 35.737519,
+      "longitude": 139.732314,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:Sugamo_Jizodori_Sh%C5%8Dtengai.jpg",
+      "source_url": "https://sugamo.or.jp/easy_method/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "江戸の中山道の休憩地から発展した約780mの商店街。塩大福や衣料品などの店が並び、地元の暮らしと門前町の文化が混ざり合う。地域の催しや縁日も見どころである。",
+      "visit_note": "座標は2023年の公開写真の撮影位置を代表点として採用。店ごとの営業時間は異なる。混雑時は立ち止まらず安全な場所で操作する。",
+      "wikipedia": [
+        {
+          "title": "高岩寺",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A9%E5%AF%BA",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Sugamo Jizodori Shōtengai.jpg",
+        "caption": "巣鴨地蔵通り商店街（2023年撮影、Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "本妙寺",
+      "category": "寺社・歴史",
+      "address": "東京都豊島区巣鴨5-35-6",
+      "latitude": 35.7395,
+      "longitude": 139.7351,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99217/",
+      "source_url": "https://www.honmyoji.org/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "巣鴨の寺町に位置する法華宗の寺院。周囲には歴史を伝える寺院や染井霊園が広がり、にぎやかな商店街とは異なる落ち着いた街並みを歩ける。",
+      "visit_note": "JR巣鴨駅から徒歩約10分（公式）。墓参者や法要を優先し、寺の公開入口周辺から確認する。墓地内や閉鎖された区域へスタンプ目的で入らない。",
+      "wikipedia": [
+        {
+          "title": "本妙寺 (豊島区)",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A6%99%E5%AF%BA_(%E8%B1%8A%E5%B3%B6%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "本妙寺 (豊島区)",
+        "caption": "本妙寺のWikipedia代表画像（取得時に出典・権利を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "駒込西公園",
+      "category": "公園・緑",
+      "address": "東京都豊島区駒込5丁目",
+      "latitude": 35.73754,
+      "longitude": 139.73945,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/20164/%E9%A7%92%E8%BE%BC%E8%A5%BF%E5%85%AC%E5%9C%92",
+      "source_url": "https://famimap.jp/place/20164/%E9%A7%92%E8%BE%BC%E8%A5%BF%E5%85%AC%E5%9C%92",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "染井の住宅街にある約750平方メートルの公園。寺町や桜ゆかりの場所をつなぐ散策途中の小さな緑の空間として、街の落ち着いた日常を感じよう。",
+      "visit_note": "公開園路で確認する。遊具を利用する人を優先し、周辺の住宅への配慮を忘れない。現地の案内や利用制限に従う。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "染井よしの桜の里公園",
+      "category": "公園・園芸文化",
+      "address": "東京都豊島区駒込6-3-1",
+      "latitude": 35.7385,
+      "longitude": 139.7415,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/005.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "江戸時代に植木屋が集まった染井は、全国に広まったソメイヨシノゆかりの地。公園は住民との検討を重ねて整備され、桜の苗木を育てる取り組みも伝えている。花の時期以外も、園芸の歴史を考えるきっかけになる。",
+      "visit_note": "園路から確認し、苗床や植栽には入らない。桜の開花は天候により変わる。"
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "門と蔵のある広場",
+      "category": "文化財・庭園",
+      "address": "東京都豊島区駒込3-12-8",
+      "latitude": 35.7379,
+      "longitude": 139.7425,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99217/",
+      "source_url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/tsunen/020667.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "染井の植木屋だった旧丹羽家の屋敷跡を活用した広場。1936年に建てられた蔵は国の登録有形文化財で、門も区の文化財。地域の園芸史を伝える建築を眺めてみよう。",
+      "visit_note": "蔵の内部の一般公開は季節ごとに設定される。公開広場から確認でき、内部見学は必須ではない。閉鎖箇所や植込みには入らない。"
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "巣鴨大鳥神社",
+      "category": "寺社・祭礼",
+      "address": "東京都文京区千石4-25-15",
+      "latitude": 35.7301,
+      "longitude": 139.74,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99206/",
+      "source_url": "https://www.city.bunkyo.lg.jp/b014/p003811.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1688年に巣鴨稲荷として創祀されたとされる神社。1864年に酉の市が始まり、現在まで受け継がれている。駅南側の街並みを歩き、商いと祭礼の歴史に触れる散策先。",
+      "visit_note": "巣鴨駅から徒歩約5分（文京区案内）。公開範囲または安全な歩道から確認し、祭礼時は係員の指示に従う。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "庚申塚停留場（商店街北端）",
+      "category": "交通・街道文化",
+      "address": "東京都豊島区西巣鴨・巣鴨付近",
+      "latitude": 35.7396485,
+      "longitude": 139.7297546,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C2U4",
+      "source_url": "https://www.kotsu.metro.tokyo.jp/toden/stations/koshinzuka/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "東京さくらトラムの停留場SA21。地蔵通り商店街の北端に近く、旧中山道の休憩地として知られる巣鴨庚申塚にも歩いて行ける。路面電車のある風景を散策の締めくくりに楽しもう。",
+      "visit_note": "軌道・踏切・車道では操作しない。公開歩道から確認する。巣鴨庚申塚の参拝は現地の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "庚申塚停留場",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%9A%E7%94%B3%E5%A1%9A%E5%81%9C%E7%95%99%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "庚申塚停留場",
+        "caption": "庚申塚停留場（商店街北端）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "巣鴨",
+    "region": "東京都豊島区・文京区",
+    "edition": "山手線駅周辺ガイド Vol.06・JY11／2026年12月",
+    "subtitle": "お地蔵さまと旧中山道、染井の桜のふるさとを訪ねる10の小さな旅。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY11 巣鴨駅を起点に、旧中山道の門前町、寺社、染井の桜と植木文化を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 6,
+    "station_code": "JY11",
+    "station_name": "巣鴨"
+  }
+}

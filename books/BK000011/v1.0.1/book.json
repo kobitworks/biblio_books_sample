@@ -1,0 +1,306 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000011",
+  "title": "大塚駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "大塚駅（駅前）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区南大塚3丁目",
+      "latitude": 35.7317593,
+      "longitude": 139.7280031,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CMQ0",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=330",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1903年に開業した山手線JY12の駅。高架のJRと地上を走る都電が出会う街の玄関口。南口のトランパル大塚は地元の催しを支える広場で、駅の周囲には昔ながらの商店街と新しい建物が並ぶ。",
+      "visit_note": "改札外の公開通路や駅前広場の安全な場所で確認する。登録点は駅の代表座標。線路、ホーム、車道には入らない。駅前の催しは豊島区の案内を確認。",
+      "wikipedia": [
+        {
+          "title": "大塚駅 (東京都)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E9%A7%85_(%E6%9D%B1%E4%BA%AC%E9%83%BD)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "大塚駅 (東京都)",
+        "caption": "大塚駅（駅前）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "巣鴨天祖神社",
+      "category": "寺社・歴史",
+      "address": "東京都豊島区南大塚3-49-1",
+      "latitude": 35.7305388,
+      "longitude": 139.7276987,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/A%2C35.7305388331%2C139.7276987073%2C%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E5%8D%97%E5%A4%A7%E5%A1%9A%EF%BC%93%EF%BC%8D%EF%BC%94%EF%BC%99%EF%BC%8D%EF%BC%91",
+      "source_url": "https://tensojinja.or.jp/",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "旧巣鴨村の総鎮守として地域の人々に親しまれてきた神社。天照大神を祀り、地域の祭礼や季節の神事が行われる。駅の近くにありながら、境内には木々と落ち着いた社殿がある。",
+      "visit_note": "JR大塚駅から徒歩約3分。住所に基づく代表点。参拝を妨げず公開範囲で確認し、閉鎖時には無理に入らない。授与所などの受付は公式サイトで確認する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Tenso Jinja (Minamiotsuka, Toshima, Tokyo).JPG",
+        "caption": "南大塚の天祖神社（2021年）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "向原停留場（都電とバラの沿線）",
+      "category": "交通・花",
+      "address": "東京都豊島区東池袋・南大塚付近",
+      "latitude": 35.7289121,
+      "longitude": 139.7249162,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C6U4",
+      "source_url": "https://www.kotsu.metro.tokyo.jp/toden/stations/mukohara/index.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "東京さくらトラムの停留場SA24。大塚駅前と向原の間では地域の住民がバラを育て、例年春と秋に沿線を彩る。路面電車と花が近くに見える大塚ならではの散策風景である。",
+      "visit_note": "安全な公開歩道から確認する。軌道内・車道・花壇への立入りは不要。バラの開花時期は年や天候により異なる。大塚台公園は改修工事予定のため立入制限を守る。",
+      "wikipedia": [
+        {
+          "title": "向原停留場",
+          "url": "https://ja.wikipedia.org/wiki/%E5%90%91%E5%8E%9F%E5%81%9C%E7%95%99%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "向原停留場",
+        "caption": "向原停留場（都電とバラの沿線）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "鈴木信太郎記念館",
+      "category": "文学・文化財",
+      "address": "東京都豊島区東池袋5-52-3",
+      "latitude": 35.72582160567665,
+      "longitude": 139.72903132589437,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+      "source_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzuki.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "フランス文学者・鈴木信太郎の旧宅を活用した記念館。象徴派詩人マラルメや中世文学の研究に取り組んだ文学者の暮らしと仕事の跡に触れられる。書斎のある建物と展示を通じて、日本で海外文学が読まれてきた歴史を知る場所である。",
+      "visit_note": "JR大塚駅南口から徒歩約8分。9時〜16時30分、入館無料。月曜（休日なら翌平日）、年末年始、展示替え等は休館。閉館後は公開歩道から確認し、私有地に入らない。",
+      "wikipedia": [
+        {
+          "title": "鈴木信太郎 (フランス文学者)",
+          "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E4%BF%A1%E5%A4%AA%E9%83%8E_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E6%96%87%E5%AD%A6%E8%80%85)",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "南大塚公園",
+      "category": "公園・鉄道文化",
+      "address": "東京都豊島区南大塚2-27-1",
+      "latitude": 35.727847,
+      "longitude": 139.731124,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/012.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/012.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "住宅街の緑豊かな公園。桜やイチョウの木々の間に、かつて街を走った黄色い都電車両が保存されている。地域の人々が残した鉄道の記憶と季節の植物を一緒に楽しめる。",
+      "visit_note": "公開園路から確認する。保存車両の開放は原則水曜で時間は季節により異なる。車両内への入場はスタンプの条件ではない。利用者や遊具の動線を妨げない。"
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "巣鴨公園",
+      "category": "公園・地域史",
+      "address": "東京都豊島区北大塚1-12-10",
+      "latitude": 35.732309,
+      "longitude": 139.732157,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/009.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/009.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "地形を生かして上下二段に分かれた公園。木陰のある上段には、かつて傷病兵の療養施設があった時代を伝える碑がある。下段は広場や遊具があり、地域の暮らしと歴史が重なる場所となっている。",
+      "visit_note": "階段や段差に注意し、公開園路の安全な場所で確認する。ボール広場などには利用時間があるので現地掲示に従う。"
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "江戸橋公園",
+      "category": "公園・桜",
+      "address": "東京都豊島区巣鴨1-37-1",
+      "latitude": 35.732011,
+      "longitude": 139.736695,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/006.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/006.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "山手線に沿う小さな公園。周囲の桜と特徴的なロケット型遊具が目印で、春には沿線の花とともに風景を楽しめる。大塚から巣鴨へ向かう東側の散策地点として立ち寄りたい。",
+      "visit_note": "園内の公開園路で確認する。鉄道敷地内に入らず、子どもの遊びを妨げない。"
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "巣鴨新田停留場",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区北大塚・西巣鴨付近",
+      "latitude": 35.7355359,
+      "longitude": 139.7277249,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C3U4",
+      "source_url": "https://www.kotsu.metro.tokyo.jp/toden/stations/sugamoshinden/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "東京さくらトラムの停留場SA22。大塚駅前から北へ一駅進んだ場所にあり、商店街や住宅街へと景色が変わっていく。都電を地域の足として使う人々の日常が感じられる散策の目印。",
+      "visit_note": "線路沿いの公開歩道など、通行の妨げにならない安全な場所で確認。軌道内や踏切内では操作しない。",
+      "wikipedia": [
+        {
+          "title": "巣鴨新田停留場",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%A3%E9%B4%A8%E6%96%B0%E7%94%B0%E5%81%9C%E7%95%99%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "巣鴨新田停留場",
+        "caption": "巣鴨新田停留場のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "西巣鴨公園",
+      "category": "公園・緑",
+      "address": "東京都豊島区西巣鴨1-3-9",
+      "latitude": 35.736634,
+      "longitude": 139.725385,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/007.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/007.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "住宅街にある緑の広場。ベンチや木陰のそばには、大きなカブトムシをかたどった滑り台がある。身近な公園に地域らしい個性が表れていることに注目しよう。",
+      "visit_note": "公開園路から確認し、遊具を使う人を優先する。キャッチボール場の利用時間などは区の案内と現地掲示を確認。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "宮仲公園",
+      "category": "公園・地域史",
+      "address": "東京都豊島区上池袋1-36-1",
+      "latitude": 35.735948,
+      "longitude": 139.724649,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/016.html",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/016.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "上池袋の住宅街にある小さな公園。地域住民から旧東京市への寄付を背景に生まれ、園内の記念碑がその由来を伝えている。大塚の北西側で、街の緑と地域の歴史を知る締めくくりの場所。",
+      "visit_note": "公開園路から安全に確認する。住宅地なので大声を出さず、他の利用者の妨げにならないようにする。"
+    }
+  ],
+  "guide": {
+    "place_name": "大塚",
+    "region": "東京都豊島区",
+    "edition": "山手線駅周辺ガイド Vol.05・JY12／2026年12月",
+    "subtitle": "路面電車が走る街で、歴史・花・文学を訪ねる10の小さな旅。",
+    "modified": "2026-12-12T02:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY12 大塚駅を起点に、都電とバラ、旧巣鴨の歴史、フランス文学と緑の公園を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 5,
+    "station_code": "JY12",
+    "station_name": "大塚"
+  }
+}
