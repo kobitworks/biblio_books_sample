@@ -1,0 +1,44 @@
+{
+  "sourceCommit": "ae09c71c9e4a3b44451397de1eb1fecab3fbd3b9",
+  "appBase": "b67992781601ae4e4efdcb2127f8be4ac268e462",
+  "checked": "2026-12-12",
+  "note": "Matched individual Commons file page and license; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000032",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "d1c42e0a0c406eb96f8b0ce8fd18b2d698d1e3c3a7ed4d64e48d7c0ba7971fab",
+        "879609e1e92c6599cc1567cd76b96d223f4e7b2c84fa3964e1625296b607c0aa",
+        48439,
+        16556
+      ],
+      "hashes": [
+        "4c1dcdf5ee0546b29bdb11ba95be550891d94b3cb510cb184f12aa2d4b13c314",
+        "150a891a5c030763f9b49adc3cd599f373e5c6440a572f8edbdf4b9d53211852",
+        48623,
+        16993
+      ],
+      "before": 4,
+      "after": 6,
+      "added": [
+        {
+          "spot": "SPOT007",
+          "name": "新宿御苑（千駄ヶ谷門）",
+          "file": "Sendagaya Gate @ Shinjuku Gyoen National Garden (10960190293).jpg",
+          "caption": "新宿御苑千駄ヶ谷門（2013年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Sendagaya_Gate_%40_Shinjuku_Gyoen_National_Garden_(10960190293).jpg"
+        },
+        {
+          "spot": "SPOT009",
+          "name": "東京・将棋会館（新会館）",
+          "file": "Hulic Shogi-kaikan Sendagaya Building entrance 2024-09-12.jpg",
+          "caption": "ヒューリック将棋会館千駄ヶ谷ビル入口（2024年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Hulic_Shogi-kaikan_Sendagaya_Building_entrance_2024-09-12.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
