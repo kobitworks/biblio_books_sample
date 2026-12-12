@@ -1,0 +1,114 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000014",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "e4f6f52337d31dfa234fa25fd84e136f97206f6037d04bd632b473904f172ef3",
+        "5d60520b14b51d691190b9b0eb1394a469dbf20aba8a6828bb105980f82b26ba",
+        46949,
+        15415
+      ],
+      "hashes": [
+        "1b58de26ae7d86fbd44784c87f4ed66d317ffd0e8c9b9626401cbcd6d41749c3",
+        "f70999e26db4e87f6ea338859529028ae247a1c0b626f4456cbe4f7d5d61dc3b",
+        47041,
+        15588
+      ],
+      "before": 4,
+      "after": 5,
+      "added": [
+        {
+          "spot": "SPOT008",
+          "name": "大龍寺",
+          "file": "Dairyu-ji main hall 2025-05-29.jpg",
+          "caption": "田端の大龍寺本堂（2025年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Dairyu-ji_main_hall_2025-05-29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000015",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "8e2906476c91a92a7452d6baf4575de862241efb1c93f1e4dde85de8c40801a0",
+        "0641609aca96893b69b922d08b0464ccce5be2b2e0136f30920c9df0422b6121",
+        48044,
+        16427
+      ],
+      "hashes": [
+        "ade175af711dd6f8baee980f64b88a2e00d761e9823565d163a56260ee6f3371",
+        "a962617cd848e9a7977ac4c0ac6425e7020efb21ea28071e1053f7fc892d0ba1",
+        48320,
+        16910
+      ],
+      "before": 6,
+      "after": 9,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "西日暮里公園",
+          "file": "Nishi-Nippori Park 06.jpg",
+          "caption": "西日暮里公園（2021年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Nishi-Nippori_Park_06.jpg"
+        },
+        {
+          "spot": "SPOT004",
+          "name": "青雲寺",
+          "file": "Seiun-ji (Arakawa).JPG",
+          "caption": "荒川区の青雲寺",
+          "source": "https://commons.wikimedia.org/wiki/File:Seiun-ji_(Arakawa).JPG"
+        },
+        {
+          "spot": "SPOT006",
+          "name": "富士見坂",
+          "file": "Nippori-Fujimi-zaka (Nishi-Nippori, Arakawa) 01.jpg",
+          "caption": "西日暮里の富士見坂",
+          "source": "https://commons.wikimedia.org/wiki/File:Nippori-Fujimi-zaka_(Nishi-Nippori%2C_Arakawa)_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000016",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "5f728fd0b7733ccfcf422f00900deaa994c5be324ca24a8d3fda2281b7b96a33",
+        "a732763e47e1fe87f6c559e0059776ed59b5b2ceb434134a8226c30430c71d90",
+        47859,
+        15863
+      ],
+      "hashes": [
+        "abc69676bd3d160e429bab7410bf696026a76734ec1672bd933efcc49af88b6f",
+        "6d43c5200c247caa442f10d06ad74a3b30cebe3545e2c656985cbd0a80a6dccc",
+        48043,
+        16167
+      ],
+      "before": 4,
+      "after": 6,
+      "added": [
+        {
+          "spot": "SPOT004",
+          "name": "本行寺（月見寺）",
+          "file": "Hongyō-ji (Nishi-Nippori, Arakawa) 07.jpg",
+          "caption": "西日暮里の本行寺",
+          "source": "https://commons.wikimedia.org/wiki/File:Hongy%C5%8D-ji_(Nishi-Nippori%2C_Arakawa)_07.jpg"
+        },
+        {
+          "spot": "SPOT005",
+          "name": "経王寺",
+          "file": "Kyoo-ji gate.JPG",
+          "caption": "経王寺の山門",
+          "source": "https://commons.wikimedia.org/wiki/File:Kyoo-ji_gate.JPG"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
