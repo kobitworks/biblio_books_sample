@@ -1,0 +1,72 @@
+{
+  "sourceCommit": "c009d4dfe5f70ddd7a687dc57416239fff4f15c1",
+  "appBase": "9788f09d9dc19e71f614b932c91ef2c96c9410f8",
+  "checked": "2026-12-12",
+  "note": "Matched individual Commons file page and license; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000016",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "abc69676bd3d160e429bab7410bf696026a76734ec1672bd933efcc49af88b6f",
+        "6d43c5200c247caa442f10d06ad74a3b30cebe3545e2c656985cbd0a80a6dccc",
+        48043,
+        16167
+      ],
+      "hashes": [
+        "d239118060a327a76a06b206db10f504a44ed66787b2b165722168abf5fa51eb",
+        "530572ea28d7b2196ae23cb74e25ab29bde14d53794379153b3345333f72fc47",
+        48227,
+        16513
+      ],
+      "before": 6,
+      "after": 8,
+      "added": [
+        {
+          "spot": "SPOT002",
+          "name": "下御隠殿橋（トレインミュージアム）",
+          "file": "Rail tracks in Arakawa, Tokyo.jpg",
+          "caption": "下御隠殿橋から見た鉄道線路（2018年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Rail_tracks_in_Arakawa%2C_Tokyo.jpg"
+        },
+        {
+          "spot": "SPOT008",
+          "name": "善性寺",
+          "file": "Zensho-ji (Arakawa).JPG",
+          "caption": "荒川区の善性寺（2020年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Zensho-ji_(Arakawa).JPG"
+        }
+      ]
+    },
+    {
+      "id": "BK000017",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "9f0fde08d6c3131c7e14ab7fb1071d063ebc0a9587a6eddcc1aaa07bbd4c7a59",
+        "42360aad84959c707344933fb5e7c361298574e558b9a4c06b82ee2837ba4ac6",
+        46677,
+        15426
+      ],
+      "hashes": [
+        "314c93cd94d451f4323d2bdeaa86bba23ae44d71d73812b5e61a0455103d9c73",
+        "6bed48a2b3e4437182c3f01039cfc6e9fea2c08e523df66be34b4a4e9d8b3a47",
+        46769,
+        15586
+      ],
+      "before": 7,
+      "after": 8,
+      "added": [
+        {
+          "spot": "SPOT010",
+          "name": "三島神社（下谷）",
+          "file": "三島神社(下谷).jpg",
+          "caption": "下谷の三島神社（2016年）",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE(%E4%B8%8B%E8%B0%B7).jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
