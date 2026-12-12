@@ -1,0 +1,325 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000024",
+  "title": "新橋駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "新橋駅（JR）",
+      "category": "交通・鉄道",
+      "address": "東京都港区新橋2丁目",
+      "latitude": 35.6663485,
+      "longitude": 139.7581551,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C540",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=877",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "現在のJR新橋駅は1909年12月16日に烏森駅として開業し、1914年に新橋駅となった。山手線をはじめ各線が交わる交通の要所。1872年開業の初代新橋駅は汐留側にあり、両方の場所を訪ねると鉄道の発展を実感できる。",
+      "visit_note": "駅の代表点。改札外の公開通路・歩道で測定し、鉄道敷地や車道に入らない。",
+      "wikipedia": [
+        {
+          "title": "新橋駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%A9%8B%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "新橋駅",
+        "caption": "新橋駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "新橋SL広場",
+      "category": "鉄道遺産・広場",
+      "address": "東京都港区新橋2丁目（駅西口）",
+      "latitude": 35.666941,
+      "longitude": 139.757273,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://anime-tourism.jp/t/324/357-1/",
+      "source_url": "https://www.city.minato.tokyo.jp/shibadobokutan/shinbashi-tikutei.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "鉄道開業100年を記念し1972年に蒸気機関車C11 292が設置された広場。2026年には高輪築堤を再現したモニュメントも加わり、新橋から始まった近代鉄道の歴史を伝える。",
+      "visit_note": "公開広場の安全な場所で測定する。機関車の柵内・台座・車道に入らない。イベント時の誘導に従い、通勤客の動線を妨げない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Shinbashi Station SL Square.jpg",
+        "caption": "新橋SL広場（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "烏森神社",
+      "category": "神社・信仰",
+      "address": "東京都港区新橋2-15-5",
+      "latitude": 35.666838,
+      "longitude": 139.75681,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1405032",
+      "source_url": "https://karasumorijinja.or.jp/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "駅前のにぎわいから路地を入ると現れる神社。稲荷の神に加え芸能にゆかりのある天鈿女命も祀り、商売や技芸の信仰を伝える。現代的な鳥居の意匠も特徴的。",
+      "visit_note": "参拝者の通行を妨げず公開された参道や歩道から測定する。授与所の時間と祭事は公式案内を確認。",
+      "wikipedia": [
+        {
+          "title": "烏森神社",
+          "url": "https://ja.wikipedia.org/wiki/%E7%83%8F%E6%A3%AE%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "烏森神社",
+        "caption": "烏森神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "桜田公園",
+      "category": "公園・復興史",
+      "address": "東京都港区新橋3-16-15",
+      "latitude": 35.66542,
+      "longitude": 139.75679,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15798/%E6%A1%9C%E7%94%B0%E5%85%AC%E5%9C%92",
+      "source_url": "https://minato-park.jp/shiba/parks/sakurada/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "関東大震災後の復興計画によって整備され1931年に開設された公園。機関車をかたどった遊具が新橋らしさを伝え、周囲の商店街とともに地域の暮らしを感じられる。",
+      "visit_note": "公園の公開部分から測定し、遊具の利用者や子どものプライバシーに配慮する。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "塩釜公園",
+      "category": "公園・地域史",
+      "address": "東京都港区新橋5-19-7",
+      "latitude": 35.66306,
+      "longitude": 139.75494,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15799/%E5%A1%A9%E9%87%9C%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.minato.tokyo.jp/shisetsu/koen/shiba/06.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "仙台藩伊達家ゆかりの土地を寄付して整備された公園。1930年に町立公園として開園し、後に区立となった。園の奥には塩釜神社もあり、都市の中に地域の歴史を残している。",
+      "visit_note": "公園の公開範囲で測定する。神社の参拝者や遊具利用者を妨げず、子どもの撮影を避ける。 座標データ：© OpenStreetMap contributors（https://www.openstreetmap.org/copyright）。"
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "日比谷神社",
+      "category": "神社・地域文化",
+      "address": "東京都港区東新橋2-1-1",
+      "latitude": 35.66337509,
+      "longitude": 139.7583698,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://osanpo.yokohama/location.php?L_ID=5090&O_ID=0",
+      "source_url": "https://www.hibiyajinja.net/",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "鯖稲荷の名でも知られる神社。汐留の近代的なビル群のそばで地域の信仰を伝える。新橋の街の変化と、そこに受け継がれてきた文化に目を向けたい。",
+      "visit_note": "公開参道・歩道から測定する。社務所は水曜休務。行事や参拝時間は公式案内を確認し、交通の妨げにならないようにする。",
+      "wikipedia": [
+        {
+          "title": "日比谷神社",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E8%B0%B7%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "日比谷神社",
+        "caption": "日比谷神社のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "旧新橋停車場 鉄道歴史展示室",
+      "category": "鉄道史・博物館",
+      "address": "東京都港区東新橋1-5-3",
+      "latitude": 35.66583,
+      "longitude": 139.76139,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E6%B1%90%E7%95%99%E9%A7%85_(%E5%9B%BD%E9%89%84)",
+      "source_url": "https://www.ejrcf.or.jp/shinbashi/access.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "1872年に開業した初代新橋駅の跡地。復元された駅舎では、鉄道と汐留の歴史を展示資料や遺構から学べる。現在の駅と比較しながら歩くと、鉄道の始まりがより身近になる。",
+      "visit_note": "旧駅の代表点であり入口実測点ではない。無料、通常10時〜17時（入館16時45分まで）、月曜は祝日等を除いて休館。年末年始12月29日〜1月3日と展示替え等の休館を確認する。公開された屋外から測定し、保存区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "汐留駅 (国鉄)",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E7%95%99%E9%A7%85_(%E5%9B%BD%E9%89%84)",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "日テレタワー（日テレ大時計）",
+      "category": "放送文化・現代建築",
+      "address": "東京都港区東新橋1-6-1",
+      "latitude": 35.664405,
+      "longitude": 139.759945,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400505",
+      "source_url": "https://www.ntv.co.jp/oo-dokei/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "日本テレビの本社ビルに設けられた巨大なからくり時計は宮﨑駿のデザイン。機械仕掛けの造形と時を告げる演出が、汐留の街に物語のある風景をつくる。",
+      "visit_note": "タワーの施設代表点で時計の実測座標ではない。公開デッキや歩道で測定し、演出時間・メンテナンス・天候による中止を公式案内で確認。業務区域に入らない。時計の写真は本書に収録しない。",
+      "wikipedia": [
+        {
+          "title": "日本テレビタワー",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%86%E3%83%AC%E3%83%93%E3%82%BF%E3%83%AF%E3%83%BC",
+          "kind": "related"
+        }
+      ]
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "カレッタ汐留・アドミュージアム東京",
+      "category": "広告文化・博物館",
+      "address": "東京都港区東新橋1-8-2",
+      "latitude": 35.6648609,
+      "longitude": 139.7624536,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCQQA%2CJ%2C84",
+      "source_url": "https://www.admt.jp/access/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "旧貨物駅跡地の再開発で生まれた汐留の複合施設。地下2階の広告博物館では、引札やポスター、映像などを通じて広告と人々の暮らしの変化をたどれる。",
+      "visit_note": "カレッタ汐留の施設代表点であり博物館入口ではない。博物館は原則火〜土曜12時〜18時、入場無料。休館日を確認し、GPS測定は屋外の公開通路から行う。"
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "浜離宮恩賜庭園（サービスセンター付近）",
+      "category": "庭園・江戸文化",
+      "address": "東京都中央区浜離宮庭園1-1",
+      "latitude": 35.662538,
+      "longitude": 139.763326,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://tokyotouristinfo.com/detail/M0133",
+      "source_url": "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "江戸時代の将軍家ゆかりの庭園。海水を取り入れる潮入の池や季節の花々が、高層ビルの風景と対照をなす。都心の自然と江戸の庭園文化を同時に味わえる。",
+      "visit_note": "サービスセンター付近の代表点で入口ではない。庭園は有料、通常9時〜17時（最終入園16時30分）、12月29日〜1月1日休園。大手門口等から正規に入園し、園路の公開部分で測定する。池や柵の内側には入らない。",
+      "wikipedia": [
+        {
+          "title": "浜離宮恩賜庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "浜離宮恩賜庭園",
+        "caption": "浜離宮恩賜庭園（サービスセンター付近）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "新橋",
+    "region": "東京都港区・中央区",
+    "edition": "山手線駅周辺ガイド Vol.18・JY29／2026年12月",
+    "subtitle": "鉄道発祥の地から汐留の文化と江戸の庭園を訪ねる。",
+    "modified": "2026-12-12T01:15:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY29 新橋駅から日本の鉄道開業の歴史、地域の寺社・公園、汐留の広告・放送文化と浜離宮を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 18,
+    "station_code": "JY29",
+    "station_name": "新橋"
+  }
+}

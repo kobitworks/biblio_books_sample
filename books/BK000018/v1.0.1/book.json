@@ -1,0 +1,364 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000018",
+  "title": "上野駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "上野駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都台東区上野7丁目",
+      "latitude": 35.7136327,
+      "longitude": 139.7767896,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2CR00",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=204",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1883年開業の東京北部の玄関口。公園改札からは上野の森へ、不忍口からは商店街へと足を延ばせる。長距離列車の歴史を思いながら旅を始めたい。",
+      "visit_note": "改札外の公開通路で測定。駅構内の混雑や鉄道敷地への立入りに注意。",
+      "wikipedia": [
+        {
+          "title": "上野駅",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "上野駅",
+        "caption": "上野駅（JR）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "上野恩賜公園",
+      "category": "公園・自然",
+      "address": "東京都台東区上野公園",
+      "latitude": 35.7144758,
+      "longitude": 139.7735108,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC34A%2CJ%2C8Y",
+      "source_url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/access",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "美術館や博物館、寺社、緑地がひとつの大きな散策空間を形づくる都立公園。春の桜だけでなく、季節ごとに変わる木々や広場の風景にも注目したい。",
+      "visit_note": "公園内の代表点。公開園路で測定し、行事や工事による規制を守る。",
+      "wikipedia": [
+        {
+          "title": "上野恩賜公園",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "上野恩賜公園",
+        "caption": "上野恩賜公園のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "西郷隆盛像",
+      "category": "史跡・彫刻",
+      "address": "東京都台東区上野公園1",
+      "latitude": 35.7118,
+      "longitude": 139.7741,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99207/",
+      "source_url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/midokoro",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "1898年に建てられた上野の象徴。高村光雲らが制作した、愛犬を伴う姿の銅像は、明治の歴史と街の記憶を今に伝える。",
+      "visit_note": "像の前の広場で確認する。台座や柵の内側に入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Statue of Saigo Takamori, Ueno Park, Tokyo.jpg",
+        "caption": "西郷隆盛像（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "不忍池（弁天堂付近）",
+      "category": "自然・寺院",
+      "address": "東京都台東区上野公園2-1",
+      "latitude": 35.711931,
+      "longitude": 139.771251,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://anime-tourism.jp/t/243/270-11/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1037",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "蓮の葉が広がる池と、池の中ほどに立つ八角形の弁天堂が織りなす上野らしい風景。水辺の鳥や季節の変化を楽しめる。",
+      "visit_note": "弁天堂付近の公開参道で測定する。池の中央を目指さず、柵の外や水面に近づきすぎない。",
+      "wikipedia": [
+        {
+          "title": "不忍池",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%BF%8D%E6%B1%A0",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "不忍池",
+        "caption": "不忍池（弁天堂付近）のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "上野東照宮",
+      "category": "神社・文化財",
+      "address": "東京都台東区上野公園9-88",
+      "latitude": 35.7153546,
+      "longitude": 139.770642,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3W3%2CJ%2CZ",
+      "source_url": "https://uenotoshogu.com/access/index.html",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "江戸時代に創建された徳川家康ゆかりの神社。金色に輝く社殿や精緻な彫刻は、江戸の建築技術を物語る。",
+      "visit_note": "参拝時間と有料拝観範囲は公式案内を確認する。代表点は正門の実測値ではない。",
+      "wikipedia": [
+        {
+          "title": "上野東照宮",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%9D%B1%E7%85%A7%E5%AE%AE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "上野東照宮",
+        "caption": "上野東照宮のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "清水観音堂",
+      "category": "寺院・文化財",
+      "address": "東京都台東区上野公園1-29",
+      "latitude": 35.7125995,
+      "longitude": 139.7735532,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SWQY%2CJ%2CJ39B0",
+      "source_url": "https://t-navi.city.taito.lg.jp/courses/6",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "天海僧正が京都の清水寺にならって建てた寛永寺のお堂。高台から不忍池を見渡す景色と、月の松に注目したい。",
+      "visit_note": "公開時間を確認し、参拝者の通行を妨げない。階段や段差に注意。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Ueno Park - 2026 Feb 16 various 02.jpg",
+        "caption": "清水観音堂（Wikimedia Commons）"
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "国立西洋美術館",
+      "category": "美術館・世界遺産",
+      "address": "東京都台東区上野公園7-7",
+      "latitude": 35.715432,
+      "longitude": 139.775966,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400265",
+      "source_url": "https://www.nmwa.go.jp/jp/visit/",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "西洋美術の作品を鑑賞できる国立美術館。本館はル・コルビュジエの設計で、建築そのものも世界遺産の構成資産となっている。",
+      "visit_note": "展示には観覧料が必要な場合がある。月曜や年末年始などの休館を確認し、公開された入口付近から測定する。",
+      "wikipedia": [
+        {
+          "title": "国立西洋美術館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "国立西洋美術館",
+        "caption": "国立西洋美術館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "国立科学博物館",
+      "category": "博物館・科学",
+      "address": "東京都台東区上野公園7-20",
+      "latitude": 35.716383,
+      "longitude": 139.776541,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1300533",
+      "source_url": "https://www.kahaku.go.jp/riyou/access.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "自然史と科学技術を幅広く扱う博物館。日本列島の自然や生命の進化、科学の発展を展示を通じてたどれる。",
+      "visit_note": "入館料、休館日、特別展の条件を確認。公開された入口付近で安全に測定する。",
+      "wikipedia": [
+        {
+          "title": "国立科学博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "国立科学博物館",
+        "caption": "国立科学博物館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "東京国立博物館",
+      "category": "博物館・文化財",
+      "address": "東京都台東区上野公園13-9",
+      "latitude": 35.7188786,
+      "longitude": 139.7764671,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC4Y%2CJ%2CRW",
+      "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113-1",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1872年に始まる長い歴史を持つ博物館。日本とアジアの美術・工芸・考古資料を通じて、時代ごとの文化の広がりを感じられる。",
+      "visit_note": "座標は施設代表点で正門の実測値ではない。入館料や休館日を公式サイトで確認し、立入禁止区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "東京国立博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "東京国立博物館",
+        "caption": "東京国立博物館のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "アメ横商店街",
+      "category": "商店街・食文化",
+      "address": "東京都台東区上野4・6丁目",
+      "latitude": 35.71006,
+      "longitude": 139.77454,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapcarta.com/N4496960001",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1033",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "上野と御徒町をつなぐ活気ある商店街。戦後の市場を背景に発展し、食材、衣類、雑貨など多彩な商いが並ぶ。",
+      "visit_note": "商店街の代表点。混雑時は立ち止まらず安全な場所で操作し、営業時間は店舗ごとに確認。",
+      "wikipedia": [
+        {
+          "title": "アメヤ横丁",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%A4%E6%A8%AA%E4%B8%81",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "article",
+        "title": "アメヤ横丁",
+        "caption": "アメ横商店街のWikipedia代表画像（取得時に権利・出典を確認）"
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "上野",
+    "region": "東京都台東区",
+    "edition": "山手線駅周辺ガイド Vol.12・JY05／2026年12月",
+    "subtitle": "上野の森で芸術と歴史を巡り、下町のにぎわいへ。",
+    "modified": "2026-12-12T01:15:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY05 上野駅から上野の森、江戸の文化財、美術・科学の博物館とアメ横を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 12,
+    "station_code": "JY05",
+    "station_name": "上野"
+  }
+}
