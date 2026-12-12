@@ -1,0 +1,114 @@
+{
+  "sourceCommit": "eb6389f855cb39b880a88dea7bdcb681df3b725d",
+  "appBase": "dc2fa34524acaf74aeed70c68f13fee1bd17a33a",
+  "checked": "2026-12-12",
+  "note": "Matched Commons file or category page; viewer must still verify license and thumbnail. Live retrieval not verified.",
+  "books": [
+    {
+      "id": "BK000017",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "c557c46c331e73bde3b464bee93224a9a4af264ef6cf870435bae6dd633c898c",
+        "4343c865a5a6131b8e8b53d2900e11e6de5e634c95775823b94385b7655f4aec",
+        46585,
+        15288
+      ],
+      "hashes": [
+        "9f0fde08d6c3131c7e14ab7fb1071d063ebc0a9587a6eddcc1aaa07bbd4c7a59",
+        "42360aad84959c707344933fb5e7c361298574e558b9a4c06b82ee2837ba4ac6",
+        46677,
+        15426
+      ],
+      "before": 6,
+      "after": 7,
+      "added": [
+        {
+          "spot": "SPOT007",
+          "name": "御行の松（西蔵院不動堂）",
+          "file": "Ogyonomatsu.jpg",
+          "caption": "根岸の御行の松",
+          "source": "https://commons.wikimedia.org/wiki/File:Ogyonomatsu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000021",
+      "oldVersion": "1.0.0",
+      "version": "1.0.1",
+      "old": [
+        "fb57997be7b1364019f6fc26d509a222ca7e5ba625ecedbedfbca1b05f1f27b8",
+        "2666a2d1d162ef5f79626db5c62268b88511bfc6ea52dbdca6653d7cf35a6c3f",
+        47034,
+        15515
+      ],
+      "hashes": [
+        "c5a587a0b17762d80c2779a5114fde3a3c451cfd416c82aba8812694971140e7",
+        "def574f30793aedba71409bc9e642b04bb1b1fba22d259c82cb4626c3a1aeaf7",
+        47218,
+        15816
+      ],
+      "before": 5,
+      "after": 7,
+      "added": [
+        {
+          "spot": "SPOT005",
+          "name": "鎌倉橋",
+          "file": "Kamakurabashi.JPG",
+          "caption": "日本橋川に架かる鎌倉橋",
+          "source": "https://commons.wikimedia.org/wiki/File:Kamakurabashi.JPG"
+        },
+        {
+          "spot": "SPOT006",
+          "name": "常盤橋公園",
+          "file": "常盤橋公園.jpg",
+          "caption": "常盤橋公園（2024年）",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E7%9B%A4%E6%A9%8B%E5%85%AC%E5%9C%92.jpg"
+        }
+      ]
+    },
+    {
+      "id": "BK000024",
+      "oldVersion": "1.0.1",
+      "version": "1.0.2",
+      "old": [
+        "c297748382551df32f556e12eece4cbcc7028cdb828ad6ec2f089656dffe19b8",
+        "1dfdc20b812a5648ebc069ded3cc9ef24ff5a706d925e9ee2c0cc45e5bdc9243",
+        47596,
+        15873
+      ],
+      "hashes": [
+        "4e3e79e5d8990367718e4a6e7c3bf95ac411231c3c91fffa1da9d8af68826a23",
+        "2776339c9f1a6646ffa369b48ba03706d77e1dfa02ac699f20c61fcdf73b29b0",
+        47872,
+        16371
+      ],
+      "before": 5,
+      "after": 8,
+      "added": [
+        {
+          "spot": "SPOT007",
+          "name": "旧新橋停車場 鉄道歴史展示室",
+          "file": "Kyu-shinbashi.JPG",
+          "caption": "復元された旧新橋停車場",
+          "source": "https://commons.wikimedia.org/wiki/File:Kyu-shinbashi.JPG"
+        },
+        {
+          "spot": "SPOT008",
+          "name": "日テレタワー（日テレ大時計）",
+          "file": "Nittele Tower 2013.jpg",
+          "caption": "日本テレビタワー（2013年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Nittele_Tower_2013.jpg"
+        },
+        {
+          "spot": "SPOT009",
+          "name": "カレッタ汐留・アドミュージアム東京",
+          "file": "Caretta Shiodome-2005-11-14.jpg",
+          "caption": "カレッタ汐留・電通本社ビル（2005年）",
+          "source": "https://commons.wikimedia.org/wiki/File:Caretta_Shiodome-2005-11-14.jpg"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
