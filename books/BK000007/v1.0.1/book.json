@@ -1,0 +1,454 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000007",
+  "title": "五反田駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.1",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 50,
+    "max_accuracy_m": 50,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "五反田駅",
+      "category": "交通・街歩き",
+      "address": "東京都品川区東五反田1-26-14",
+      "latitude": 35.626389,
+      "longitude": 139.723472,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8F%8D%E7%94%B0%E9%A7%85",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=695",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "山手線JY23、東急池上線、都営浅草線が交わる五反田の玄関口。JR駅は1911年に開業した。駅の東西で街の表情が変わり、駅前から池田山の高台と目黒川の低地へ散策が広がる。",
+      "visit_note": "改札外の安全な駅前歩道で確認する。ホームや車道には入らない。高架下・ビルの谷間ではGPS精度が低下する場合がある。",
+      "wikipedia": [
+        {
+          "title": "五反田駅",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8F%8D%E7%94%B0%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "JR Gotanda Station - East exit - May 1 2021 various 14 23 33 805000.jpeg",
+        "caption": "JR五反田駅東口（2021年）"
+      },
+      "photo_review": {
+        "file": "JR Gotanda Station - East exit - May 1 2021 various 14 23 33 805000.jpeg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JR_Gotanda_Station_-_East_exit_-_May_1_2021_various_14_23_33_805000.jpeg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT011",
+      "name": "薬師寺東京別院",
+      "category": "寺院・文化",
+      "address": "東京都品川区東五反田5-15-17",
+      "latitude": 35.628364,
+      "longitude": 139.722183,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:Yakushi-ji_Tokyo_Betsuin.jpg",
+      "source_url": "https://yakushiji.or.jp/tokyo/access/",
+      "page": "EPUB/spot011.xhtml",
+      "stamp_id": "STAMP011",
+      "stamp_image": "EPUB/stamps/STAMP011.svg",
+      "stamp_anchor": "stamp-011",
+      "summary_anchor": "summary-011",
+      "claim_anchor": "claim-011",
+      "description": "奈良の薬師寺の東京別院。東五反田の住宅街にあり、都心で仏教文化に触れられる。参拝や行事の情報は公式サイトで確認できる。",
+      "visit_note": "公開された参拝場所または入口付近の安全な歩道で操作する。法要や参拝者の妨げにならないようにし、立入制限に従う。座標は写真撮影地点を参考にした暫定点。",
+      "wikipedia": [
+        {
+          "title": "薬師寺東京別院",
+          "url": "https://ja.wikipedia.org/wiki/%E8%96%AC%E5%B8%AB%E5%AF%BA%E6%9D%B1%E4%BA%AC%E5%88%A5%E9%99%A2",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Yakushi-ji Tokyo Betsuin.jpg",
+        "caption": "薬師寺東京別院（2023年）"
+      },
+      "photo_review": {
+        "file": "Yakushi-ji Tokyo Betsuin.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yakushi-ji_Tokyo_Betsuin.jpg",
+        "author": "Beryllium Transistor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "ねむの木の庭",
+      "category": "庭園・歴史",
+      "address": "東京都品川区東五反田5-19-5",
+      "latitude": 35.630306,
+      "longitude": 139.722472,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E3%81%AD%E3%82%80%E3%81%AE%E6%9C%A8%E3%81%AE%E5%BA%AD",
+      "source_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008272.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "旧正田邸の跡地に造られた小さな区立庭園。園名は上皇后さまが高校時代に書いた詩にちなみ、ネムノキやバラ「プリンセス・ミチコ」などが植えられている。緑と花を静かに眺めたい場所。",
+      "visit_note": "開園時間9時〜17時、年末年始休園（公式案内を確認）。公開園路を利用し、閉園時は無理に入らない。",
+      "wikipedia": [
+        {
+          "title": "ねむの木の庭",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%AD%E3%82%80%E3%81%AE%E6%9C%A8%E3%81%AE%E5%BA%AD",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Nemunoki no niwa higashigotanda.JPG",
+        "caption": "ねむの木の庭"
+      },
+      "photo_review": {
+        "file": "Nemunoki no niwa higashigotanda.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nemunoki_no_niwa_higashigotanda.JPG",
+        "author": "Kamemaru2000",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "池田山公園",
+      "category": "庭園・歴史",
+      "address": "東京都品川区東五反田5-4-35",
+      "latitude": 35.632361,
+      "longitude": 139.7235,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E5%B1%B1%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008267.html",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "旧岡山藩池田家の下屋敷の庭園の面影を残す区立公園。高台から池のある低地まで、地形を生かした回遊式庭園を歩ける。池越しの景色や季節の草木が、ビル街とは異なる五反田の魅力を伝える。",
+      "visit_note": "五反田駅から徒歩約15分。開園時間を確認し、公開園路で確認する。園内の階段・段差や池の縁に注意。",
+      "wikipedia": [
+        {
+          "title": "池田山公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Ikedayama Park - Shinagawa, Tokyo - DSC00956.JPG",
+        "caption": "池田山公園（2014年）"
+      },
+      "photo_review": {
+        "file": "Ikedayama Park - Shinagawa, Tokyo - DSC00956.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikedayama_Park_-_Shinagawa%2C_Tokyo_-_DSC00956.JPG",
+        "author": "Daderot",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "雉子神社",
+      "category": "神社・歴史",
+      "address": "東京都品川区東五反田1-2-33",
+      "latitude": 35.62889,
+      "longitude": 139.726806,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://ja.wikipedia.org/wiki/%E9%9B%89%E5%AD%90%E7%A5%9E%E7%A4%BE",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/kijijinja/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "白い雉が境内に飛び込んだことから徳川家光が「雉子ノ宮」と呼ぶよう命じたという伝承が残る。ビルと一体化した社殿と、区指定天然記念物のイチョウに、古い信仰と都市の変化が重なる。",
+      "visit_note": "参拝可能な範囲で静かに見学する。入口は幹線道路沿いなので、安全な歩道や境内で操作する。",
+      "wikipedia": [
+        {
+          "title": "雉子神社",
+          "url": "https://ja.wikipedia.org/wiki/%E9%9B%89%E5%AD%90%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kizi jinja.JPG",
+        "caption": "雉子神社拝殿（2013年）"
+      },
+      "photo_review": {
+        "file": "Kizi jinja.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kizi_jinja.JPG",
+        "author": "Jerry fish tkc",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT012",
+      "name": "大崎広小路駅",
+      "category": "交通・鉄道",
+      "address": "東京都品川区大崎4-1-1",
+      "latitude": 35.622797,
+      "longitude": 139.722869,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:Osaki-Hirokoji_Station_-_2022_Dec_4_various.jpeg",
+      "source_url": "https://www.tokyu.co.jp/area/osakihirokoji/station/",
+      "page": "EPUB/spot012.xhtml",
+      "stamp_id": "STAMP012",
+      "stamp_image": "EPUB/stamps/STAMP012.svg",
+      "stamp_anchor": "stamp-012",
+      "summary_anchor": "summary-012",
+      "claim_anchor": "claim-012",
+      "description": "東急池上線で五反田駅の隣にある駅。高架の線路と駅周辺の街並みから、五反田・大崎地区の鉄道風景を楽しめる。",
+      "visit_note": "改札外の安全な歩道で操作する。ホーム、線路、車道に入らない。写真撮影地点を参考にした暫定座標。",
+      "wikipedia": [
+        {
+          "title": "大崎広小路駅",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%BA%83%E5%B0%8F%E8%B7%AF%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Osaki-Hirokoji Station - 2022 Dec 4 various.jpeg",
+        "caption": "大崎広小路駅（2022年）"
+      },
+      "photo_review": {
+        "file": "Osaki-Hirokoji Station - 2022 Dec 4 various.jpeg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaki-Hirokoji_Station_-_2022_Dec_4_various.jpeg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT013",
+      "name": "立正大学品川キャンパス（外観）",
+      "category": "建築・教育",
+      "address": "東京都品川区大崎4-2-16",
+      "latitude": 35.6207155,
+      "longitude": 139.7230359,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3II%2CJ%2C6K",
+      "source_url": "https://www.ris.ac.jp/access/index.html",
+      "page": "EPUB/spot013.xhtml",
+      "stamp_id": "STAMP013",
+      "stamp_image": "EPUB/stamps/STAMP013.svg",
+      "stamp_anchor": "stamp-013",
+      "summary_anchor": "summary-013",
+      "claim_anchor": "claim-013",
+      "description": "山手線の五反田・大崎駅から近い大学キャンパス。山手通り沿いの校舎から、地域の学びと都市建築の風景を楽しむ。",
+      "visit_note": "一般公開のない校舎や構内には入らず、公道の安全な場所から外観を見学する。代表座標は暫定で、判定範囲は現地未確認。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Rissho Shinagawa Yamate ave.jpg",
+        "caption": "立正大学品川キャンパス11号館・13号館（2021年）"
+      },
+      "photo_review": {
+        "file": "Rissho Shinagawa Yamate ave.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rissho_Shinagawa_Yamate_ave.jpg",
+        "author": "Kaze315",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "五反田JPビルディング",
+      "category": "建築・街歩き",
+      "address": "東京都品川区西五反田8-4-13",
+      "latitude": 35.6224583,
+      "longitude": 139.7219589,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/A%2C35.6224583111%2C139.7219588589%2C%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%A5%BF%E4%BA%94%E5%8F%8D%E7%94%B0%EF%BC%98%EF%BC%8D%EF%BC%94%EF%BC%8D%EF%BC%91%EF%BC%93%2C",
+      "source_url": "https://www.jp-re.japanpost.jp/properties/gotanda-jpbuilding.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "旧ゆうぽうと跡地に建つ複合施設。オフィス、ホテル、ホール、飲食施設が集まり、街の交流拠点となっている。地下構造を再利用した建築の工夫や、街路につながる公開空地に注目したい。",
+      "visit_note": "建物外の歩道または一般利用できる公開空地で確認する。オフィス専用区画、車両出入口、工事区画には入らない。",
+      "wikipedia": [
+        {
+          "title": "五反田JPビルディング",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8F%8D%E7%94%B0JP%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Gotanda JP Building.jpg",
+        "caption": "五反田JPビルディング（2024年）"
+      },
+      "photo_review": {
+        "file": "Gotanda JP Building.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gotanda_JP_Building.jpg",
+        "author": "運動会プロテインパワー",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT014",
+      "name": "五反田TOCビル",
+      "category": "商業・建築",
+      "address": "東京都品川区西五反田7-22-17",
+      "latitude": 35.621434,
+      "longitude": 139.718477,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:TOC_buildings_in_Gotanda.jpg",
+      "source_url": "https://shinagawa-kanko.or.jp/spot/toc/",
+      "page": "EPUB/spot014.xhtml",
+      "stamp_id": "STAMP014",
+      "stamp_image": "EPUB/stamps/STAMP014.svg",
+      "stamp_anchor": "stamp-014",
+      "summary_anchor": "summary-014",
+      "claim_anchor": "claim-014",
+      "description": "1970年に開業した大規模な商業・卸売施設。2024年に一時閉館した後、同年9月に再開した。ショップや展示会などで地域のにぎわいを支える。",
+      "visit_note": "営業時間やイベント情報を確認し、公開通路または安全な歩道で操作する。搬入口や車道には入らない。写真撮影地点を参考にした暫定座標。",
+      "wikipedia": [
+        {
+          "title": "TOCビル",
+          "url": "https://ja.wikipedia.org/wiki/TOC%E3%83%93%E3%83%AB",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "TOC buildings in Gotanda.jpg",
+        "caption": "五反田TOCビル（2021年撮影）"
+      },
+      "photo_review": {
+        "file": "TOC buildings in Gotanda.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOC_buildings_in_Gotanda.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT015",
+      "name": "袖ヶ崎神社",
+      "category": "神社・歴史",
+      "address": "東京都品川区東五反田3-6-20",
+      "latitude": 35.6304167,
+      "longitude": 139.7291111,
+      "radius_m": 50,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.wikidata.org/wiki/Q97166513",
+      "source_url": "https://www.mapion.co.jp/phonebook/M06005/13109/ILSP0061142332_ipclm/",
+      "page": "EPUB/spot015.xhtml",
+      "stamp_id": "STAMP015",
+      "stamp_image": "EPUB/stamps/STAMP015.svg",
+      "stamp_anchor": "stamp-015",
+      "summary_anchor": "summary-015",
+      "claim_anchor": "claim-015",
+      "description": "高輪台に近い東五反田の神社。住宅街の中にある地域の信仰の場で、街歩きの途中に歴史を感じられる。",
+      "visit_note": "参拝時間や立入表示に従い、公開された場所または安全な歩道で操作する。写真は2005年撮影のため現在の外観と異なる可能性がある。代表座標は現地未検証。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Sodegasaki shrine, Shinagawa, Tokyo - Jul 9, 2005 (1).jpg",
+        "caption": "袖ヶ崎神社（2005年撮影）"
+      },
+      "photo_review": {
+        "file": "Sodegasaki shrine, Shinagawa, Tokyo - Jul 9, 2005 (1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sodegasaki_shrine%2C_Shinagawa%2C_Tokyo_-_Jul_9%2C_2005_(1).jpg",
+        "author": "Colin McMillen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "五反田",
+    "region": "東京都品川区",
+    "edition": "山手線駅周辺ガイド Vol.01・JY23／2026年12月",
+    "subtitle": "五反田駅から寺社、庭園、鉄道と都市建築を巡る10の写真付きスポット。",
+    "modified": "2026-12-12T22:34:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY23 五反田駅を起点に、庭園・神社・寺院・鉄道・建築を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 1,
+    "station_code": "JY23",
+    "station_name": "五反田"
+  }
+}
