@@ -1,0 +1,199 @@
+{
+  "book_id": "BK000008",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "a868c5988c48299a90fb6a6bbe51b5b2814cd1a86de4fca2d13f415e2e125588",
+      "e9359ef8b93e5e32382bc921c7f3e468f8c3d1885bab01d9aff9ae3b123740ad",
+      50879,
+      16723
+    ]
+  },
+  "hashes": [
+    "126a46ad5a4b640f8bd1f8c3a3dc7ec6f4396bbfaddb47720f87fd17fcbdb227",
+    "a402895e222a816e20d230febb8f67a8602e59a1622d192c69f4f30ea323693c",
+    51622,
+    21740
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49057907664",
+  "subject_review": "All ten subjects match source descriptions. Mita Shrine's ward-name error resolved by visual comparison against Minato official tourism photo. Device rendering and on-site GPS remain unverified.",
+  "retired": [
+    {
+      "old_id": "SPOT008",
+      "old_name": "高輪公園",
+      "new_id": "SPOT011",
+      "new_name": "高輪消防署二本榎出張所（外観）"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "高輪森の公園",
+      "new_id": "SPOT012",
+      "new_name": "泉岳寺駅"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "高輪ゲートウェイ駅",
+      "stamp_id": "STAMP001",
+      "lat": 35.6355406,
+      "lon": 139.7407245,
+      "photo_review": {
+        "file": "Takanawa Gateway Station 200314i.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Takanawa_Gateway_Station_200314i.jpg",
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "MoN Takanawa",
+      "stamp_id": "STAMP002",
+      "lat": 35.63969,
+      "lon": 139.741829,
+      "photo_review": {
+        "file": "MoN Takanawa：The Museum of Narratives 01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MoN_Takanawa%EF%BC%9AThe_Museum_of_Narratives_01.jpg",
+        "author": "電車(新幹線)でゴー！",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "高輪大木戸跡",
+      "stamp_id": "STAMP003",
+      "lat": 35.6394444,
+      "lon": 139.7406389,
+      "photo_review": {
+        "file": "Takanawa Okido Site 191224.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Takanawa_Okido_Site_191224.jpg",
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "泉岳寺",
+      "stamp_id": "STAMP004",
+      "lat": 35.636955,
+      "lon": 139.736984,
+      "photo_review": {
+        "file": "Sengakuji 201904d2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sengakuji_201904d2.jpg",
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "高輪神社",
+      "stamp_id": "STAMP005",
+      "lat": 35.6354004,
+      "lon": 139.7379142,
+      "photo_review": {
+        "file": "高輪神社拝殿.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E8%BC%AA%E7%A5%9E%E7%A4%BE%E6%8B%9D%E6%AE%BF.jpg",
+        "author": "Wiki Central Office",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "東禅寺",
+      "stamp_id": "STAMP006",
+      "lat": 35.6342449,
+      "lon": 139.7352744,
+      "photo_review": {
+        "file": "Tozen-ji 200225a.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tozen-ji_200225a.jpg",
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "高野山東京別院",
+      "stamp_id": "STAMP007",
+      "lat": 35.634996,
+      "lon": 139.734029,
+      "photo_review": {
+        "file": "KoyasanTokyoBetsuin20120204.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:KoyasanTokyoBetsuin20120204.jpg",
+        "author": "三人日",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "高輪消防署二本榎出張所（外観）",
+      "stamp_id": "STAMP011",
+      "lat": 35.63572,
+      "lon": 139.73319,
+      "photo_review": {
+        "file": "20241123 Takanawa Fire Station Nihon-enoki Branch Office.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20241123_Takanawa_Fire_Station_Nihon-enoki_Branch_Office.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "泉岳寺駅",
+      "stamp_id": "STAMP012",
+      "lat": 35.638692,
+      "lon": 139.73997,
+      "photo_review": {
+        "file": "Sengakuji-STA Mita-Shibaura-District-Gate.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sengakuji-STA_Mita-Shibaura-District-Gate.jpg",
+        "author": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "御田八幡神社",
+      "stamp_id": "STAMP010",
+      "lat": 35.64313,
+      "lon": 139.74162,
+      "photo_review": {
+        "file": "Mitahachimanjinjya.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mitahachimanjinjya.jpg",
+        "author": "おにく",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-13",
+        "subject_confirmed": true,
+        "subject_evidence": "Commons Category:Mita-Hachiman-jinja lists the shrine in Minato. Actual 500px thumbnail compared to https://visit-minato-city.tokyo/ja-jp/places/789: matching copper curved roof, decorative gold crest and carved panel, twin hanging bells, wooden fence and offering box, stone steps. Source description's Shinagawa ward is inconsistent; use correct Minato address."
+      }
+    }
+  ]
+}
