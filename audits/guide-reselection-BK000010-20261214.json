@@ -1,0 +1,198 @@
+{
+  "book_id": "BK000010",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "4698ac7be02db8bcdf6f90e6b8cdeddac1529c5cd5296a935292539eb3216bbf",
+      "bdc8c3bbdaf68305977f596ef0afc361513087491f6742005bdac4d178b298d1",
+      47864,
+      16146
+    ]
+  },
+  "hashes": [
+    "89575219736b9ad84b07ab0a2b851e316ee6aa31c2c097fbf77d5bfe4119d71d",
+    "e7e8baf857f43edba26b57880ca120102639f572824c8dfeb493114438701584",
+    49561,
+    21083
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49195572022",
+  "subject_review": "Source descriptions and place categories matched. Live device rendering and on-site GPS not tested.",
+  "retired": [
+    {
+      "old_id": "SPOT002",
+      "old_name": "目白三丁目公園",
+      "new_id": "SPOT011",
+      "new_name": "学習院正門"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "下落合野鳥の森公園",
+      "new_id": "SPOT012",
+      "new_name": "佐伯祐三アトリエ記念館"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "目白駅（駅前）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7217085,
+      "lon": 139.7065778,
+      "photo_review": {
+        "file": "Entrance to Mejiro JR station.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Mejiro_JR_station.jpg",
+        "author": "Paul Trafford",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "学習院正門",
+      "stamp_id": "STAMP011",
+      "lat": 35.72021489,
+      "lon": 139.709793,
+      "photo_review": {
+        "file": "Gakushuin-seimon.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gakushuin-seimon.JPG",
+        "author": "momoishi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "目白庭園",
+      "stamp_id": "STAMP003",
+      "lat": 35.7244,
+      "lon": 139.7055,
+      "photo_review": {
+        "file": "Mejiro Garden Rokkaku Ukimi-do 2023-04-23.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mejiro_Garden_Rokkaku_Ukimi-do_2023-04-23.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "自由学園明日館",
+      "stamp_id": "STAMP004",
+      "lat": 35.7266984,
+      "lon": 139.7072567,
+      "photo_review": {
+        "file": "Jiyu Gakuen.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiyu_Gakuen.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "切手の博物館",
+      "stamp_id": "STAMP005",
+      "lat": 35.7182703,
+      "lon": 139.7058232,
+      "photo_review": {
+        "file": "Kitte no Hakubutsukan.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kitte_no_Hakubutsukan.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "目白ヶ丘教会礼拝堂",
+      "stamp_id": "STAMP006",
+      "lat": 35.7191,
+      "lon": 139.7041,
+      "photo_review": {
+        "file": "Mejiro-ga-oka Church.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mejiro-ga-oka_Church.jpg",
+        "author": "Wiiii",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "中村彝アトリエ記念館",
+      "stamp_id": "STAMP007",
+      "lat": 35.7208,
+      "lon": 139.7011,
+      "photo_review": {
+        "file": "Nakamura Tsune Atelier Museum.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nakamura_Tsune_Atelier_Museum.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "おとめ山公園",
+      "stamp_id": "STAMP008",
+      "lat": 35.718218,
+      "lon": 139.7019777,
+      "photo_review": {
+        "file": "Otomeyama Park west area 2026-08-02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Otomeyama_Park_west_area_2026-08-02.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "佐伯祐三アトリエ記念館",
+      "stamp_id": "STAMP012",
+      "lat": 35.7208611,
+      "lon": 139.6936389,
+      "photo_review": {
+        "file": "Saeki Yuzo Atelier Memorial Hall 2023-03-12.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saeki_Yuzo_Atelier_Memorial_Hall_2023-03-12.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "雑司ヶ谷鬼子母神堂（大イチョウ）",
+      "stamp_id": "STAMP010",
+      "lat": 35.72176,
+      "lon": 139.714,
+      "photo_review": {
+        "file": "雑司ヶ谷鬼子母神のイチョウ.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%91%E5%8F%B8%E3%83%B6%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E%E3%81%AE%E3%82%A4%E3%83%81%E3%83%A7%E3%82%A6.jpg",
+        "author": "Misei sen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
