@@ -1,0 +1,210 @@
+{
+  "book_id": "BK000013",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "325fe81d3511061c7778c45d59c9a81ed6b2dc8808408c9469094e0669e7e83d",
+      "9279cb0f473cd98fe8b451f6d355800d737620112c8b76d340eace20df64b7d7",
+      46476,
+      15291
+    ]
+  },
+  "hashes": [
+    "3a8d94f27b2543f7772e43d08931bc64991c7aca169c98dd56a24141b60f5c4f",
+    "66cb77221bdd5c495bf41520fe4f8b573e308afd934552b2ae8c4674db47e815",
+    49061,
+    20487
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49199536003",
+  "subject_review": "Matched source descriptions and Commons place categories; no on-device display or GPS field verification. Park and Somei shrine are close; separate IDs but GPS radius may overlap.",
+  "retired": [
+    {
+      "old_id": "SPOT002",
+      "old_name": "染井吉野桜記念公園",
+      "new_id": "SPOT011",
+      "new_name": "染井よしの桜の里公園"
+    },
+    {
+      "old_id": "SPOT005",
+      "old_name": "駒込東公園",
+      "new_id": "SPOT012",
+      "new_name": "西ヶ原一里塚"
+    },
+    {
+      "old_id": "SPOT006",
+      "old_name": "木戸孝允駒込別邸跡",
+      "new_id": "SPOT013",
+      "new_name": "駒込富士神社"
+    },
+    {
+      "old_id": "SPOT007",
+      "old_name": "駒込公園",
+      "new_id": "SPOT014",
+      "new_name": "吉祥寺（文京区）"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "駒込駅（JR）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7368973,
+      "lon": 139.7480841,
+      "photo_review": {
+        "file": "Komagome Station south entrance 2022-10-20.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Komagome_Station_south_entrance_2022-10-20.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "染井よしの桜の里公園",
+      "stamp_id": "STAMP011",
+      "lat": 35.738675,
+      "lon": 139.741897,
+      "photo_review": {
+        "file": "染井よしの桜の里公園.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9F%93%E4%BA%95%E3%82%88%E3%81%97%E3%81%AE%E6%A1%9C%E3%81%AE%E9%87%8C%E5%85%AC%E5%9C%92.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "六義園",
+      "stamp_id": "STAMP003",
+      "lat": 35.7324473,
+      "lon": 139.7481997,
+      "photo_review": {
+        "file": "Rikugien Garden Entrance.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rikugien_Garden_Entrance.jpg",
+        "author": "Manish Prabhune",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "東洋文庫ミュージアム",
+      "stamp_id": "STAMP004",
+      "lat": 35.7313631,
+      "lon": 139.7485805,
+      "photo_review": {
+        "file": "Toyobunko new2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyobunko_new2.jpg",
+        "author": "Dzz77",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "西ヶ原一里塚",
+      "stamp_id": "STAMP012",
+      "lat": 35.747222,
+      "lon": 139.741167,
+      "photo_review": {
+        "file": "Nishigahara Ichirizuka 02.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nishigahara_Ichirizuka_02.JPG",
+        "author": "Tak1701d",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT013",
+      "name": "駒込富士神社",
+      "stamp_id": "STAMP013",
+      "lat": 35.731056,
+      "lon": 139.751306,
+      "photo_review": {
+        "file": "Komagome Fuji-jinja 03.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Komagome_Fuji-jinja_03.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT014",
+      "name": "吉祥寺（文京区）",
+      "stamp_id": "STAMP014",
+      "lat": 35.7275831,
+      "lon": 139.7526669,
+      "photo_review": {
+        "file": "Kichijoji temple honkomagome bunkyo 2009.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kichijoji_temple_honkomagome_bunkyo_2009.JPG",
+        "author": "User:Kentin",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "妙義神社",
+      "stamp_id": "STAMP008",
+      "lat": 35.738639,
+      "lon": 139.745028,
+      "photo_review": {
+        "file": "Myogi-jinja hall of worship 2025-09-07.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Myogi-jinja_hall_of_worship_2025-09-07.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT009",
+      "name": "染井稲荷神社",
+      "stamp_id": "STAMP009",
+      "lat": 35.738697,
+      "lon": 139.74205,
+      "photo_review": {
+        "file": "Religious buildings near Sugamo 10.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Religious_buildings_near_Sugamo_10.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "旧古河庭園",
+      "stamp_id": "STAMP010",
+      "lat": 35.742956,
+      "lon": 139.746689,
+      "photo_review": {
+        "file": "Kyu-Furukawa Gardens - Japanese garden 2024-12-12.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyu-Furukawa_Gardens_-_Japanese_garden_2024-12-12.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}

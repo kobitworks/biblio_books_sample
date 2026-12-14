@@ -1,0 +1,454 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000013",
+  "title": "駒込駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "駒込駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区駒込2丁目",
+      "latitude": 35.7368973,
+      "longitude": 139.7480841,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C000",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=712",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1910年11月開業の山手線JY10の駅。南北線との乗換駅で、江戸の庭園や染井の植木文化を訪ねる散策の出発点。東口と本郷通り側では街の表情が異なる。",
+      "visit_note": "改札外の安全な公開通路・歩道で操作する。駅の代表位置を登録しており、線路やホームへの立入りは不要。",
+      "wikipedia": [
+        {
+          "title": "駒込駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E8%BE%BC%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Komagome Station south entrance 2022-10-20.jpg",
+        "caption": "JR駒込駅南口（2022年）"
+      },
+      "photo_review": {
+        "file": "Komagome Station south entrance 2022-10-20.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Komagome_Station_south_entrance_2022-10-20.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT011",
+      "name": "染井よしの桜の里公園",
+      "category": "公園・緑地",
+      "address": "東京都豊島区駒込6-3-1",
+      "latitude": 35.738675,
+      "longitude": 139.741897,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:%E6%9F%93%E4%BA%95%E3%82%88%E3%81%97%E3%81%AE%E6%A1%9C%E3%81%AE%E9%87%8C%E5%85%AC%E5%9C%92.jpg",
+      "source_url": "https://www.tokyo-walkingmap.metro.tokyo.lg.jp/area_guide/yugu/214",
+      "page": "EPUB/spot011.xhtml",
+      "stamp_id": "STAMP011",
+      "stamp_image": "EPUB/stamps/STAMP011.svg",
+      "stamp_anchor": "stamp-011",
+      "summary_anchor": "summary-011",
+      "claim_anchor": "claim-011",
+      "description": "ソメイヨシノゆかりの染井にある区立公園。広場や遊具、緑の園路があり、地域の桜文化を知る散策先となる。",
+      "visit_note": "公開された園路で安全に操作する。座標は写真撮影地点に基づく暫定値。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "染井よしの桜の里公園.jpg",
+        "caption": "染井よしの桜の里公園（2022年）"
+      },
+      "photo_review": {
+        "file": "染井よしの桜の里公園.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9F%93%E4%BA%95%E3%82%88%E3%81%97%E3%81%AE%E6%A1%9C%E3%81%AE%E9%87%8C%E5%85%AC%E5%9C%92.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "六義園",
+      "category": "日本庭園・特別名勝",
+      "address": "東京都文京区本駒込6-16-3",
+      "latitude": 35.7324473,
+      "longitude": 139.7481997,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC4I%2CJ%2CHE",
+      "source_url": "https://www.tokyo-park.or.jp/park/rikugien/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "柳沢吉保ゆかりの江戸の大名庭園。池を囲む園路、築山、和歌の世界を表現した景観を味わう回遊式庭園で、しだれ桜や紅葉も見どころ。国の特別名勝に指定されている。",
+      "visit_note": "通常9〜17時（入園16時30分まで）、一般300円、12月29日〜1月1日休園。代表座標は入口と一致するとは限らない。正門・公開園路など安全に入れる場所で距離を確認し、範囲外なら正規入園時に取得する。閉園・立入禁止区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "六義園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Rikugien Garden Entrance.jpg",
+        "caption": "六義園入口（2013年撮影）"
+      },
+      "photo_review": {
+        "file": "Rikugien Garden Entrance.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rikugien_Garden_Entrance.jpg",
+        "author": "Manish Prabhune",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "東洋文庫ミュージアム",
+      "category": "博物館・書籍文化",
+      "address": "東京都文京区本駒込2-28-21",
+      "latitude": 35.7313631,
+      "longitude": 139.7485805,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/S3QC5%2CJ%2C2QAG0",
+      "source_url": "https://toyo-bunko.or.jp/museum/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "東洋学研究図書館の貴重書を紹介するミュージアム。岩崎久彌が購入したモリソンの蔵書を背景に設立された東洋文庫は、アジアの歴史と文化を知る手掛かりとなる。書架や古地図、企画展を通して書物の世界に触れよう。",
+      "visit_note": "10〜17時（入館16時30分まで）、原則火曜休館。入館料・臨時休館は公式案内を確認。安全な公開歩道や一般入口付近で測定し、閉鎖区域に入らない。",
+      "wikipedia": [
+        {
+          "title": "東洋文庫",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B4%8B%E6%96%87%E5%BA%AB",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Toyobunko new2.jpg",
+        "caption": "東洋文庫新館（2011年撮影）"
+      },
+      "photo_review": {
+        "file": "Toyobunko new2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyobunko_new2.jpg",
+        "author": "Dzz77",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT012",
+      "name": "西ヶ原一里塚",
+      "category": "史跡・歴史",
+      "address": "東京都北区西ケ原2-13・4先",
+      "latitude": 35.747222,
+      "longitude": 139.741167,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:Nishigahara_Ichirizuka_02.JPG",
+      "source_url": "https://www.kanko.city.kita.lg.jp/spot/457-2/",
+      "page": "EPUB/spot012.xhtml",
+      "stamp_id": "STAMP012",
+      "stamp_image": "EPUB/stamps/STAMP012.svg",
+      "stamp_anchor": "stamp-012",
+      "summary_anchor": "summary-012",
+      "claim_anchor": "claim-012",
+      "description": "日光御成道の日本橋から二里目に築かれた一里塚。江戸時代の街道の位置を伝える国指定史跡。",
+      "visit_note": "片側の塚は道路中央にあるため、必ず歩道から見学・操作し、車道や中央分離帯には入らない。座標は写真撮影地点の暫定値。",
+      "wikipedia": [
+        {
+          "title": "西ヶ原一里塚",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%B6%E5%8E%9F%E4%B8%80%E9%87%8C%E5%A1%9A",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Nishigahara Ichirizuka 02.JPG",
+        "caption": "西ヶ原一里塚（2013年）"
+      },
+      "photo_review": {
+        "file": "Nishigahara Ichirizuka 02.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nishigahara_Ichirizuka_02.JPG",
+        "author": "Tak1701d",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT013",
+      "name": "駒込富士神社",
+      "category": "神社・歴史",
+      "address": "東京都文京区本駒込5-7-20",
+      "latitude": 35.731056,
+      "longitude": 139.751306,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.wikidata.org/wiki/Q11668442",
+      "source_url": "https://ja.wikipedia.org/wiki/駒込富士神社",
+      "page": "EPUB/spot013.xhtml",
+      "stamp_id": "STAMP013",
+      "stamp_image": "EPUB/stamps/STAMP013.svg",
+      "stamp_anchor": "stamp-013",
+      "summary_anchor": "summary-013",
+      "claim_anchor": "claim-013",
+      "description": "本駒込に鎮座する富士信仰ゆかりの神社。境内には富士塚があり、江戸の庶民信仰の歴史を伝える。",
+      "visit_note": "公開場所で参拝し、立入制限に従う。富士塚の登頂は不要。代表座標は現地未検証。",
+      "wikipedia": [
+        {
+          "title": "駒込富士神社",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E8%BE%BC%E5%AF%8C%E5%A3%AB%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Komagome Fuji-jinja 03.jpg",
+        "caption": "駒込富士神社（2022年）"
+      },
+      "photo_review": {
+        "file": "Komagome Fuji-jinja 03.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Komagome_Fuji-jinja_03.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT014",
+      "name": "吉祥寺（文京区）",
+      "category": "寺院・歴史",
+      "address": "東京都文京区本駒込3-19-17",
+      "latitude": 35.7275831,
+      "longitude": 139.7526669,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/File:Kichijoji_temple_honkomagome_bunkyo_2009.JPG",
+      "source_url": "https://www.city.bunkyo.lg.jp/b014/p003788.html",
+      "page": "EPUB/spot014.xhtml",
+      "stamp_id": "STAMP014",
+      "stamp_image": "EPUB/stamps/STAMP014.svg",
+      "stamp_anchor": "stamp-014",
+      "summary_anchor": "summary-014",
+      "claim_anchor": "claim-014",
+      "description": "曹洞宗の寺院。明暦の大火の後に現在地へ移り、学僧が学んだ旃檀林の歴史を伝える。山門と経蔵が往時をしのばせる。",
+      "visit_note": "参拝の妨げにならない公開場所から外観を楽しむ。非公開区域や墓所に入らない。山門付近の写真撮影地点を暫定座標とする。",
+      "wikipedia": [
+        {
+          "title": "吉祥寺 (文京区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA_(%E6%96%87%E4%BA%AC%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kichijoji temple honkomagome bunkyo 2009.JPG",
+        "caption": "吉祥寺の山門（2009年）"
+      },
+      "photo_review": {
+        "file": "Kichijoji temple honkomagome bunkyo 2009.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kichijoji_temple_honkomagome_bunkyo_2009.JPG",
+        "author": "User:Kentin",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "妙義神社",
+      "category": "神社・地域史",
+      "address": "東京都豊島区駒込3-16-16",
+      "latitude": 35.738639,
+      "longitude": 139.745028,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://newikis.com/ja/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29",
+      "source_url": "https://myogi.tokyo/access",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "日本武尊を祀る駒込の神社。太田道灌の戦勝祈願にちなむ伝承から、勝負の神として知られている。街の坂道を登った先で、地域の信仰と歴史に触れられる。",
+      "visit_note": "公式案内では北口から徒歩5分。参拝可能範囲または安全な公開歩道から測定する。授与所は原則9〜16時、休務日等は公式サイトを確認。",
+      "wikipedia": [
+        {
+          "title": "妙義神社 (豊島区)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE_(%E8%B1%8A%E5%B3%B6%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Myogi-jinja hall of worship 2025-09-07.jpg",
+        "caption": "妙義神社拝殿（2025年）"
+      },
+      "photo_review": {
+        "file": "Myogi-jinja hall of worship 2025-09-07.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Myogi-jinja_hall_of_worship_2025-09-07.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "染井稲荷神社",
+      "category": "神社・染井の歴史",
+      "address": "東京都豊島区駒込6-11-5",
+      "latitude": 35.738697,
+      "longitude": 139.74205,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.hayashi.asia/hayashi-map/?map_area=28",
+      "source_url": "https://jinjamegurijapan.jp/1768/",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "染井の村の鎮守として伝わる神社。かつて境内にあったとされる泉に染井の地名の由来を求める伝承が残り、桜の里の歴史を伝える。",
+      "visit_note": "境内の公開範囲または公道で確認する。参拝や祭礼を妨げず、立入禁止区域・隣接寺院の墓地へは入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Religious buildings near Sugamo 10.jpg",
+        "caption": "染井稲荷神社のしめ縄（2022年）"
+      },
+      "photo_review": {
+        "file": "Religious buildings near Sugamo 10.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Religious_buildings_near_Sugamo_10.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "旧古河庭園",
+      "category": "洋館・庭園・名勝",
+      "address": "東京都北区西ヶ原1-27-39",
+      "latitude": 35.742956,
+      "longitude": 139.746689,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://tokyotouristinfo.com/detail/M0129",
+      "source_url": "https://www.tokyo-park.or.jp/park/kyu-furukawa/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "洋館と洋風庭園、日本庭園が一つの敷地に調和する近代の名園。バラと池の景観の対比が特徴で、六義園とは異なる時代の庭園文化を味わえる。",
+      "visit_note": "通常9〜17時（入園16時30分まで）、一般150円、12月29日〜1月1日休園。登録点はサービスセンターの代表座標。入口付近または正規入園後の公開園路で測定する。洋館見学は別途案内を確認。",
+      "wikipedia": [
+        {
+          "title": "旧古河庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kyu-Furukawa Gardens - Japanese garden 2024-12-12.jpg",
+        "caption": "旧古河庭園の日本庭園（2024年）"
+      },
+      "photo_review": {
+        "file": "Kyu-Furukawa Gardens - Japanese garden 2024-12-12.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyu-Furukawa_Gardens_-_Japanese_garden_2024-12-12.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "駒込",
+    "region": "東京都豊島区・文京区・北区",
+    "edition": "山手線駅周辺ガイド Vol.07・JY10／2026年12月",
+    "subtitle": "二つの名庭園と染井の桜、街道の史跡や寺社を巡る10の写真付きスポット。",
+    "modified": "2026-12-14T02:37:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY10 駒込駅を起点に、二つの名庭園、染井の桜、古書と地域の歴史を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 7,
+    "station_code": "JY10",
+    "station_name": "駒込"
+  }
+}
