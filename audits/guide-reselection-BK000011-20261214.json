@@ -1,0 +1,223 @@
+{
+  "book_id": "BK000011",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "description": "山手線JY12 大塚駅を起点に、都電とバラ、旧巣鴨の歴史、フランス文学と緑の公園を巡る10スポット。現地スタンプ検証用。",
+    "hashes": [
+      "e58113be421d049f79175d28d913d531a1ea2e83cd9aea2a6dc2c4432369ed51",
+      "199a23c739e687da46c08ea70396d61022e49d5cb4e151b11b8dd8b3fe712fab",
+      47259,
+      15543
+    ]
+  },
+  "hashes": [
+    "26eaeb7e5142738d0e4eef46a624566b7d34831efa9bcfafb893137aacf3be07",
+    "63b38e20c6412eb697f21a7f60ffa3d4a9eedf6681a84c9980a8b1b33e60993b",
+    50665,
+    20871
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49197687710",
+  "subject_review": "Source descriptions and place categories matched. Device rendering and on-site GPS not tested.",
+  "retired": [
+    {
+      "old_id": "SPOT004",
+      "old_name": "鈴木信太郎記念館",
+      "new_id": "SPOT011",
+      "new_name": "新大塚駅"
+    },
+    {
+      "old_id": "SPOT005",
+      "old_name": "南大塚公園",
+      "new_id": "SPOT012",
+      "new_name": "大塚公園（文京区）"
+    },
+    {
+      "old_id": "SPOT006",
+      "old_name": "巣鴨公園",
+      "new_id": "SPOT013",
+      "new_name": "巣鴨地蔵通り商店街"
+    },
+    {
+      "old_id": "SPOT007",
+      "old_name": "江戸橋公園",
+      "new_id": "SPOT014",
+      "new_name": "庚申塚停留場"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "西巣鴨公園",
+      "new_id": "SPOT015",
+      "new_name": "東池袋中央公園"
+    },
+    {
+      "old_id": "SPOT010",
+      "old_name": "宮仲公園",
+      "new_id": "SPOT016",
+      "new_name": "護国寺（仁王門）"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "大塚駅（駅前）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7317593,
+      "lon": 139.7280031,
+      "photo_review": {
+        "file": "Otsuka Station south entrance 2025-09-24.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Otsuka_Station_south_entrance_2025-09-24.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "巣鴨天祖神社",
+      "stamp_id": "STAMP002",
+      "lat": 35.7305388,
+      "lon": 139.7276987,
+      "photo_review": {
+        "file": "Tenso Jinja (Minamiotsuka, Toshima, Tokyo).JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tenso_Jinja_(Minamiotsuka%2C_Toshima%2C_Tokyo).JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "向原停留場（都電とバラの沿線）",
+      "stamp_id": "STAMP003",
+      "lat": 35.7289121,
+      "lon": 139.7249162,
+      "photo_review": {
+        "file": "Toden-SA24-Mukohara-station-platform-20181214-140506.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toden-SA24-Mukohara-station-platform-20181214-140506.jpg",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "新大塚駅",
+      "stamp_id": "STAMP011",
+      "lat": 35.726202,
+      "lon": 139.729823,
+      "photo_review": {
+        "file": "Shin-Otsuka-STA Entrance-1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shin-Otsuka-STA_Entrance-1.jpg",
+        "author": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "大塚公園（文京区）",
+      "stamp_id": "STAMP012",
+      "lat": 35.72401,
+      "lon": 139.73177,
+      "photo_review": {
+        "file": "Otsuka park bunkyo.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Otsuka_park_bunkyo.JPG",
+        "author": "Kamemaru2000",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT013",
+      "name": "巣鴨地蔵通り商店街",
+      "stamp_id": "STAMP013",
+      "lat": 35.737519,
+      "lon": 139.732314,
+      "photo_review": {
+        "file": "Sugamo Jizodori Shōtengai.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sugamo_Jizodori_Sh%C5%8Dtengai.jpg",
+        "author": "Charlie fong",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT014",
+      "name": "庚申塚停留場",
+      "stamp_id": "STAMP014",
+      "lat": 35.73913,
+      "lon": 139.72956,
+      "photo_review": {
+        "file": "Toden-SA21-Koshinzuka-station-platform-20181214-150639.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toden-SA21-Koshinzuka-station-platform-20181214-150639.jpg",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "巣鴨新田停留場",
+      "stamp_id": "STAMP008",
+      "lat": 35.7355359,
+      "lon": 139.7277249,
+      "photo_review": {
+        "file": "Toden-SA22-Sugamoshinden-station-platform-20181214-134043.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toden-SA22-Sugamoshinden-station-platform-20181214-134043.jpg",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT015",
+      "name": "東池袋中央公園",
+      "stamp_id": "STAMP015",
+      "lat": 35.7301389,
+      "lon": 139.7185833,
+      "photo_review": {
+        "file": "Higashi-Ikebukuro Central Park 01.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Higashi-Ikebukuro_Central_Park_01.JPG",
+        "author": "あばさー",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT016",
+      "name": "護国寺（仁王門）",
+      "stamp_id": "STAMP016",
+      "lat": 35.720982,
+      "lon": 139.726363,
+      "photo_review": {
+        "file": "Niōmon.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ni%C5%8Dmon.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
