@@ -1,0 +1,195 @@
+{
+  "book_id": "BK000019",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "7655902befa18ceb9198539cf58c2aa76f0ccb3c8a36584bede87aa53cdedffe",
+      "98ae02320a18263fd848a3df857547cfa86d346b8cf2978803b95ac676ba1c12",
+      47466,
+      16480
+    ]
+  },
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49241257433",
+  "retained": [
+    {
+      "id": "SPOT001",
+      "stamp_id": "STAMP001",
+      "latitude": 35.7069854,
+      "longitude": 139.7746111
+    },
+    {
+      "id": "SPOT002",
+      "stamp_id": "STAMP002",
+      "latitude": 35.70675,
+      "longitude": 139.77415
+    },
+    {
+      "id": "SPOT003",
+      "stamp_id": "STAMP003",
+      "latitude": 35.7085611,
+      "longitude": 139.7743917
+    },
+    {
+      "id": "SPOT004",
+      "stamp_id": "STAMP004",
+      "latitude": 35.7055686,
+      "longitude": 139.772863
+    },
+    {
+      "id": "SPOT005",
+      "stamp_id": "STAMP005",
+      "latitude": 35.70359,
+      "longitude": 139.77411
+    },
+    {
+      "id": "SPOT006",
+      "stamp_id": "STAMP006",
+      "latitude": 35.7075,
+      "longitude": 139.77333
+    },
+    {
+      "id": "SPOT007",
+      "stamp_id": "STAMP007",
+      "latitude": 35.70917,
+      "longitude": 139.77305
+    },
+    {
+      "id": "SPOT008",
+      "stamp_id": "STAMP008",
+      "latitude": 35.7077902,
+      "longitude": 139.7678061
+    },
+    {
+      "id": "SPOT009",
+      "stamp_id": "STAMP009",
+      "latitude": 35.7095121,
+      "longitude": 139.7676391
+    }
+  ],
+  "replacements": [
+    {
+      "retired_id": "SPOT010",
+      "id": "SPOT011",
+      "name": "佐竹商店街"
+    }
+  ],
+  "photos": [
+    {
+      "id": "SPOT001",
+      "file": "JROkachimachiStation-northexit-2018-3-11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JROkachimachiStation-northexit-2018-3-11.jpg",
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT002",
+      "file": "Okachimachi Panda Park Skate rink (38658796105).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Okachimachi_Panda_Park_Skate_rink_(38658796105).jpg",
+      "author": "nakashi from Chofu, Tokyo, JAPAN",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT003",
+      "file": "Tokudaiji.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokudaiji.JPG",
+      "author": "Goraikou63",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT004",
+      "file": "Tsubameyu 20240629.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsubameyu_20240629.jpg",
+      "author": "皓月旗",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT005",
+      "file": "2k540 AKI-OKA ARTISAN, Tokyo - Nov 29, 2013.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2k540_AKI-OKA_ARTISAN%2C_Tokyo_-_Nov_29%2C_2013.jpg",
+      "author": "keyaki",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT006",
+      "file": "Ueno matsuzakaya 20230127.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ueno_matsuzakaya_20230127.jpg",
+      "author": "妖精書士",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT007",
+      "file": "Suzumoto engeijo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzumoto_engeijo.jpg",
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT008",
+      "file": "湯島天満宮 拝殿.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE_%E6%8B%9D%E6%AE%BF.JPG",
+      "author": "Saigen Jiro",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT009",
+      "file": "Former Iwasaki Family House and Garden 2010.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Iwasaki_Family_House_and_Garden_2010.jpg",
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT011",
+      "file": "Satake shopping street 202001-1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Satake_shopping_street_202001-1.jpg",
+      "author": "Suikotei",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    }
+  ],
+  "review_notes": [
+    "Existing SPOT010 has no photo setting; attempt to retain it if a suitable free photo exists.",
+    "Check SPOT011 only as a potential replacement; do not add an eleventh spot to the published book.",
+    "Article lead images require exact file, subject, license and credit checks. For commercial facilities and artwork check underlying rights.",
+    "SPOT010: no suitable Commons file found in the Japanese and English searches; retain retired ID for historical state only.",
+    "SPOT011: direct Commons file found independently of Wikipedia lead-image resolution; source description explicitly identifies Satake shopping street, author Suikotei, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Satake_shopping_street_202001-1.jpg",
+    "SPOT011 coordinate is a provisional map representative point; retain attribution and field verification status. Official tourism site provides association address and history.",
+    "Retain existing 9 IDs and coordinates. Subject description/rights metadata verified in initial run; image pixels and real-device rendering not yet inspected."
+  ],
+  "hashes": [
+    "1128265731d7adc8f31cd1b46188eb85e5983b4e3f99c42adea7110fc120795c",
+    "bfe65a8ce55a7c7e910b3a999db9f2665d5aaf3eb1d6b592e80bd2f90842605d",
+    52601,
+    20321
+  ],
+  "validation": "Exact old pins checked; nine legacy non-photo spot fields and stamp assets unchanged; new ID and anchors checked; independent EPUB CI and real-device/field tests pending."
+}
