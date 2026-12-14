@@ -1,0 +1,21 @@
+{
+  "book_id": "BK000045",
+  "aozora_work_id": "1924",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1924.html",
+  "source_sha256": "e52e1d4aaff66a7631d19b643852162994a411404e89d22102fd34ef02a23840",
+  "epub_sha256": "bfeaaed7b496e9b30c0ddde434d6d5d6dc7554cdaedf559d55c7d2bbf04e41f7",
+  "epub_size": 37386,
+  "json_sha256": "05822431c2cdba739f509858aaa04b4dae78cac79ffa7bdfe99d69be8fbe1ed2",
+  "json_size": 654,
+  "body_text_match": true,
+  "credits_match": true,
+  "ruby_count": 121,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": 9,
+  "chapter_spine_count": 9,
+  "epubcheck_errors": 0,
+  "epubcheck_warnings": 0,
+  "rights": "Public domain in Japan; original author died in 1933. Aozora source credits preserved.",
+  "source_validation_run": 49221464105
+}
