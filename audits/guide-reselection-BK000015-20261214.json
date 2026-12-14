@@ -1,0 +1,186 @@
+{
+  "book_id": "BK000015",
+  "version": "1.0.3",
+  "previous": {
+    "version": "1.0.2",
+    "hashes": [
+      "ade175af711dd6f8baee980f64b88a2e00d761e9823565d163a56260ee6f3371",
+      "a962617cd848e9a7977ac4c0ac6425e7020efb21ea28071e1053f7fc892d0ba1",
+      48320,
+      16910
+    ]
+  },
+  "hashes": [
+    "53e96c7b114a7fc68ca14d16a9dbc4a30d3635c22893adca2a694939c2929cef",
+    "c23e2fe0606e73115756988e84d7e967a617f3f1bf9770e8fd4087ae329f3e86",
+    48394,
+    20860
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49201507566",
+  "discovery_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49201401687",
+  "subject_review": "Matched source descriptions and Commons place categories; actual image display and field GPS not verified. All non-photo spot metadata and SVG stamps unchanged.",
+  "retired": [],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "西日暮里駅（JR）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7320063,
+      "lon": 139.7667958,
+      "photo_review": {
+        "file": "Nishi Nippori Station, Tokyo.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nishi_Nippori_Station%2C_Tokyo.jpg",
+        "author": "Eugene Ormandy",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "西日暮里公園",
+      "stamp_id": "STAMP002",
+      "lat": 35.7315,
+      "lon": 139.7665,
+      "photo_review": {
+        "file": "Nishi-Nippori Park 06.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nishi-Nippori_Park_06.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "諏方神社",
+      "stamp_id": "STAMP003",
+      "lat": 35.7308593,
+      "lon": 139.7668983,
+      "photo_review": {
+        "file": "Suwa Jinja (Arakawa).JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Suwa_Jinja_(Arakawa).JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "青雲寺",
+      "stamp_id": "STAMP004",
+      "lat": 35.7312,
+      "lon": 139.766,
+      "photo_review": {
+        "file": "Seiun-ji (Arakawa).JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seiun-ji_(Arakawa).JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "修性院",
+      "stamp_id": "STAMP005",
+      "lat": 35.730083,
+      "lon": 139.766056,
+      "photo_review": {
+        "file": "Shusho-in (Arakawa).JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shusho-in_(Arakawa).JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "富士見坂",
+      "stamp_id": "STAMP006",
+      "lat": 35.7296,
+      "lon": 139.7666,
+      "photo_review": {
+        "file": "Nippori-Fujimi-zaka (Nishi-Nippori, Arakawa) 01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nippori-Fujimi-zaka_(Nishi-Nippori%2C_Arakawa)_01.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "夕やけだんだん",
+      "stamp_id": "STAMP007",
+      "lat": 35.7276,
+      "lon": 139.7669,
+      "photo_review": {
+        "file": "Yuyake dandan yanaka taito tokyo 2009 Apr.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yuyake_dandan_yanaka_taito_tokyo_2009_Apr.JPG",
+        "author": "User:Kentin",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "谷中銀座商店街",
+      "stamp_id": "STAMP008",
+      "lat": 35.727692,
+      "lon": 139.765302,
+      "photo_review": {
+        "file": "Yanaka Ginza (53149736031).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_(53149736031).jpg",
+        "author": "Dick Thomas Johnson from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT009",
+      "name": "岡倉天心記念公園",
+      "stamp_id": "STAMP009",
+      "lat": 35.7262,
+      "lon": 139.7664,
+      "photo_review": {
+        "file": "Okakura Tenshin Memorial Garden 2020-01-12.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Okakura_Tenshin_Memorial_Garden_2020-01-12.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "旧安田楠雄邸庭園",
+      "stamp_id": "STAMP010",
+      "lat": 35.72708,
+      "lon": 139.7602,
+      "photo_review": {
+        "file": "YasudaHouse Sendagi.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:YasudaHouse_Sendagi.jpg",
+        "author": "Urbs urbium",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
