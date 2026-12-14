@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000040",
+  "title": "銀河鉄道の夜",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "ジョバンニが銀河鉄道に乗り、友人カムパネルラと旅をする宮沢賢治の幻想文学。青空文庫（角川文庫版）を収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43737.html",
+  "aozora_work_id": "43737",
+  "rights": "public_domain_jp"
+}
