@@ -1,0 +1,454 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000017",
+  "title": "鶯谷駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.3",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "鶯谷駅（JR）",
+      "category": "交通・街歩き",
+      "address": "東京都台東区根岸1丁目",
+      "latitude": 35.7215088,
+      "longitude": 139.7781112,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCH%2CJ%2C700",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=209",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1912年7月開業の山手線JY06の駅。北口からは根岸の文人ゆかりの街へ、南口からは上野の台地や下谷へと歩ける。京浜東北線も乗り入れる。",
+      "visit_note": "駅の代表点。改札外の安全な公開通路や歩道で測定し、鉄道敷地・車道に入らない。",
+      "wikipedia": [
+        {
+          "title": "鶯谷駅",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%AF%E8%B0%B7%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Uguisudan-stn.jpg",
+        "caption": "鶯谷駅"
+      },
+      "photo_review": {
+        "file": "Uguisudan-stn.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Uguisudan-stn.jpg",
+        "author": "Mutimaro",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT011",
+      "name": "寛永寺 根本中堂",
+      "category": "寺社",
+      "address": "東京都台東区上野桜木1-14-11",
+      "latitude": 35.7214,
+      "longitude": 139.7743,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/2023/05/05/pg505920/",
+      "source_url": "https://kaneiji.jp/access",
+      "page": "EPUB/spot011.xhtml",
+      "stamp_id": "STAMP011",
+      "stamp_image": "EPUB/stamps/STAMP011.svg",
+      "stamp_anchor": "stamp-011",
+      "summary_anchor": "summary-011",
+      "claim_anchor": "claim-011",
+      "description": "1879年に川越喜多院の本地堂を移築して再建された本堂。登録有形文化財。",
+      "visit_note": "公開された場所または周辺の安全な歩道で操作する。施設の利用規則を守る。座標は資料上の代表値で現地未検証。",
+      "wikipedia": [
+        {
+          "title": "寛永寺",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AF%9B%E6%B0%B8%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kaneiji 2012.JPG",
+        "caption": "寛永寺根本中堂"
+      },
+      "photo_review": {
+        "file": "Kaneiji 2012.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaneiji_2012.JPG",
+        "author": "Kakidai",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "元三島神社（入口付近）",
+      "category": "神社・地域史",
+      "address": "東京都台東区根岸1-7-11",
+      "latitude": 35.7227191,
+      "longitude": 139.7790015,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2C7WX7",
+      "source_url": "https://motomishima.jp/",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "鶯谷駅北口近くの神社。愛媛県大三島の大山祇神社に由来する伝承を持ち、上野からの移転を経て根岸に鎮座している。街の歴史を感じる参拝先。",
+      "visit_note": "登録点は入口付近の交差点代表座標。車道でなく安全な歩道から測定する。参拝は公式案内で24時間、授与所9時〜16時30分。現地の案内に従う。",
+      "wikipedia": [
+        {
+          "title": "元三島神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Moto-Mishima Jinja 01.JPG",
+        "caption": "元三島神社"
+      },
+      "photo_review": {
+        "file": "Moto-Mishima Jinja 01.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moto-Mishima_Jinja_01.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT013",
+      "name": "国際子ども図書館",
+      "category": "文化施設",
+      "address": "東京都台東区上野公園12-49",
+      "latitude": 35.7195830556,
+      "longitude": 139.7737219444,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.wikidata.org/wiki/Q4346431",
+      "source_url": "https://www.kodomo.go.jp/use/access/access.html",
+      "page": "EPUB/spot013.xhtml",
+      "stamp_id": "STAMP013",
+      "stamp_image": "EPUB/stamps/STAMP013.svg",
+      "stamp_anchor": "stamp-013",
+      "summary_anchor": "summary-013",
+      "claim_anchor": "claim-013",
+      "description": "旧帝国図書館の建物を活用した国立国会図書館の児童書専門図書館。",
+      "visit_note": "公開された場所または周辺の安全な歩道で操作する。施設の利用規則を守る。座標は資料上の代表値で現地未検証。",
+      "wikipedia": [
+        {
+          "title": "国際子ども図書館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E5%AD%90%E3%81%A9%E3%82%82%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "2019 International Library of Children's Literature.jpg",
+        "caption": "国際子ども図書館（2019年）"
+      },
+      "photo_review": {
+        "file": "2019 International Library of Children's Literature.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_International_Library_of_Children's_Literature.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "書道博物館",
+      "category": "美術・文字文化",
+      "address": "東京都台東区根岸2-10-4",
+      "latitude": 35.7248,
+      "longitude": 139.7763,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506691/",
+      "source_url": "https://www.taitogeibun.net/shodou/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "洋画家・書家の中村不折が1936年に開いた博物館。甲骨文字や青銅器、碑文、書画などの収集品を通じて、文字の形や書の歴史を学べる。2026年は開館90周年に当たる。",
+      "visit_note": "9時30分〜16時30分（入館16時まで）、一般500円、原則月曜休館。2026年12月14日〜2027年1月4日は展示替え等で休館予定。公開歩道から測定し、範囲外なら正式開館時に入館する。",
+      "wikipedia": [
+        {
+          "title": "書道博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9B%B8%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Taito-Ku Calligraphy Museum.JPG",
+        "caption": "書道博物館"
+      },
+      "photo_review": {
+        "file": "Taito-Ku Calligraphy Museum.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taito-Ku_Calligraphy_Museum.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT012",
+      "name": "鷲神社",
+      "category": "寺社",
+      "address": "東京都台東区千束3-18-7",
+      "latitude": 35.722568,
+      "longitude": 139.791886,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.wikidata.org/wiki/Q11676284",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1013",
+      "page": "EPUB/spot012.xhtml",
+      "stamp_id": "STAMP012",
+      "stamp_image": "EPUB/stamps/STAMP012.svg",
+      "stamp_anchor": "stamp-012",
+      "summary_anchor": "summary-012",
+      "claim_anchor": "claim-012",
+      "description": "酉の市で知られる神社。浅草名所七福神の寿老人を祀る。",
+      "visit_note": "公開された場所または周辺の安全な歩道で操作する。施設の利用規則を守る。座標は資料上の代表値で現地未検証。",
+      "wikipedia": [
+        {
+          "title": "鷲神社 (台東区)",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%A5%9E%E7%A4%BE_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Ootori jinja3.jpg",
+        "caption": "鷲神社拝殿"
+      },
+      "photo_review": {
+        "file": "Ootori jinja3.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ootori_jinja3.jpg",
+        "author": "江戸村のとくぞう (Edomura no Tokuzo)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "御行の松（西蔵院不動堂）",
+      "category": "文学・景観史",
+      "address": "東京都台東区根岸4-9-5",
+      "latitude": 35.7254,
+      "longitude": 139.7821,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506706/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1097",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "江戸の名所案内や広重の版画に登場する根岸の松。樋口一葉の文学や正岡子規の俳句にもゆかりがある。現在は2018年に植えられた四代目の松が、土地の記憶を受け継ぐ。",
+      "visit_note": "公開範囲や門前の安全な歩道で確認する。植込みや非公開区域に入らず、参拝者に配慮する。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Fudō-dō (Negishi, Taito) 04.jpg",
+        "caption": "御行の松不動尊の不動堂"
+      },
+      "photo_review": {
+        "file": "Fudō-dō (Negishi, Taito) 04.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fud%C5%8D-d%C5%8D_(Negishi%2C_Taito)_04.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "小野照崎神社",
+      "category": "神社・学問文化",
+      "address": "東京都台東区下谷2-13-14",
+      "latitude": 35.7219,
+      "longitude": 139.7836,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/pg506713/",
+      "source_url": "https://onoteru.or.jp/",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "平安時代の学者・小野篁を祀る神社。学問や芸能の神として親しまれ、境内には富士山をかたどる富士塚もある。歴史ある信仰と下町の暮らしを感じられる。",
+      "visit_note": "公開参拝範囲か安全な歩道から測定。授与時間は9〜16時。富士塚は通常立入り制限があるため、登る必要はない。",
+      "wikipedia": [
+        {
+          "title": "小野照崎神社",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E7%85%A7%E5%B4%8E%E7%A5%9E%E7%A4%BE",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Onoterusaki jinja.JPG",
+        "caption": "小野照崎神社"
+      },
+      "photo_review": {
+        "file": "Onoterusaki jinja.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Onoterusaki_jinja.JPG",
+        "author": "Jerry fish tkc",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "入谷鬼子母神（真源寺）",
+      "category": "寺院・朝顔文化",
+      "address": "東京都台東区下谷1-12-16",
+      "latitude": 35.7198,
+      "longitude": 139.7828,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt720189/",
+      "source_url": "https://t-navi.city.taito.lg.jp/spot/1059",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "1659年創建の寺院。鬼子母神は子育ての守護として信仰され、七月の朝顔まつりで周辺の通りが花で彩られる。下谷七福神の福禄寿にもゆかりがある。",
+      "visit_note": "門前や公開範囲で確認する。祭礼時は係員の指示に従い、車道や混雑した通路で立ち止まらない。",
+      "wikipedia": [
+        {
+          "title": "真源寺",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E6%BA%90%E5%AF%BA",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Iriya Shingenji.jpg",
+        "caption": "真源寺"
+      },
+      "photo_review": {
+        "file": "Iriya Shingenji.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Iriya_Shingenji.jpg",
+        "author": "ITA-ATU",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "三島神社（下谷）",
+      "category": "神社・伝承",
+      "address": "東京都台東区下谷3-7-5",
+      "latitude": 35.7246,
+      "longitude": 139.7861,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt720189/",
+      "source_url": "https://www.mishimajinjya.or.jp/",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "下谷の三島様として親しまれる神社。大山祇命などを祀り、雷を井戸に閉じ込めたという伝承が残る。元三島神社と共通する由来を持ちながら、別の場所で地域の信仰を支えている。",
+      "visit_note": "元三島神社とは別地点。公開参拝範囲または歩道で確認する。建替え等に伴う立入制限がある場合は従う。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "三島神社(下谷).jpg",
+        "caption": "三島神社"
+      },
+      "photo_review": {
+        "file": "三島神社(下谷).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE(%E4%B8%8B%E8%B0%B7).jpg",
+        "author": "Ｒｕｐｕ",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "鶯谷",
+    "region": "東京都台東区",
+    "edition": "山手線駅周辺ガイド Vol.11・JY06／2026年12月",
+    "subtitle": "鶯谷駅から上野の文化施設、根岸の歴史と下谷・千束の寺社を巡る10の写真付きスポット。",
+    "modified": "2026-12-14T06:50:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY06 鶯谷駅から上野の文化施設、根岸の歴史、下谷・千束の寺社を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 11,
+    "station_code": "JY06",
+    "station_name": "鶯谷"
+  }
+}
