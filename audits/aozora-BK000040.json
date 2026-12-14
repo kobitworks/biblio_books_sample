@@ -3,8 +3,8 @@
   "aozora_work_id": "43737",
   "source_url": "https://www.aozora.gr.jp/cards/000081/card43737.html",
   "source_sha256": "43323b31af7825dab41358ee8df5234133d5b6d4a03846642a0703c6a38d322d",
-  "epub_sha256": "16ae7aa20a29e6d9009b19c5ba3f5395119e086b92bd496cd4c23d6fa3594876",
-  "epub_size": 55426,
+  "epub_sha256": "0fc22c387c31a2aec280e783f97562e66397a1cefdb62fa23f92c8ca39d3b981",
+  "epub_size": 64672,
   "json_sha256": "65e75ed898b2c58892b2c26dc16ac1484c5c9acbb00406b42ce585db41a83119",
   "json_size": 605,
   "body_text_match": true,
@@ -14,5 +14,6 @@
   "epubcheck_errors": 0,
   "epubcheck_warnings": 0,
   "rights": "Public domain in Japan; original author died in 1933. Aozora source credits preserved.",
-  "source_validation_run": 49200750619
+  "source_validation_run": 49201762780,
+  "chapter_spine_count": 9
 }
