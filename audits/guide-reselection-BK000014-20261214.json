@@ -1,0 +1,211 @@
+{
+  "book_id": "BK000014",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "description": "山手線JY09 田端駅を起点に、近代文学と芸術家の足跡、鉄道風景、寺院と公園を巡る10スポット。現地スタンプ検証用。",
+    "hashes": [
+      "1b58de26ae7d86fbd44784c87f4ed66d317ffd0e8c9b9626401cbcd6d41749c3",
+      "f70999e26db4e87f6ea338859529028ae247a1c0b626f4456cbe4f7d5d61dc3b",
+      47041,
+      15588
+    ]
+  },
+  "hashes": [
+    "7a03f2557bb6c56c0838fc057abaa8c26aa0b9cf75a595bbc62ae50bec7894e8",
+    "4a00bcd3a4f8b389ef5e41086abd2ee5737d446b34aa05ef1aac94196aa1e4ac",
+    48286,
+    20075
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49200637463",
+  "subject_review": "Matched source descriptions and Commons place categories; no on-device display or GPS field verification. Adjacent Hachiman shrine and Togaku-ji may share GPS coverage.",
+  "retired": [
+    {
+      "old_id": "SPOT004",
+      "old_name": "童橋公園",
+      "new_id": "SPOT011",
+      "new_name": "田端八幡神社"
+    },
+    {
+      "old_id": "SPOT005",
+      "old_name": "ポプラ坂",
+      "new_id": "SPOT012",
+      "new_name": "大久寺"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "富士見橋エコー広場館",
+      "new_id": "SPOT013",
+      "new_name": "尾久駅"
+    },
+    {
+      "old_id": "SPOT010",
+      "old_name": "東田端公園",
+      "new_id": "SPOT014",
+      "new_name": "赤土小学校前駅"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "田端駅（JR）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7381,
+      "lon": 139.7608,
+      "photo_review": {
+        "file": "Tabata-station-north-gate.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tabata-station-north-gate.jpg",
+        "author": "Kansai-good",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "田端ふれあい橋",
+      "stamp_id": "STAMP002",
+      "lat": 35.7387,
+      "lon": 139.7611,
+      "photo_review": {
+        "file": "Tabatafureaibashi.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tabatafureaibashi.JPG",
+        "author": "Himetv",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "田端文士村記念館",
+      "stamp_id": "STAMP003",
+      "lat": 35.7383974,
+      "lon": 139.7592499,
+      "photo_review": {
+        "file": "Tabata Memorial Museum of Writers and Artists Sep 12 2021 02-33PM.jpeg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tabata_Memorial_Museum_of_Writers_and_Artists_Sep_12_2021_02-33PM.jpeg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "田端八幡神社",
+      "stamp_id": "STAMP011",
+      "lat": 35.7360683,
+      "lon": 139.7588145,
+      "photo_review": {
+        "file": "Tabata Hachiman-jinja shrine in Autumn - 2026 Dec 2 various 06.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_in_Autumn_-_2026_Dec_2_various_06.jpg",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "大久寺",
+      "stamp_id": "STAMP012",
+      "lat": 35.7360833,
+      "lon": 139.7549722,
+      "photo_review": {
+        "file": "Daikyu-ji entrance 2025-05-29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daikyu-ji_entrance_2025-05-29.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "東覚寺（赤紙仁王）",
+      "stamp_id": "STAMP006",
+      "lat": 35.7354932,
+      "lon": 139.7585076,
+      "photo_review": {
+        "file": "Togaku-ji 2025-05-29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Togaku-ji_2025-05-29.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "与楽寺",
+      "stamp_id": "STAMP007",
+      "lat": 35.7346609,
+      "lon": 139.7619463,
+      "photo_review": {
+        "file": "Yoraku-ji (Tabata, Kita) 20.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yoraku-ji_(Tabata%2C_Kita)_20.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "大龍寺",
+      "stamp_id": "STAMP008",
+      "lat": 35.7376889,
+      "lon": 139.7545537,
+      "photo_review": {
+        "file": "Dairyu-ji main hall 2025-05-29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dairyu-ji_main_hall_2025-05-29.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT013",
+      "name": "尾久駅",
+      "stamp_id": "STAMP013",
+      "lat": 35.74683,
+      "lon": 139.753846,
+      "photo_review": {
+        "file": "Oku-station-building2019.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oku-station-building2019.jpg",
+        "author": "Kansai-good This photo was taken with iPhone 7",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT014",
+      "name": "赤土小学校前駅",
+      "stamp_id": "STAMP014",
+      "lat": 35.7429317,
+      "lon": 139.7690402,
+      "photo_review": {
+        "file": "NipporiToneri-Liner-NT03-Akado-shogakkomae-station-entrance-west-20210713-114724.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NipporiToneri-Liner-NT03-Akado-shogakkomae-station-entrance-west-20210713-114724.jpg",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
