@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000048",
+  "title": "どんぐりと山猫",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "山猫から不思議なはがきを受け取った一郎が、どんぐりたちの裁判に立ち会う宮沢賢治の童話。青空文庫（新潮文庫版）を収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43752.html",
+  "aozora_work_id": "43752",
+  "rights": "public_domain_jp"
+}
