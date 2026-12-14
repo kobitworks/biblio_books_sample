@@ -1,0 +1,461 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000010",
+  "title": "目白駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "目白駅（駅前）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区目白3丁目",
+      "latitude": 35.7217085,
+      "longitude": 139.7065778,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2CH61E",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1553",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1885年開業の山手線JY14の駅。駅前の目白通りから、落ち着いた住宅街や文化施設への散策が始まる。近くに学習院大学があり、学生の行き交う街の表情も感じられる。",
+      "visit_note": "駅前の代表点。改札外の安全な歩道から確認し、交差点内・ホーム・線路では操作しない。",
+      "wikipedia": [
+        {
+          "title": "目白駅",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E7%99%BD%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Entrance to Mejiro JR station.jpg",
+        "caption": "JR目白駅の入口（2011年）"
+      },
+      "photo_review": {
+        "file": "Entrance to Mejiro JR station.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Mejiro_JR_station.jpg",
+        "author": "Paul Trafford",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT011",
+      "name": "学習院正門",
+      "category": "歴史・建築",
+      "address": "東京都豊島区目白1-5-1",
+      "latitude": 35.72021489,
+      "longitude": 139.709793,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/User:Akaniji/Commons:WikiProject_Japan/Tokyo",
+      "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/101/00007623",
+      "page": "EPUB/spot011.xhtml",
+      "stamp_id": "STAMP011",
+      "stamp_image": "EPUB/stamps/STAMP011.svg",
+      "stamp_anchor": "stamp-011",
+      "summary_anchor": "summary-011",
+      "claim_anchor": "claim-011",
+      "description": "1908年の目白移転時に建てられた門。煉瓦造の門柱と石積みの塀が特徴で、国の登録有形文化財となっている。",
+      "visit_note": "公道から門の外観を見学する。入構は学校の規則に従い、通行を妨げない。代表座標は文化財一覧を参考にしており、現地GPS未検証。",
+      "wikipedia": [
+        {
+          "title": "学習院大学",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Gakushuin-seimon.JPG",
+        "caption": "学習院正門（2011年）"
+      },
+      "photo_review": {
+        "file": "Gakushuin-seimon.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gakushuin-seimon.JPG",
+        "author": "momoishi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "目白庭園",
+      "category": "庭園・伝統建築",
+      "address": "東京都豊島区目白3-20-18",
+      "latitude": 35.7244,
+      "longitude": 139.7055,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://www.city.toshima.lg.jp/339/shisetsu/koen/066.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "1990年開園の日本庭園。池を中心に、石組み、滝、浮き見堂、数奇屋造りの赤鳥庵が配置されている。歩く位置によって水面や木々の見え方が変わり、季節の移ろいを楽しめる。",
+      "visit_note": "入園無料。9〜17時（7〜8月は19時まで）、第2・第4月曜（祝日は翌日）・年末年始休園。閉園時は立ち入らず、安全な公開歩道から測定する。",
+      "wikipedia": [
+        {
+          "title": "目白庭園",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E7%99%BD%E5%BA%AD%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Mejiro Garden Rokkaku Ukimi-do 2023-04-23.jpg",
+        "caption": "目白庭園の六角浮き見堂（2023年）"
+      },
+      "photo_review": {
+        "file": "Mejiro Garden Rokkaku Ukimi-do 2023-04-23.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mejiro_Garden_Rokkaku_Ukimi-do_2023-04-23.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT004",
+      "name": "自由学園明日館",
+      "category": "近代建築・文化財",
+      "address": "東京都豊島区西池袋2-31-3",
+      "latitude": 35.7266984,
+      "longitude": 139.7072567,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3YQ%2CJ%2CSX",
+      "source_url": "https://jiyu.jp/tour/",
+      "page": "EPUB/spot004.xhtml",
+      "stamp_id": "STAMP004",
+      "stamp_image": "EPUB/stamps/STAMP004.svg",
+      "stamp_anchor": "stamp-004",
+      "summary_anchor": "summary-004",
+      "claim_anchor": "claim-004",
+      "description": "1921年創立の自由学園の旧校舎。フランク・ロイド・ライトの建築思想が、幾何学的な意匠や低く広がる屋根に表れている。国の重要文化財でありながら、見学や催事に使われる生きた建築である。",
+      "visit_note": "通常見学10〜16時（入館15時30分まで）。貸切・休館日あり。公式カレンダーで確認。有料見学区域への入場はスタンプの必須条件ではない。",
+      "wikipedia": [
+        {
+          "title": "自由学園明日館",
+          "url": "https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E5%AD%A6%E5%9C%92%E6%98%8E%E6%97%A5%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Jiyu Gakuen.jpg",
+        "caption": "自由学園明日館の中央棟（2018年）"
+      },
+      "photo_review": {
+        "file": "Jiyu Gakuen.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiyu_Gakuen.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT005",
+      "name": "切手の博物館",
+      "category": "博物館・郵便文化",
+      "address": "東京都豊島区目白1-4-23",
+      "latitude": 35.7182703,
+      "longitude": 139.7058232,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC3WY%2CJ%2CIE",
+      "source_url": "https://kitte-museum.jp/guide/access/",
+      "page": "EPUB/spot005.xhtml",
+      "stamp_id": "STAMP005",
+      "stamp_image": "EPUB/stamps/STAMP005.svg",
+      "stamp_anchor": "stamp-005",
+      "summary_anchor": "summary-005",
+      "claim_anchor": "claim-005",
+      "description": "世界の切手を収集・展示する専門博物館。小さな紙片に描かれた人物や動植物、国々のデザインから、その時代の文化を読み解ける。企画展に加え、切手の専門図書室も備える。",
+      "visit_note": "開館10時30分〜17時、月曜・展示替・年末年始休館。入館条件は公式案内で確認。スタンプは公開歩道や一般入口付近で取得する。",
+      "wikipedia": [
+        {
+          "title": "切手の博物館",
+          "url": "https://ja.wikipedia.org/wiki/%E5%88%87%E6%89%8B%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Kitte no Hakubutsukan.JPG",
+        "caption": "目白の切手の博物館"
+      },
+      "photo_review": {
+        "file": "Kitte no Hakubutsukan.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kitte_no_Hakubutsukan.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "目白ヶ丘教会礼拝堂",
+      "category": "近代建築・文化財",
+      "address": "東京都新宿区下落合2-15-11",
+      "latitude": 35.7191,
+      "longitude": 139.7041,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/101/00008824",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "1950年に建てられた礼拝堂。縦に伸びる窓やアーチをもつ鐘楼が印象的で、2011年に国の登録有形文化財となった。静かな住宅地に溶け込む宗教建築の造形に注目したい。",
+      "visit_note": "礼拝や施設の利用を妨げないよう、公道の安全な場所から外観を見学する。無断で敷地内に入らない。",
+      "online_photo": {
+        "kind": "commons",
+        "file": "Mejiro-ga-oka Church.jpg",
+        "caption": "目白ヶ丘教会礼拝堂（2008年撮影）"
+      },
+      "photo_review": {
+        "file": "Mejiro-ga-oka Church.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mejiro-ga-oka_Church.jpg",
+        "author": "Wiiii",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "中村彝アトリエ記念館",
+      "category": "美術・歴史",
+      "address": "東京都新宿区下落合3-5-7",
+      "latitude": 35.7208,
+      "longitude": 139.7011,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://vinformation.net/geography/map/mt5_53394511/",
+      "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map4-4.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "大正期の洋画家・中村彝（つね）が1916年に構えたアトリエを保存・復元した記念館。絵を描いた空間の光や建物の構造を通し、画家の生活と創作の背景を想像できる。作品の紹介はパネルや写真による。",
+      "visit_note": "10〜16時30分（入館16時まで）、月曜（休日なら翌日）・年末年始休館。閉館後は私有地に入らず、公開歩道から確認。",
+      "wikipedia": [
+        {
+          "title": "中村彝",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%BD%9D",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Nakamura Tsune Atelier Museum.JPG",
+        "caption": "中村彝アトリエ記念館"
+      },
+      "photo_review": {
+        "file": "Nakamura Tsune Atelier Museum.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nakamura_Tsune_Atelier_Museum.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "おとめ山公園",
+      "category": "自然・歴史",
+      "address": "東京都新宿区下落合2-10",
+      "latitude": 35.718218,
+      "longitude": 139.7019777,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SC34A%2CJ%2CQ5E",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/midori02_001013.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "落合の斜面と湧水を生かした公園。江戸時代の狩猟地に由来するとされる御留山の名を伝え、雑木林と池のある風景が広がる。都市の中に残る水と緑のつながりを観察しよう。",
+      "visit_note": "4〜9月7〜19時、10〜3月7〜17時。園内に段差や傾斜あり。閉園時は立ち入らず、公開園路・歩道で安全に確認する。",
+      "wikipedia": [
+        {
+          "title": "おとめ山公園",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%A8%E3%82%81%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Otomeyama Park west area 2026-08-02.jpg",
+        "caption": "おとめ山公園西側（2026年）"
+      },
+      "photo_review": {
+        "file": "Otomeyama Park west area 2026-08-02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Otomeyama_Park_west_area_2026-08-02.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT012",
+      "name": "佐伯祐三アトリエ記念館",
+      "category": "美術・歴史",
+      "address": "東京都新宿区中落合2-4-21",
+      "latitude": 35.7208611,
+      "longitude": 139.6936389,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Saeki_Yuzo_Atelier_Memorial_Hall",
+      "source_url": "https://www.regasu-shinjuku.or.jp/rekihaku/saeki/101132/",
+      "page": "EPUB/spot012.xhtml",
+      "stamp_id": "STAMP012",
+      "stamp_image": "EPUB/stamps/STAMP012.svg",
+      "stamp_anchor": "stamp-012",
+      "summary_anchor": "summary-012",
+      "claim_anchor": "claim-012",
+      "description": "画家・佐伯祐三の旧アトリエを公開する新宿区の記念館。作品に関する資料やアトリエの空間を通して、その生涯と制作活動を紹介している。",
+      "visit_note": "開館日・時間は公式サイトで確認する。休館時に敷地へ立ち入らず、安全な公開場所で操作する。代表座標は現地未検証。",
+      "wikipedia": [
+        {
+          "title": "佐伯祐三アトリエ記念館",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E7%A5%90%E4%B8%89%E3%82%A2%E3%83%88%E3%83%AA%E3%82%A8%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Saeki Yuzo Atelier Memorial Hall 2023-03-12.jpg",
+        "caption": "佐伯祐三アトリエ記念館（2023年）"
+      },
+      "photo_review": {
+        "file": "Saeki Yuzo Atelier Memorial Hall 2023-03-12.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saeki_Yuzo_Atelier_Memorial_Hall_2023-03-12.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "雑司ヶ谷鬼子母神堂（大イチョウ）",
+      "category": "寺社・天然記念物",
+      "address": "東京都豊島区雑司が谷3-15-20",
+      "latitude": 35.72176,
+      "longitude": 139.714,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://heritagemap.nabunken.go.jp/statistic/95009769-%E9%9B%91%E5%8F%B8%E3%81%8C%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E%E3%81%AE%E3%82%A4%E3%83%81%E3%83%A7%E3%82%A6.html",
+      "source_url": "https://www.city.toshima.lg.jp/132/miryoku/shiru/jinja/kishimojin.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "江戸時代から信仰を集めてきた鬼子母神堂は国の重要文化財。境内にある大イチョウも東京都の天然記念物に指定されている。古い建築と大木が伝える雑司が谷の歴史に触れよう。",
+      "visit_note": "登録点は境内の大イチョウの代表座標。参拝時間は原則9〜17時。堂内撮影禁止。閉門時は立ち入らず、公開歩道で確認する。",
+      "wikipedia": [
+        {
+          "title": "法明寺 (豊島区)",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E6%98%8E%E5%AF%BA_(%E8%B1%8A%E5%B3%B6%E5%8C%BA)",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "雑司ヶ谷鬼子母神のイチョウ.jpg",
+        "caption": "雑司ヶ谷鬼子母神のイチョウ（2026年）"
+      },
+      "photo_review": {
+        "file": "雑司ヶ谷鬼子母神のイチョウ.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%91%E5%8F%B8%E3%83%B6%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E%E3%81%AE%E3%82%A4%E3%83%81%E3%83%A7%E3%82%A6.jpg",
+        "author": "Misei sen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "目白",
+    "region": "東京都豊島区・新宿区",
+    "edition": "山手線駅周辺ガイド Vol.04・JY14／2026年12月",
+    "subtitle": "目白駅を起点に、日本庭園、歴史的建築、美術館を巡る10の写真付きスポット。",
+    "modified": "2026-12-14T02:02:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY14 目白駅を起点に、日本庭園・近代建築・美術・湧水のある公園を巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 4,
+    "station_code": "JY14",
+    "station_name": "目白"
+  }
+}
