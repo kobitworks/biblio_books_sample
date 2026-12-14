@@ -1,0 +1,198 @@
+{
+  "book_id": "BK000009",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "1fc5fa773639ef0aa579242915ac491035960787990fb169ea9dd5d31443ec62",
+      "f34263a0f8d22d3349405472eb6bf0605aa0740660c76563050c9116f8dac2db",
+      48187,
+      16576
+    ]
+  },
+  "hashes": [
+    "58b96c97a549fdfc1a2b241616cab8b6fe93979957d876c7f1033e23ac35acb9",
+    "3dc48e59a655f87f3b2e5a09aeee598196d7c6d1d3706643d6c55fb9ec31e635",
+    49505,
+    21361
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49192617874",
+  "subject_review": "Source descriptions and place categories matched. Live device rendering and on-site GPS not tested.",
+  "retired": [
+    {
+      "old_id": "SPOT004",
+      "old_name": "西池袋公園",
+      "new_id": "SPOT011",
+      "new_name": "東京芸術劇場"
+    },
+    {
+      "old_id": "SPOT005",
+      "old_name": "池袋の森",
+      "new_id": "SPOT012",
+      "new_name": "自由学園明日館"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "池袋駅（東口）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7300234,
+      "lon": 139.7124117,
+      "photo_review": {
+        "file": "East entrance of Ikebukuro Station 2026-10-08.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:East_entrance_of_Ikebukuro_Station_2026-10-08.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "池袋西口公園",
+      "stamp_id": "STAMP002",
+      "lat": 35.7302889,
+      "lon": 139.709075,
+      "photo_review": {
+        "file": "Global Ring Theater 2023-03-02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Global_Ring_Theater_2023-03-02.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "元池袋史跡公園",
+      "stamp_id": "STAMP003",
+      "lat": 35.72878,
+      "lon": 139.70862,
+      "photo_review": {
+        "file": "豊島区立元池袋史跡公園.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%8A%E5%B3%B6%E5%8C%BA%E7%AB%8B%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "東京芸術劇場",
+      "stamp_id": "STAMP011",
+      "lat": 35.7297,
+      "lon": 139.708,
+      "photo_review": {
+        "file": "Ikebukuro tokyo metropolitan theatre (48978401922).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikebukuro_tokyo_metropolitan_theatre_(48978401922).jpg",
+        "author": "Real Estate Japan from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "自由学園明日館",
+      "stamp_id": "STAMP012",
+      "lat": 35.7266667,
+      "lon": 139.7072222,
+      "photo_review": {
+        "file": "Jiyu Gakuen.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiyu_Gakuen.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "中池袋公園",
+      "stamp_id": "STAMP006",
+      "lat": 35.73159,
+      "lon": 139.71501,
+      "photo_review": {
+        "file": "Ikebukuro-Tokyo---2025-04-19 015.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikebukuro-Tokyo---2025-04-19_015.jpg",
+        "author": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "南池袋公園",
+      "stamp_id": "STAMP007",
+      "lat": 35.72755,
+      "lon": 139.71435,
+      "photo_review": {
+        "file": "A view of Minami-Ikebukuro Park.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Minami-Ikebukuro_Park.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "サンシャインシティ",
+      "stamp_id": "STAMP008",
+      "lat": 35.72925,
+      "lon": 139.718753,
+      "photo_review": {
+        "file": "Sunshine 60 Ikebukuro Tokyo 20070304-06.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sunshine_60_Ikebukuro_Tokyo_20070304-06.jpg",
+        "author": "Kure",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT009",
+      "name": "豊島区役所（としまエコミューゼタウン）",
+      "stamp_id": "STAMP009",
+      "lat": 35.726221,
+      "lon": 139.716672,
+      "photo_review": {
+        "file": "Toshima Ecomusee Town east side 2026-04-19.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toshima_Ecomusee_Town_east_side_2026-04-19.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "イケ・サンパーク",
+      "stamp_id": "STAMP010",
+      "lat": 35.7276,
+      "lon": 139.7223,
+      "photo_review": {
+        "file": "Park Grounds and Tokyo International University 02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Park_Grounds_and_Tokyo_International_University_02.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}

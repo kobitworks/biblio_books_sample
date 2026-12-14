@@ -1,0 +1,468 @@
+{
+  "schema_version": "0.1.0-poc",
+  "book_id": "BK000009",
+  "title": "池袋駅周辺観光ガイド＆スタンプ帳",
+  "version": "1.0.2",
+  "status": "test",
+  "type": "tourism_stamp",
+  "epub_file": "book.epub",
+  "asset_path_base": "epub_root",
+  "rules": {
+    "visit_order": "free",
+    "claim_mode": "manual_button",
+    "distance_method": "haversine",
+    "default_radius_m": 100,
+    "max_accuracy_m": 100,
+    "require_location_permission": true,
+    "repeat_claim": false,
+    "completion_required": 10
+  },
+  "ui": {
+    "summary_page": "EPUB/stampbook.xhtml",
+    "progress_anchor": "progress",
+    "completion_page": "EPUB/complete.xhtml",
+    "completion_anchor": "completion",
+    "overview_page": "EPUB/overview.xhtml",
+    "toc_page": "EPUB/nav.xhtml",
+    "wikipedia_photos": "local-v1"
+  },
+  "state": {
+    "storage": "separate_user_state",
+    "record_fields": [
+      "spot_id",
+      "stamp_id",
+      "claimed_at"
+    ],
+    "store_raw_location": false
+  },
+  "spots": [
+    {
+      "spot_id": "SPOT001",
+      "name": "池袋駅（東口）",
+      "category": "交通・街歩き",
+      "address": "東京都豊島区南池袋1丁目",
+      "latitude": 35.7300234,
+      "longitude": 139.7124117,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://mapfan.com/spots/SCC%2CJ%2CU3G0",
+      "source_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=108",
+      "page": "EPUB/spot001.xhtml",
+      "stamp_id": "STAMP001",
+      "stamp_image": "EPUB/stamps/STAMP001.svg",
+      "stamp_anchor": "stamp-001",
+      "summary_anchor": "summary-001",
+      "claim_anchor": "claim-001",
+      "description": "1903年に開業した山手線JY13のターミナル駅。JRに加えて私鉄・地下鉄が集まり、東口と西口で街の表情が変わる。東口からグリーン大通りや商業街へ、改札外の公開通路を起点に散策しよう。",
+      "visit_note": "東口地上の安全な歩道で確認する。登録点は東口付近の代表点。横断歩道や車道での操作、ホームへの立ち入りは不要。",
+      "wikipedia": [
+        {
+          "title": "池袋駅",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E9%A7%85",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "East entrance of Ikebukuro Station 2026-10-08.jpg",
+        "caption": "池袋駅東口（2026年10月）"
+      },
+      "photo_review": {
+        "file": "East entrance of Ikebukuro Station 2026-10-08.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:East_entrance_of_Ikebukuro_Station_2026-10-08.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT002",
+      "name": "池袋西口公園",
+      "category": "公園・舞台芸術",
+      "address": "東京都豊島区西池袋1-8-26",
+      "latitude": 35.7302889,
+      "longitude": 139.709075,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://kankou.org/single.php?renban=00200213028474",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/029.html",
+      "page": "EPUB/spot002.xhtml",
+      "stamp_id": "STAMP002",
+      "stamp_image": "EPUB/stamps/STAMP002.svg",
+      "stamp_anchor": "stamp-002",
+      "summary_anchor": "summary-002",
+      "claim_anchor": "claim-002",
+      "description": "2019年に劇場公園GLOBAL RINGへ生まれ変わった池袋西口の広場。円環のデザインや野外ステージが特徴で、東京芸術劇場の外観と一緒に文化の街を感じられる。",
+      "visit_note": "公開時間は原則5時〜翌1時。イベント時は係員の案内に従い、観客の動線を妨げない。",
+      "wikipedia": [
+        {
+          "title": "池袋西口公園",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E8%A5%BF%E5%8F%A3%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Global Ring Theater 2023-03-02.jpg",
+        "caption": "池袋西口公園のグローバルリング（2023年）"
+      },
+      "photo_review": {
+        "file": "Global Ring Theater 2023-03-02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Global_Ring_Theater_2023-03-02.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT003",
+      "name": "元池袋史跡公園",
+      "category": "史跡・地名",
+      "address": "東京都豊島区西池袋1-9-12",
+      "latitude": 35.72878,
+      "longitude": 139.70862,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/22477/%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/132/miryoku/meguru/sanpo/fukurou.html",
+      "page": "EPUB/spot003.xhtml",
+      "stamp_id": "STAMP003",
+      "stamp_image": "EPUB/stamps/STAMP003.svg",
+      "stamp_anchor": "stamp-003",
+      "summary_anchor": "summary-003",
+      "claim_anchor": "claim-003",
+      "description": "西口のビルの間にある小さな公園。かつての池と池袋の地名の由来を伝える場所として整備され、ふくろうの像や碑が街の記憶を伝えている。",
+      "visit_note": "公開された園路や歩道で確認する。水辺や植え込みに入らない。",
+      "wikipedia": [
+        {
+          "title": "豊島区立元池袋史跡公園",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6%E5%8C%BA%E7%AB%8B%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "豊島区立元池袋史跡公園.jpg",
+        "caption": "豊島区立元池袋史跡公園（2018年）"
+      },
+      "photo_review": {
+        "file": "豊島区立元池袋史跡公園.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%8A%E5%B3%B6%E5%8C%BA%E7%AB%8B%E5%85%83%E6%B1%A0%E8%A2%8B%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT011",
+      "name": "東京芸術劇場",
+      "category": "文化・建築",
+      "address": "東京都豊島区西池袋1-8-1",
+      "latitude": 35.7297,
+      "longitude": 139.708,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Tokyo_Metropolitan_Theatre",
+      "source_url": "https://www.geigeki.jp/access/",
+      "page": "EPUB/spot011.xhtml",
+      "stamp_id": "STAMP011",
+      "stamp_image": "EPUB/stamps/STAMP011.svg",
+      "stamp_anchor": "stamp-011",
+      "summary_anchor": "summary-011",
+      "claim_anchor": "claim-011",
+      "description": "1990年開館の芸術文化施設。コンサートや演劇、舞踊などの公演を開催し、池袋西口の文化拠点となっている。",
+      "visit_note": "公開されている入口周辺から外観を楽しむ。公演・休館日は公式情報を確認し、通行の妨げにならない場所で操作する。座標は施設の代表点で現地未検証。",
+      "wikipedia": [
+        {
+          "title": "東京芸術劇場",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Ikebukuro tokyo metropolitan theatre (48978401922).jpg",
+        "caption": "東京芸術劇場（2019年撮影）"
+      },
+      "photo_review": {
+        "file": "Ikebukuro tokyo metropolitan theatre (48978401922).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikebukuro_tokyo_metropolitan_theatre_(48978401922).jpg",
+        "author": "Real Estate Japan from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT012",
+      "name": "自由学園明日館",
+      "category": "歴史・建築",
+      "address": "東京都豊島区西池袋2-31-3",
+      "latitude": 35.7266667,
+      "longitude": 139.7072222,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Jiyu_Gakuen_Myonichikan",
+      "source_url": "https://jiyu.jp/access/",
+      "page": "EPUB/spot012.xhtml",
+      "stamp_id": "STAMP012",
+      "stamp_image": "EPUB/stamps/STAMP012.svg",
+      "stamp_anchor": "stamp-012",
+      "summary_anchor": "summary-012",
+      "claim_anchor": "claim-012",
+      "description": "フランク・ロイド・ライトと遠藤新が設計した自由学園の旧校舎。重要文化財に指定され、見学や文化活動の場として活用されている。",
+      "visit_note": "見学可能日や料金を公式サイトで確認する。非公開時は立入禁止区域に入らず、周辺の安全な公開場所で操作する。座標は建物代表点で現地未検証。",
+      "wikipedia": [
+        {
+          "title": "自由学園明日館",
+          "url": "https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E5%AD%A6%E5%9C%92%E6%98%8E%E6%97%A5%E9%A4%A8",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Jiyu Gakuen.jpg",
+        "caption": "自由学園明日館の中央棟（2018年）"
+      },
+      "photo_review": {
+        "file": "Jiyu Gakuen.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiyu_Gakuen.jpg",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT006",
+      "name": "中池袋公園",
+      "category": "公園・アニメ文化",
+      "address": "東京都豊島区東池袋1-16-1",
+      "latitude": 35.73159,
+      "longitude": 139.71501,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/20842/%E4%B8%AD%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/340/shisetsu/koen/020.html",
+      "page": "EPUB/spot006.xhtml",
+      "stamp_id": "STAMP006",
+      "stamp_image": "EPUB/stamps/STAMP006.svg",
+      "stamp_anchor": "stamp-006",
+      "summary_anchor": "summary-006",
+      "claim_anchor": "claim-006",
+      "description": "Hareza池袋の前庭にあたる石張りの広場。劇場やアニメ文化と結びついたイベントの場として、東口の新しいカルチャーを感じられる。",
+      "visit_note": "池袋駅東口から徒歩約4分（区の案内）。原則7時30分〜22時。イベントの混雑時は広場の安全な場所で確認。",
+      "wikipedia": [
+        {
+          "title": "Hareza池袋",
+          "url": "https://ja.wikipedia.org/wiki/Hareza%E6%B1%A0%E8%A2%8B",
+          "kind": "related"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Ikebukuro-Tokyo---2025-04-19 015.jpg",
+        "caption": "中池袋公園から見たHareza池袋（2025年）"
+      },
+      "photo_review": {
+        "file": "Ikebukuro-Tokyo---2025-04-19 015.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ikebukuro-Tokyo---2025-04-19_015.jpg",
+        "author": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT007",
+      "name": "南池袋公園",
+      "category": "公園・都市デザイン",
+      "address": "東京都豊島区南池袋2-21-1",
+      "latitude": 35.72755,
+      "longitude": 139.71435,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://famimap.jp/place/15872/%E5%8D%97%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+      "source_url": "https://www.city.toshima.lg.jp/340/miryoku/shiru/koen/minamiikebukuro.html",
+      "page": "EPUB/spot007.xhtml",
+      "stamp_id": "STAMP007",
+      "stamp_image": "EPUB/stamps/STAMP007.svg",
+      "stamp_anchor": "stamp-007",
+      "summary_anchor": "summary-007",
+      "claim_anchor": "claim-007",
+      "description": "2016年に再整備された芝生広場のある公園。さくらテラスやカフェを囲む開放的な空間から、都市の中に居場所を作るデザインを楽しめる。",
+      "visit_note": "池袋駅東口から徒歩約5分。原則8〜22時、12月31日〜1月3日閉園。芝生の養生や利用ルールに従う。",
+      "wikipedia": [
+        {
+          "title": "南池袋公園",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B1%A0%E8%A2%8B%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "A view of Minami-Ikebukuro Park.jpg",
+        "caption": "南池袋公園の風景（2026年11月）"
+      },
+      "photo_review": {
+        "file": "A view of Minami-Ikebukuro Park.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Minami-Ikebukuro_Park.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT008",
+      "name": "サンシャインシティ",
+      "category": "建築・商業・文化",
+      "address": "東京都豊島区東池袋3-1",
+      "latitude": 35.72925,
+      "longitude": 139.718753,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02301-1400291",
+      "source_url": "https://sunshinecity.jp/information/access_train.html",
+      "page": "EPUB/spot008.xhtml",
+      "stamp_id": "STAMP008",
+      "stamp_image": "EPUB/stamps/STAMP008.svg",
+      "stamp_anchor": "stamp-008",
+      "summary_anchor": "summary-008",
+      "claim_anchor": "claim-008",
+      "description": "展望台、水族館、劇場、博物館や商業施設が集まる複合施設。池袋のランドマークとして、街歩きの東側の目印になる。施設ごとに異なる楽しみ方を選べる。",
+      "visit_note": "池袋駅35番出口から入口まで徒歩約8分（公式）。登録点は施設代表点。公開歩道や一般通行可能な場所で確認し、有料施設への入場は不要。",
+      "wikipedia": [
+        {
+          "title": "サンシャインシティ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Sunshine 60 Ikebukuro Tokyo 20070304-06.jpg",
+        "caption": "サンシャインシティの外観（2007年）"
+      },
+      "photo_review": {
+        "file": "Sunshine 60 Ikebukuro Tokyo 20070304-06.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sunshine_60_Ikebukuro_Tokyo_20070304-06.jpg",
+        "author": "Kure",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT009",
+      "name": "豊島区役所（としまエコミューゼタウン）",
+      "category": "公共建築・街づくり",
+      "address": "東京都豊島区南池袋2-45-1",
+      "latitude": 35.726221,
+      "longitude": 139.716672,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://www.navitime.co.jp/poi?spot=02300-1009195",
+      "source_url": "https://www.city.toshima.lg.jp/chosha/access.html",
+      "page": "EPUB/spot009.xhtml",
+      "stamp_id": "STAMP009",
+      "stamp_image": "EPUB/stamps/STAMP009.svg",
+      "stamp_anchor": "stamp-009",
+      "summary_anchor": "summary-009",
+      "claim_anchor": "claim-009",
+      "description": "区役所の庁舎が入る複合建築。行政の窓口を持つ高層建築は池袋の街づくりを知る手掛かりになる。南池袋から東池袋へ向かう道で外観を眺めよう。",
+      "visit_note": "池袋駅東口から徒歩約9分（公式）。夜間や閉庁日は公開歩道から確認し、庁舎の閉鎖区域には入らない。",
+      "wikipedia": [
+        {
+          "title": "としまエコミューゼタウン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%97%E3%81%BE%E3%82%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Toshima Ecomusee Town east side 2026-04-19.jpg",
+        "caption": "としまエコミューゼタウン東側面（2026年）"
+      },
+      "photo_review": {
+        "file": "Toshima Ecomusee Town east side 2026-04-19.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toshima_Ecomusee_Town_east_side_2026-04-19.jpg",
+        "author": "Asanagi",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "spot_id": "SPOT010",
+      "name": "イケ・サンパーク",
+      "category": "公園・防災",
+      "address": "東京都豊島区東池袋4-42",
+      "latitude": 35.7276,
+      "longitude": 139.7223,
+      "radius_m": 100,
+      "coordinate_status": "provisional_representative_point",
+      "coordinate_source": "https://visual.information.jp/geography/map/pl99217/",
+      "source_url": "https://www.city.toshima.lg.jp/340/miryoku/shiru/koen/ikesunpark.html",
+      "page": "EPUB/spot010.xhtml",
+      "stamp_id": "STAMP010",
+      "stamp_image": "EPUB/stamps/STAMP010.svg",
+      "stamp_anchor": "stamp-010",
+      "summary_anchor": "summary-010",
+      "claim_anchor": "claim-010",
+      "description": "2020年に整備されたとしまみどりの防災公園。普段は芝生の憩いの場、災害時は避難や物資集積などに役立つ都市公園で、日常と防災の両方を考える散策先。",
+      "visit_note": "池袋駅東口から徒歩約15分（公式）。原則5〜22時。立入制限やイベント時の指示に従う。",
+      "wikipedia": [
+        {
+          "title": "としまみどりの防災公園",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%97%E3%81%BE%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%AE%E9%98%B2%E7%81%BD%E5%85%AC%E5%9C%92",
+          "kind": "article"
+        }
+      ],
+      "online_photo": {
+        "kind": "commons",
+        "file": "Park Grounds and Tokyo International University 02.jpg",
+        "caption": "イケ・サンパークの芝生広場（2026年11月）"
+      },
+      "photo_review": {
+        "file": "Park Grounds and Tokyo International University 02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Park_Grounds_and_Tokyo_International_University_02.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ],
+  "guide": {
+    "place_name": "池袋",
+    "region": "東京都豊島区",
+    "edition": "山手線駅周辺ガイド Vol.03・JY13／2026年12月",
+    "subtitle": "池袋駅を起点に劇場文化、近代建築、都市公園を巡る10の写真付きスポット。",
+    "modified": "2026-12-14T01:35:00Z"
+  },
+  "author": "Biblio",
+  "category": "観光ガイド",
+  "description": "山手線JY13 池袋駅を起点に、劇場文化・地名の歴史・都市公園・サブカルチャーを巡る10スポット。現地スタンプ検証用。",
+  "language": "ja",
+  "series": {
+    "id": "YAMANOTE-WALK",
+    "name": "山手線駅周辺ガイド",
+    "volume": 3,
+    "station_code": "JY13",
+    "station_name": "池袋"
+  }
+}
