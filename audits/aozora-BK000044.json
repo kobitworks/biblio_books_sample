@@ -1,0 +1,21 @@
+{
+  "book_id": "BK000044",
+  "aozora_work_id": "473",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card473.html",
+  "source_sha256": "879e7aef2da3bf7dee8c6794c50ef8357252b0fa8822b8af0516fd1b54ffe680",
+  "epub_sha256": "45f7c77436caf3394be6b1de09abfba468e2876aad027f73acec0944320ce3ac",
+  "epub_size": 9368,
+  "json_sha256": "553efb889c40da579315ed1cee805e13ab8ee74cdcde44491bfcb0e4ff81599a",
+  "json_size": 595,
+  "body_text_match": true,
+  "credits_match": true,
+  "ruby_count": 64,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": 1,
+  "chapter_spine_count": 1,
+  "epubcheck_errors": 0,
+  "epubcheck_warnings": 0,
+  "rights": "Public domain in Japan; original author died in 1933. Aozora source credits preserved.",
+  "source_validation_run": 49219949238
+}
