@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000042",
+  "title": "風の又三郎",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "山あいの学校に転校してきた少年と、子どもたちの不思議な体験を描く宮沢賢治の童話。青空文庫（岩波文庫版）を収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card462.html",
+  "aozora_work_id": "462",
+  "rights": "public_domain_jp"
+}
