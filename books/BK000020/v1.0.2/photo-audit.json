@@ -1,0 +1,190 @@
+{
+  "book_id": "BK000020",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "52745c09cde3e31be57124894155e4c2e65de6b7e6c669d1fd9d0a175704b176",
+      "1c4971f5bb0f92d0d0ed7fa7d7903a2d4ace0138c0c0098c30a754ae37b9bcb2",
+      47532,
+      16418
+    ]
+  },
+  "hashes": [
+    "97747332f4d6d124d8e96c457731b4154f1a6d582ed9470387056331eb96c73c",
+    "d67012f390f76e41a159593e272f0125d413fe8fdf9bb65c15938b119bd34cc2",
+    52966,
+    20406
+  ],
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49250150298",
+  "retained": [
+    {
+      "id": "SPOT001",
+      "stamp_id": "STAMP001",
+      "latitude": 35.6983223,
+      "longitude": 139.7730186
+    },
+    {
+      "id": "SPOT002",
+      "stamp_id": "STAMP002",
+      "latitude": 35.69787,
+      "longitude": 139.771883
+    },
+    {
+      "id": "SPOT003",
+      "stamp_id": "STAMP003",
+      "latitude": 35.700617,
+      "longitude": 139.772622
+    },
+    {
+      "id": "SPOT004",
+      "stamp_id": "STAMP004",
+      "latitude": 35.7021474,
+      "longitude": 139.7679616
+    },
+    {
+      "id": "SPOT005",
+      "stamp_id": "STAMP005",
+      "latitude": 35.700808,
+      "longitude": 139.766456
+    },
+    {
+      "id": "SPOT006",
+      "stamp_id": "STAMP006",
+      "latitude": 35.6971,
+      "longitude": 139.770968
+    },
+    {
+      "id": "SPOT007",
+      "stamp_id": "STAMP007",
+      "latitude": 35.698359,
+      "longitude": 139.768876
+    },
+    {
+      "id": "SPOT008",
+      "stamp_id": "STAMP008",
+      "latitude": 35.696778,
+      "longitude": 139.7729883
+    },
+    {
+      "id": "SPOT009",
+      "stamp_id": "STAMP009",
+      "latitude": 35.699,
+      "longitude": 139.7791
+    },
+    {
+      "id": "SPOT010",
+      "stamp_id": "STAMP010",
+      "latitude": 35.6976,
+      "longitude": 139.7792
+    }
+  ],
+  "replacements": [],
+  "photos": [
+    {
+      "id": "SPOT001",
+      "file": "JRAkihabara station.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JRAkihabara_station.jpg",
+      "author": "ヒタチギ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT002",
+      "file": "AKIHABARA New Radio Kaikan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AKIHABARA_New_Radio_Kaikan.jpg",
+      "author": "Yuukokusya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT003",
+      "file": "AkihabaraUDX 201311.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AkihabaraUDX_201311.JPG",
+      "author": "SRIA",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT004",
+      "file": "Kanda Myojin Honden 4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kanda_Myojin_Honden_4.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT005",
+      "file": "Yushima Seido6.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yushima_Seido6.jpg",
+      "author": "江戸村のとくぞう (Edomura no Tokuzo)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT006",
+      "file": "Manseibashi-Upside.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manseibashi-Upside.JPG",
+      "author": "妖精書士",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT007",
+      "file": "Shoheibashi Bridge(1).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shoheibashi_Bridge(1).jpg",
+      "author": "User:妖精書士",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT008",
+      "file": "柳森神社の入り口.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9F%B3%E6%A3%AE%E7%A5%9E%E7%A4%BE%E3%81%AE%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",
+      "author": "この",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT009",
+      "file": "千代田区立和泉公園.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%AB%8B%E5%92%8C%E6%B3%89%E5%85%AC%E5%9C%92.jpg",
+      "author": "Irure veniam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT010",
+      "file": "草分稲荷神社 千代田区神田佐久間町 2011年.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%88%86%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA_2011%E5%B9%B4.png",
+      "author": "Colin and Sarah Northway",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    }
+  ],
+  "notes": [
+    "All ten original spots, coordinates, descriptions, stamp images and IDs retained.",
+    "SPOT010 is a photograph of Kusawake Inari Shrine within Sakuma Park, not a photograph of the entire park or radio exercise monument. Location confirmed by https://visit-chiyoda.tokyo/app/spot/detail/251",
+    "Metadata and subject descriptions checked; independent EPUB validation, actual image display and field GPS pending."
+  ]
+}
