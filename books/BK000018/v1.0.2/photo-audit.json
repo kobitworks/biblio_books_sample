@@ -1,0 +1,193 @@
+{
+  "book_id": "BK000018",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "90fe195deb749078052fd50a3fcda556045a1b6d0d4fe782aba17286573888a5",
+      "391cae38b057ed865e943a28a72962603990bcf499cf152c3a352b7e591115e9",
+      46498,
+      15599
+    ]
+  },
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49235605042",
+  "retained": [
+    {
+      "id": "SPOT001",
+      "stamp_id": "STAMP001",
+      "latitude": 35.7136327,
+      "longitude": 139.7767896
+    },
+    {
+      "id": "SPOT002",
+      "stamp_id": "STAMP002",
+      "latitude": 35.7144758,
+      "longitude": 139.7735108
+    },
+    {
+      "id": "SPOT003",
+      "stamp_id": "STAMP003",
+      "latitude": 35.7118,
+      "longitude": 139.7741
+    },
+    {
+      "id": "SPOT004",
+      "stamp_id": "STAMP004",
+      "latitude": 35.711931,
+      "longitude": 139.771251
+    },
+    {
+      "id": "SPOT005",
+      "stamp_id": "STAMP005",
+      "latitude": 35.7153546,
+      "longitude": 139.770642
+    },
+    {
+      "id": "SPOT006",
+      "stamp_id": "STAMP006",
+      "latitude": 35.7125995,
+      "longitude": 139.7735532
+    },
+    {
+      "id": "SPOT007",
+      "stamp_id": "STAMP007",
+      "latitude": 35.715432,
+      "longitude": 139.775966
+    },
+    {
+      "id": "SPOT008",
+      "stamp_id": "STAMP008",
+      "latitude": 35.716383,
+      "longitude": 139.776541
+    },
+    {
+      "id": "SPOT009",
+      "stamp_id": "STAMP009",
+      "latitude": 35.7188786,
+      "longitude": 139.7764671
+    },
+    {
+      "id": "SPOT010",
+      "stamp_id": "STAMP010",
+      "latitude": 35.71006,
+      "longitude": 139.77454
+    }
+  ],
+  "replacements": [],
+  "photos": [
+    {
+      "id": "SPOT001",
+      "file": "JRE-Ueno-STA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JRE-Ueno-STA.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT002",
+      "file": "Cherry blossom at Ueno park, near JR entrance.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_at_Ueno_park%2C_near_JR_entrance.jpg",
+      "author": "Syced",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT003",
+      "file": "Statue of Saigo Takamori, Ueno Park, Tokyo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Saigo_Takamori%2C_Ueno_Park%2C_Tokyo.jpg",
+      "author": "Daderot",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT004",
+      "file": "Hasuike Shinobazu No Ike02bs3200.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hasuike_Shinobazu_No_Ike02bs3200.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT005",
+      "file": "Ueno Tōshō-gū DSC02777.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ueno_T%C5%8Dsh%C5%8D-g%C5%AB_DSC02777.JPG",
+      "author": "Unkei6hokusai4",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT006",
+      "file": "KiyomizuKannondo 04.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KiyomizuKannondo_04.JPG",
+      "author": "Tak1701d",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT007",
+      "file": "National museum of western art05s3200.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_museum_of_western_art05s3200.jpg",
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT008",
+      "file": "NMNC01s3200.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NMNC01s3200.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT009",
+      "file": "Tokyo National Museum, Honkan 2010.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum%2C_Honkan_2010.jpg",
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    },
+    {
+      "id": "SPOT010",
+      "file": "Ameya-yokocho01s5s3200.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ameya-yokocho01s5s3200.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "reviewed_on": "2026-12-14",
+      "subject_confirmed": true
+    }
+  ],
+  "review_notes": [
+    "Article lead images are candidates only; verify identity and license before pinning a file.",
+    "Saigo statue: verify underlying sculptural copyright independently of photo copyright.",
+    "Prefer architecture/exterior views for museums, not potentially copyrighted artwork.",
+    "SPOT002: replaced rejected aerial photo with Syced CC0 park photograph; SPOT006: replaced ambiguous Kan'ei-ji image with explicitly identified Kiyomizu Kannon-do photograph.",
+    "SPOT003 sculpture built 1898; human by Takamura Koun (died 1934), dog by Goto Teiko (died 1903). Both expired in Japan, sources: https://www.edo-tokyo-museum.or.jp/library/reference/6419.html ; https://www.ndl.go.jp/portrait/datas/284/ ; https://id.ndl.go.jp/auth/ndlna/00648782"
+  ],
+  "hashes": [
+    "57d59b1455ddbe29517674470c426263d75d68646245d72ef97d02a99884304e",
+    "aa944abcf04d86f3d0265a733849959847e8f39821940dea58cf7078b5625398",
+    51308,
+    19136
+  ],
+  "validation": "Source pins and all non-photo spot fields unchanged; anchors and credits checked; independent EPUB CI and visual/device confirmation pending."
+}
