@@ -1,0 +1,21 @@
+{
+  "book_id": "BK000046",
+  "aozora_work_id": "466",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card466.html",
+  "source_sha256": "efd6aff174b43bd1d8bb7b286cf0a123a38e09f74fec55a5b7cc6482866713f1",
+  "epub_sha256": "e5dd719ca9323e690d604e6b0896538cfba3c61efd4458c3c7ec362a6e848e72",
+  "epub_size": 12383,
+  "json_sha256": "229447807b5fab546171521eedcdac9ae3ba35c28f7063ced27450b184ea9570",
+  "json_size": 607,
+  "body_text_match": true,
+  "credits_match": true,
+  "ruby_count": 110,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": 3,
+  "chapter_spine_count": 3,
+  "epubcheck_errors": 0,
+  "epubcheck_warnings": 0,
+  "rights": "Public domain in Japan; original author died in 1933. Aozora source credits preserved.",
+  "source_validation_run": 49224221622
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000046",
+  "title": "オツベルと象",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "白象を働かせて利益を得ようとするオツベルと、仲間の象たちを描く宮沢賢治の童話。青空文庫（新潮文庫版）を収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card466.html",
+  "aozora_work_id": "466",
+  "rights": "public_domain_jp"
+}
