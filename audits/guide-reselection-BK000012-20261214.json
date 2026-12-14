@@ -1,0 +1,205 @@
+{
+  "book_id": "BK000012",
+  "version": "1.0.3",
+  "previous": {
+    "version": "1.0.2",
+    "description": "山手線JY11 巣鴨駅を起点に、旧中山道の門前町、寺社、染井の桜と植木文化を巡る10スポット。現地スタンプ検証用。",
+    "hashes": [
+      "3691700fc35e92a1bb107ca142101027bee18d2689a28ba1e961a91dec568504",
+      "bca27bdc5faa6237eea1d7021f99c373d5428ef3cea65672f8a33481fba1dff5",
+      47228,
+      15427
+    ]
+  },
+  "hashes": [
+    "5abfe39fd00f5be3f289a08e7e8ab6ffc4d0637964b3a274dce509b8b91b8d24",
+    "2757680a222f4745dcea05164d111c947f1a536e9f1b062430e5edb8b04155ac",
+    48934,
+    20212
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49198393675",
+  "subject_review": "Matched source descriptions and Commons place categories; no on-device display or GPS field verification.",
+  "retired": [
+    {
+      "old_id": "SPOT006",
+      "old_name": "駒込西公園",
+      "new_id": "SPOT011",
+      "new_name": "染井霊園"
+    },
+    {
+      "old_id": "SPOT008",
+      "old_name": "門と蔵のある広場",
+      "new_id": "SPOT012",
+      "new_name": "六義園"
+    },
+    {
+      "old_id": "SPOT009",
+      "old_name": "巣鴨大鳥神社",
+      "new_id": "SPOT013",
+      "new_name": "千石駅"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "巣鴨駅（JR）",
+      "stamp_id": "STAMP001",
+      "lat": 35.733445,
+      "lon": 139.739303,
+      "photo_review": {
+        "file": "Sugamo Station Enterance.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sugamo_Station_Enterance.jpg",
+        "author": "Pistachio Maplewood This photo was taken with Sanyo Xacti VPC-HD2000",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "眞性寺（江戸六地蔵尊）",
+      "stamp_id": "STAMP002",
+      "lat": 35.7341,
+      "lon": 139.7364,
+      "photo_review": {
+        "file": "Shinshouji2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shinshouji2.jpg",
+        "author": "KENPEI",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT003",
+      "name": "高岩寺（とげぬき地蔵尊）",
+      "stamp_id": "STAMP003",
+      "lat": 35.73584,
+      "lon": 139.73553,
+      "photo_review": {
+        "file": "BanchouzanKouganji1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BanchouzanKouganji1.jpg",
+        "author": "KENPEI",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "巣鴨地蔵通り商店街（北側）",
+      "stamp_id": "STAMP004",
+      "lat": 35.737519,
+      "lon": 139.732314,
+      "photo_review": {
+        "file": "Sugamo Jizodori Shōtengai.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sugamo_Jizodori_Sh%C5%8Dtengai.jpg",
+        "author": "Charlie fong",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "本妙寺",
+      "stamp_id": "STAMP005",
+      "lat": 35.7395,
+      "lon": 139.7351,
+      "photo_review": {
+        "file": "明暦の大火供養塔.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%9A%A6%E3%81%AE%E5%A4%A7%E7%81%AB%E4%BE%9B%E9%A4%8A%E5%A1%94.jpg",
+        "author": "椿玄",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "染井霊園",
+      "stamp_id": "STAMP011",
+      "lat": 35.73867,
+      "lon": 139.737202,
+      "photo_review": {
+        "file": "Somei Reien, Tokyo.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Somei_Reien%2C_Tokyo.jpg",
+        "author": "Eugene Ormandy",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "染井よしの桜の里公園",
+      "stamp_id": "STAMP007",
+      "lat": 35.7385,
+      "lon": 139.7415,
+      "photo_review": {
+        "file": "染井よしの桜の里公園.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9F%93%E4%BA%95%E3%82%88%E3%81%97%E3%81%AE%E6%A1%9C%E3%81%AE%E9%87%8C%E5%85%AC%E5%9C%92.jpg",
+        "author": "Syced",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "六義園",
+      "stamp_id": "STAMP012",
+      "lat": 35.7331005,
+      "lon": 139.745734,
+      "photo_review": {
+        "file": "Rikugien Garden Entrance.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rikugien_Garden_Entrance.jpg",
+        "author": "Manish Prabhune",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT013",
+      "name": "千石駅",
+      "stamp_id": "STAMP013",
+      "lat": 35.7281,
+      "lon": 139.745,
+      "photo_review": {
+        "file": "Sengoku Station-1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sengoku_Station-1.jpg",
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT010",
+      "name": "庚申塚停留場（商店街北端）",
+      "stamp_id": "STAMP010",
+      "lat": 35.7396485,
+      "lon": 139.7297546,
+      "photo_review": {
+        "file": "Toden-SA21-Koshinzuka-station-platform-20181214-150639.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toden-SA21-Koshinzuka-station-platform-20181214-150639.jpg",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
