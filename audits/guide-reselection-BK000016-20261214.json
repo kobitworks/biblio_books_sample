@@ -1,0 +1,198 @@
+{
+  "book_id": "BK000016",
+  "version": "1.0.3",
+  "previous": {
+    "version": "1.0.2",
+    "hashes": [
+      "d239118060a327a76a06b206db10f504a44ed66787b2b165722168abf5fa51eb",
+      "530572ea28d7b2196ae23cb74e25ab29bde14d53794379153b3345333f72fc47",
+      48227,
+      16513
+    ]
+  },
+  "hashes": [
+    "4a16c59b1c8c476e3872162b93143c9d9f8beb30107dd3e1c273dc86dce89565",
+    "a63258fbae69de703d52b62f385f3614e45cde31e13144e4bf193eb65ac7d671",
+    49111,
+    20940
+  ],
+  "spot_count": 10,
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49209989658",
+  "subject_review": "Matched Commons descriptions and place categories. Field GPS and live device display not verified.",
+  "retired": [
+    {
+      "old_id": "SPOT003",
+      "old_name": "太田道灌騎馬像",
+      "new_id": "SPOT011",
+      "new_name": "谷中霊園"
+    },
+    {
+      "old_id": "SPOT010",
+      "old_name": "日暮里南公園",
+      "new_id": "SPOT012",
+      "new_name": "三河島駅"
+    }
+  ],
+  "spots": [
+    {
+      "id": "SPOT001",
+      "name": "日暮里駅（JR）",
+      "stamp_id": "STAMP001",
+      "lat": 35.7277879,
+      "lon": 139.7710546,
+      "photo_review": {
+        "file": "Nippori-STA West.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nippori-STA_West.jpg",
+        "author": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT002",
+      "name": "下御隠殿橋（トレインミュージアム）",
+      "stamp_id": "STAMP002",
+      "lat": 35.72858,
+      "lon": 139.770383,
+      "photo_review": {
+        "file": "Rail tracks in Arakawa, Tokyo.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rail_tracks_in_Arakawa%2C_Tokyo.jpg",
+        "author": "Christophe95",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT011",
+      "name": "谷中霊園",
+      "stamp_id": "STAMP011",
+      "lat": 35.724566,
+      "lon": 139.771543,
+      "photo_review": {
+        "file": "Yanaka Cemetery, Nippori - panoramio.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yanaka_Cemetery%2C_Nippori_-_panoramio.jpg",
+        "author": "Tomi Mäkitalo",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT004",
+      "name": "本行寺（月見寺）",
+      "stamp_id": "STAMP004",
+      "lat": 35.7284,
+      "lon": 139.7692,
+      "photo_review": {
+        "file": "Hongyō-ji (Nishi-Nippori, Arakawa) 07.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hongy%C5%8D-ji_(Nishi-Nippori%2C_Arakawa)_07.jpg",
+        "author": "Higa4",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT005",
+      "name": "経王寺",
+      "stamp_id": "STAMP005",
+      "lat": 35.7282,
+      "lon": 139.7685,
+      "photo_review": {
+        "file": "Kyoo-ji gate.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyoo-ji_gate.JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT006",
+      "name": "朝倉彫塑館",
+      "stamp_id": "STAMP006",
+      "lat": 35.7268925,
+      "lon": 139.7688434,
+      "photo_review": {
+        "file": "Asakura Museum of Sculpture - entrance - 20161122.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asakura_Museum_of_Sculpture_-_entrance_-_20161122.jpg",
+        "author": "Calton",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT007",
+      "name": "天王寺（毘沙門天）",
+      "stamp_id": "STAMP007",
+      "lat": 35.726498,
+      "lon": 139.770813,
+      "photo_review": {
+        "file": "Tennoji Temple @ Nippori (9281310073).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tennoji_Temple_%40_Nippori_(9281310073).jpg",
+        "author": "Guilhem Vellut from Annecy, France",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT008",
+      "name": "善性寺",
+      "stamp_id": "STAMP008",
+      "lat": 35.7272,
+      "lon": 139.7738,
+      "photo_review": {
+        "file": "Zensho-ji (Arakawa).JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zensho-ji_(Arakawa).JPG",
+        "author": "Abasaa",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT009",
+      "name": "日暮里繊維街（駅側の入口付近）",
+      "stamp_id": "STAMP009",
+      "lat": 35.7284817,
+      "lon": 139.7731506,
+      "photo_review": {
+        "file": "Nippori Fabric Street @ Tokyo (10621441695).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nippori_Fabric_Street_%40_Tokyo_(10621441695).jpg",
+        "author": "Guilhem Vellut from Annecy, France",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    },
+    {
+      "id": "SPOT012",
+      "name": "三河島駅",
+      "stamp_id": "STAMP012",
+      "lat": 35.7334722,
+      "lon": 139.7764167,
+      "photo_review": {
+        "file": "JR Joban-Line Mikawashima Station Appearance.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JR_Joban-Line_Mikawashima_Station_Appearance.jpg",
+        "author": "Mister0124",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewed_on": "2026-12-14",
+        "subject_confirmed": true
+      }
+    }
+  ]
+}
