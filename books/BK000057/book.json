@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000057",
+  "title": "入院患者",
+  "author": "コナン・ドイル",
+  "translator": "三上於菟吉",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "医師の診療所に暮らす患者は、なぜ見知らぬ来訪者を恐れるのか。ホームズがその過去に迫る。三上於菟吉訳。青空文庫・平凡社1930年版。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000009/card43524.html",
+  "aozora_work_id": "43524",
+  "rights": "public_domain_jp"
+}
