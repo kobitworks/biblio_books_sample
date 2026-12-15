@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000058",
+  "title": "世界怪談名作集 09 北極星号の船長",
+  "author": "コナン・ドイル",
+  "translator": "岡本綺堂",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "氷に閉ざされた捕鯨船で船長の様子が変わり始める。医学生の日記でたどる怪談。岡本綺堂訳。青空文庫・河出文庫2002年新装版。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000009/card43471.html",
+  "aozora_work_id": "43471",
+  "rights": "public_domain_jp"
+}

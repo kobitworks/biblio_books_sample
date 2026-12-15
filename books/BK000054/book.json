@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000054",
+  "title": "グロリア・スコット号",
+  "author": "コナン・ドイル",
+  "translator": "三上於菟吉",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "旧友の父に届いた奇妙な手紙。ホームズが学生時代に手掛けた事件を語る。三上於菟吉訳。青空文庫・平凡社1930年版。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000009/card43498.html",
+  "aozora_work_id": "43498",
+  "rights": "public_domain_jp"
+}
