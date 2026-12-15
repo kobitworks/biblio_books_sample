@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "92",
+    "title": "蜘蛛の糸",
+    "author": "芥川龍之介",
+    "card": "https://www.aozora.gr.jp/cards/000879/card92.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
+    "rights": "Public domain in Japan (author died 1927; pre-2018 expiry).",
+    "edition": "「芥川龍之介全集2」ちくま文庫、筑摩書房1986（昭和61）年10月28日第1刷発行1996（平成8）年7月15日第11刷発行親本：筑摩全集類聚版芥川龍之介全集1971（昭和46）年3月〜11月",
+    "expected_source_size": 14273,
+    "expected_source_sha256": "47cdc4b16202cc9556107e0b7bf86fc7c831e140dd8894ce93fa7425eadce419",
+    "min_text_chars": 3175,
+    "expected_headings": 3,
+    "credit_markers": [
+      "「芥川龍之介全集2」ちくま文庫、筑摩",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「芥川龍之介全集2」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "47cdc4b16202cc9556107e0b7bf86fc7c831e140dd8894ce93fa7425eadce419",
+  "body_chars": 3175,
+  "ruby_count": 68,
+  "gaiji_occurrences": 17,
+  "embedded_images": 1,
+  "headings": [
+    "一",
+    "二",
+    "三"
+  ],
+  "chapter_spine_count": 3,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "61cbd0f982a8af25d2884920b9c98bdb09908a48f5a906cb6de3a3f941fc1414",
+  "epub_size": 9732,
+  "book_id": "BK000066",
+  "aozora_work_id": "92",
+  "source_url": "https://www.aozora.gr.jp/cards/000879/card92.html",
+  "json_sha256": "191501712ae315fdf8f7736ee2bf72e933bf387bf7974cd444c69ceb06d476d3",
+  "json_size": 548,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

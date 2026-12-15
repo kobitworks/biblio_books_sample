@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000067",
+  "title": "杜子春",
+  "author": "芥川龍之介",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "財産を使い果たした杜子春は、仙人になろうと鉄冠子のもとで試練に挑む。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000879/card43015.html",
+  "aozora_work_id": "43015",
+  "rights": "public_domain_jp"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000065",
+  "title": "鼻",
+  "author": "芥川龍之介",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "長い鼻に悩む禅智内供。ようやく願いがかない鼻が短くなると、周囲の反応は意外なものだった。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000879/card42.html",
+  "aozora_work_id": "42",
+  "rights": "public_domain_jp"
+}
