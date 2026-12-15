@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000062",
+  "title": "草枕",
+  "author": "夏目漱石",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "山路を歩き温泉宿に滞在する画工が、絵と詩と人の世を思う。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000148/card776.html",
+  "aozora_work_id": "776",
+  "rights": "public_domain_jp"
+}
