@@ -1,0 +1,204 @@
+{
+  "book_id": "BK000021",
+  "version": "1.0.2",
+  "previous": {
+    "version": "1.0.1",
+    "hashes": [
+      "c5a587a0b17762d80c2779a5114fde3a3c451cfd416c82aba8812694971140e7",
+      "def574f30793aedba71409bc9e642b04bb1b1fba22d259c82cb4626c3a1aeaf7",
+      47218,
+      15816
+    ]
+  },
+  "hashes": [
+    "b21a3eae96c96f6017a1fb5012c981576c734269ba01b4a6fa74a43d47ff720d",
+    "e9e82ba8a3f4033c850e7b8e95d46eb3ea3559f49abe269596c8959d46a063b1",
+    53030,
+    20379
+  ],
+  "review_method": "Individual Commons source pages, licenses, authors and visual thumbnails reviewed on 2026-12-15. Automated metadata checks pending because prior CI logs unavailable.",
+  "review_run": "https://github.com/kobitworks/biblio_v5/actions/runs/49429283923",
+  "review_run_result": "failure; logs and artifacts unavailable; not a passing run",
+  "retained": [
+    {
+      "id": "SPOT001",
+      "stamp_id": "STAMP001",
+      "latitude": 35.69175,
+      "longitude": 139.770833
+    },
+    {
+      "id": "SPOT002",
+      "stamp_id": "STAMP002",
+      "latitude": 35.6911813,
+      "longitude": 139.7694137
+    },
+    {
+      "id": "SPOT003",
+      "stamp_id": "STAMP003",
+      "latitude": 35.69294,
+      "longitude": 139.76794
+    },
+    {
+      "id": "SPOT004",
+      "stamp_id": "STAMP004",
+      "latitude": 35.68961,
+      "longitude": 139.76786
+    },
+    {
+      "id": "SPOT005",
+      "stamp_id": "STAMP005",
+      "latitude": 35.688837,
+      "longitude": 139.766729
+    },
+    {
+      "id": "SPOT006",
+      "stamp_id": "STAMP006",
+      "latitude": 35.6861,
+      "longitude": 139.7699
+    },
+    {
+      "id": "SPOT007",
+      "stamp_id": "STAMP007",
+      "latitude": 35.68546,
+      "longitude": 139.77168
+    },
+    {
+      "id": "SPOT008",
+      "stamp_id": "STAMP008",
+      "latitude": 35.68684,
+      "longitude": 139.77307
+    },
+    {
+      "id": "SPOT009",
+      "stamp_id": "STAMP009",
+      "latitude": 35.6872,
+      "longitude": 139.7744
+    },
+    {
+      "id": "SPOT010",
+      "stamp_id": "STAMP010",
+      "latitude": 35.6911,
+      "longitude": 139.7776
+    }
+  ],
+  "replacements": [],
+  "photos": [
+    {
+      "id": "SPOT001",
+      "file": "Kanda-Station-North-Exit.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kanda-Station-North-Exit.jpg",
+      "author": "Kansai-good",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT002",
+      "file": "Satake Inari-jinja (Uchikanda, Chiyoda) 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Satake_Inari-jinja_(Uchikanda%2C_Chiyoda)_01.jpg",
+      "author": "Higa4",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT003",
+      "file": "神田児童公園.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E7%94%B0%E5%85%90%E7%AB%A5%E5%85%AC%E5%9C%92.jpg",
+      "author": "Irure veniam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT004",
+      "file": "A Journey Back in Time Vintage Royal Typewriter (55671229981).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Journey_Back_in_Time_Vintage_Royal_Typewriter_(55671229981).jpg",
+      "author": "Kanesue",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true,
+      "note": "The originally proposed photograph mainly depicts copyrighted advertising posters, so excluded. The selected Commons photograph is categorized under Extinct Media Museum; visible machine label reads AlpaWay abc 4100, 1978. Do not repeat misleading Royal branding from the source filename. The machine is the subject; peripheral display text is incidental."
+    },
+    {
+      "id": "SPOT005",
+      "file": "Kamakurabashi.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kamakurabashi.JPG",
+      "author": "妖精書士",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT006",
+      "file": "常盤橋公園.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E7%9B%A4%E6%A9%8B%E5%85%AC%E5%9C%92.jpg",
+      "author": "与謝野鋼管",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true,
+      "note": "Thumbnail shows bridge, stonework and buildings, not a statue."
+    },
+    {
+      "id": "SPOT007",
+      "file": "Currency Museum of the Bank of Japan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Currency_Museum_of_the_Bank_of_Japan.jpg",
+      "author": "Syced",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT008",
+      "file": "Mitsui Memorial Museum entrance 2026-07-19.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitsui_Memorial_Museum_entrance_2026-07-19.jpg",
+      "author": "Asanagi",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT009",
+      "file": "福徳神社.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE.jpg",
+      "author": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true
+    },
+    {
+      "id": "SPOT010",
+      "file": "Stone wall of Temmacho rouzashiki.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_wall_of_Temmacho_rouzashiki.jpg",
+      "author": "Halowand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed_on": "2026-12-15",
+      "subject_confirmed": true,
+      "visual_review": true,
+      "note": "Thumbnail shows original stonework adjacent to Jisshi Square; not the park overview."
+    }
+  ],
+  "notes": [
+    "All ten original spots, coordinates, descriptions, stamp images and IDs retained.",
+    "The selected museum photo is a typewriter, not the original copyrighted advertising poster candidate. All ten thumbnails visually inspected. Independent EPUB validation, live metadata API CI, real-device display and field GPS pending. Do not publish before passing CI."
+  ]
+}
