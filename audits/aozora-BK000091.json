@@ -1,0 +1,50 @@
+{
+  "source": {
+    "work_id": "50762",
+    "title": "耕耘部の時計",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card50762.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/50762_40542.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 24977,
+    "expected_source_sha256": "88aad360422fd385f72d4021ac5d370a72e9e01dd54458685f366028d39cd64c",
+    "min_text_chars": 4563,
+    "expected_headings": 4,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "88aad360422fd385f72d4021ac5d370a72e9e01dd54458685f366028d39cd64c",
+  "body_chars": 4563,
+  "ruby_count": 253,
+  "gaiji_occurrences": 0,
+  "embedded_images": 1,
+  "headings": [
+    "一　午前八時五分",
+    "二　午前十二時",
+    "三　午后零時（ごごれいじ）五十分",
+    "四"
+  ],
+  "chapter_spine_count": 4,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "9fe86bc9ebdf023d5593380ab46f3e55226142edd56c2478951e9aeff6335077",
+  "epub_size": 12274,
+  "book_id": "BK000091",
+  "aozora_work_id": "50762",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50762.html",
+  "json_sha256": "291604f14d66de04d491b1984a329b823c37e8b113b55c6d51102001bfbae761",
+  "json_size": 626,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

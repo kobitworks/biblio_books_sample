@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "454",
+    "title": "毒もみのすきな署長さん",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card454.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/454_42329.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「ちくま日本文学全集宮沢賢治」筑摩書房1991（平成3）年3月20日第1刷発行",
+    "expected_source_size": 14015,
+    "expected_source_sha256": "e1e74e0ae9b128707258afadf6117325ba20c8113ca4fdf1d2926ef25a50e196",
+    "min_text_chars": 3425,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「ちくま日本文学全集宮沢賢治」筑摩書",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「ちくま日本文学全集宮沢賢治」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "e1e74e0ae9b128707258afadf6117325ba20c8113ca4fdf1d2926ef25a50e196",
+  "body_chars": 3425,
+  "ruby_count": 91,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "25c44105ef94c31711910af5a2e8e161c3746a33cc80d6d9e43be79aaaf8bafa",
+  "epub_size": 8028,
+  "book_id": "BK000112",
+  "aozora_work_id": "454",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card454.html",
+  "json_sha256": "f59f993ff3fc08f5e4743112be671264825b1a64bc285aa361023b29faa45e3a",
+  "json_size": 703,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000099",
+  "title": "十月の末",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“嘉ッコは、小さなわらじをはいて、赤いげんこを二つ顔の前にそろえて、ふっふっと息をふきかけながら、…”　宮沢賢治『十月の末』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46602.html",
+  "aozora_work_id": "46602",
+  "rights": "public_domain_jp"
+}

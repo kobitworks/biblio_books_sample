@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "46602",
+    "title": "十月の末",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card46602.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/46602_32066.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編風の又三郎」新潮文庫、新潮社1989（平成元）年2月25日発行1989（平成元）年6月10日2刷",
+    "expected_source_size": 19945,
+    "expected_source_sha256": "5c8249a7bf4ad949a447e6cc034378f5fff2345f966084d0afe7fcafbb3bc49d",
+    "min_text_chars": 5481,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編風の又三郎」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "credit_list_continuations": 3
+  },
+  "source_sha256": "5c8249a7bf4ad949a447e6cc034378f5fff2345f966084d0afe7fcafbb3bc49d",
+  "body_chars": 5481,
+  "ruby_count": 111,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "normalized_credit_list_children": 3,
+  "notation_notes_match": true,
+  "epub_sha256": "160fcc922af23eb1f39ada631dbfd5bdd9952ddce9c7624153b12e6ca35d0019",
+  "epub_size": 10075,
+  "book_id": "BK000099",
+  "aozora_work_id": "46602",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46602.html",
+  "json_sha256": "aa5363e882cdcf8affd844fc67e68f81f4b0825e398e2139b10db3f8821fcf72",
+  "json_size": 665,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

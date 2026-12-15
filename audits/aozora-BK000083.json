@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "455",
+    "title": "ガドルフの百合",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card455.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/455_77350.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「風の又三郎」角川文庫、角川書店1996（平成8）年6月25日発行改訂新版",
+    "expected_source_size": 29378,
+    "expected_source_sha256": "82b4285cf9f8ec0a3b47454559a750f25de5c4406e04e0ec859d5afb754ebceb",
+    "min_text_chars": 6471,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「風の又三郎」角川文庫、角川書店19",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "82b4285cf9f8ec0a3b47454559a750f25de5c4406e04e0ec859d5afb754ebceb",
+  "body_chars": 6471,
+  "ruby_count": 279,
+  "gaiji_occurrences": 0,
+  "embedded_images": 1,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "da18aee8b8e08bf7c3c54f3057ae19679537fcc77925b3fde21b7ace5376094b",
+  "epub_size": 12184,
+  "book_id": "BK000083",
+  "aozora_work_id": "455",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card455.html",
+  "json_sha256": "3ef5ec453eb125696f4b7530be74f308c1d4fee566cebdf2acba73b195bf40af",
+  "json_size": 679,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

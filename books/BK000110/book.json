@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000110",
+  "title": "月夜のでんしんばしら",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“ある晩、恭一はぞうりをはいて、すたすた鉄道線路の横の平らなところをあるいて居りました。”　宮沢賢治『月夜のでんしんばしら』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43756.html",
+  "aozora_work_id": "43756",
+  "rights": "public_domain_jp"
+}

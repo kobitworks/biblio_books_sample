@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "4422",
+    "title": "まなづるとダァリヤ",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card4422.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/4422_29937.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新修宮沢賢治全集第十一巻」筑摩書房1979（昭和54）年11月15日初版第1刷発行1983（昭和58）年12月20日初版第5刷発行",
+    "expected_source_size": 10506,
+    "expected_source_sha256": "a48c71ec26c4e0d578bcfbaae17e9cf85e7694e62a441484b6eccba5747f86fb",
+    "min_text_chars": 2944,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新修宮沢賢治全集第十一巻」筑摩書房",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新修宮沢賢治全集第十一巻」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "credit_list_continuations": 3
+  },
+  "source_sha256": "a48c71ec26c4e0d578bcfbaae17e9cf85e7694e62a441484b6eccba5747f86fb",
+  "body_chars": 2944,
+  "ruby_count": 33,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "normalized_credit_list_children": 3,
+  "notation_notes_match": true,
+  "epub_sha256": "8979f7065fa51088160ddf28d74351bee82a2d398cd4eda5ac9ade1e692514a8",
+  "epub_size": 7304,
+  "book_id": "BK000133",
+  "aozora_work_id": "4422",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4422.html",
+  "json_sha256": "ed9857146c61a571023aa18afcd78516489370ee9427d015f7905add5c9650c6",
+  "json_size": 693,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

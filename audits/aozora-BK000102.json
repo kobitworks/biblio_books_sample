@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "1941",
+    "title": "税務署長の冒険",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1941.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1941_17444.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新修宮沢賢治全集第十一巻」筑摩書房1979（昭和54）年11月15日初版第1刷発行",
+    "expected_source_size": 48395,
+    "expected_source_sha256": "c5f3e3f7e0673411f841b29efccda93bf81781edb631bcad230eba6e408cce1f",
+    "min_text_chars": 17466,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新修宮沢賢治全集第十一巻」筑摩書房",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新修宮沢賢治全集第十一巻」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "credit_list_continuations": 3
+  },
+  "source_sha256": "c5f3e3f7e0673411f841b29efccda93bf81781edb631bcad230eba6e408cce1f",
+  "body_chars": 17466,
+  "ruby_count": 186,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "normalized_credit_list_children": 3,
+  "notation_notes_match": true,
+  "epub_sha256": "4779ad3dccec3a53f6a46d34666b6835021f40ac7b194ea645c67a63508217fb",
+  "epub_size": 22887,
+  "book_id": "BK000102",
+  "aozora_work_id": "1941",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1941.html",
+  "json_sha256": "c6c3f54d5623d3ea36cf1f3bd38699ef3ed9909b2ede7e680ae1f70733eeef6c",
+  "json_size": 564,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

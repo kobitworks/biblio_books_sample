@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000086",
+  "title": "黄いろのトマト",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“私の町の博物館の、大きなガラスの戸棚には、剥製ですが、四疋の蜂雀がいます。”　宮沢賢治『黄いろのトマト』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1919.html",
+  "aozora_work_id": "1919",
+  "rights": "public_domain_jp"
+}

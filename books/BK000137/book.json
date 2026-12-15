@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000137",
+  "title": "雪渡り",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“雪渡り その一（小狐の紺三郎）”　宮沢賢治『雪渡り』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card45679.html",
+  "aozora_work_id": "45679",
+  "rights": "public_domain_jp"
+}

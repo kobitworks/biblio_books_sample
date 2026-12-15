@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "1942",
+    "title": "貝の火",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1942.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1942_42611.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「銀河鉄道の夜」角川文庫、角川書店1969（昭和44）年7月20日初版発行1991（平成3）年6月10日65刷",
+    "expected_source_size": 93442,
+    "expected_source_sha256": "9ccd3cb6232b1b3d0593778ab162044f7a3cad7b873e52e178a6f550248c4e64",
+    "min_text_chars": 18698,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「銀河鉄道の夜」角川文庫、角川書店1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「銀河鉄道の夜」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "9ccd3cb6232b1b3d0593778ab162044f7a3cad7b873e52e178a6f550248c4e64",
+  "body_chars": 18698,
+  "ruby_count": 1034,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "93e6b7edd9cf34728f3741c27dca22f923fa64616efd60d00cf2230f601eb994",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "ff22761578816b485463e8dc577f7b9defda9d80504c35be81f222b769a56f4c",
+  "epub_size": 21238,
+  "book_id": "BK000078",
+  "aozora_work_id": "1942",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1942.html",
+  "json_sha256": "953d91656dd652e883663d2947b66425a15432f30fb837c595cfd3440e00a3c9",
+  "json_size": 576,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

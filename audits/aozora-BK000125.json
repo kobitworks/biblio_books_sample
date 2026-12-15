@@ -1,0 +1,48 @@
+{
+  "source": {
+    "work_id": "459",
+    "title": "双子の星",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card459.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/459_15404.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編銀河鉄道の夜」新潮文庫、新潮社1989（平成元）年6月15日発行1994（平成6）年6月5日13刷",
+    "expected_source_size": 41456,
+    "expected_source_sha256": "d0c1a622ae588e68b99fd4a25c57779808a7b67996b49f82e9a458461ca10ff8",
+    "min_text_chars": 12067,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編銀河鉄道の夜」新潮文庫、新潮社",
+      "入力：野口英司",
+      "1999年7月23日公開",
+      "2004年3月22日修正",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編銀河鉄道の夜」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "d0c1a622ae588e68b99fd4a25c57779808a7b67996b49f82e9a458461ca10ff8",
+  "body_chars": 12067,
+  "ruby_count": 267,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "c37ffbbee149c2567ac7dd37c79ce3c07c0362cf2c60ff760a40fe15af71e4b8",
+  "epub_size": 16342,
+  "book_id": "BK000125",
+  "aozora_work_id": "459",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card459.html",
+  "json_sha256": "88b9339be56b9127335aa576ee9eb153f2d4bc6276d38150eb70835eb78b257f",
+  "json_size": 661,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

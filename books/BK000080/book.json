@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000080",
+  "title": "蛙のゴム靴",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“松の木や楢の木の林の下を、深い堰が流れて居りました。岸には茨やつゆ草やたでが一杯にしげり、そのつ…”　宮沢賢治『蛙のゴム靴』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46600.html",
+  "aozora_work_id": "46600",
+  "rights": "public_domain_jp"
+}

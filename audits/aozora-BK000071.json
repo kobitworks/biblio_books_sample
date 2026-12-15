@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "50766",
+    "title": "イギリス海岸",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card50766.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/50766_40548.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 70603,
+    "expected_source_sha256": "e881c1f280e2472e17c3cfb3b553441f5c9bb27ecda4ffc24fd280c644244a30",
+    "min_text_chars": 14246,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "e881c1f280e2472e17c3cfb3b553441f5c9bb27ecda4ffc24fd280c644244a30",
+  "body_chars": 14246,
+  "ruby_count": 779,
+  "gaiji_occurrences": 1,
+  "embedded_images": 2,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "4610bfd90f69cee3fa252ff64161a76ecf9d0b8ae17cf2a4f4698fce047bffaf",
+  "epub_size": 20723,
+  "book_id": "BK000071",
+  "aozora_work_id": "50766",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50766.html",
+  "json_sha256": "395894b5792a6c86e90eb43e9b08ee9ff21b0760920ccdecf643b24362f9fb5d",
+  "json_size": 677,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

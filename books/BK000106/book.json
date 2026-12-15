@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000106",
+  "title": "タネリはたしかにいちにち噛んでいたようだった",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“ホロタイタネリは、小屋の出口で、でまかせのうたをうたいながら、何か細かくむしったものを、ばたばた…”　宮沢賢治『タネリはたしかにいちにち噛んでいたようだった』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4600.html",
+  "aozora_work_id": "4600",
+  "rights": "public_domain_jp"
+}

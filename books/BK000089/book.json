@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000089",
+  "title": "蜘蛛となめくじと狸",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“蜘蛛と、銀色のなめくじとそれから顔を洗ったことのない狸とはみんな立派な選手でした。”　宮沢賢治『蜘蛛となめくじと狸』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4602.html",
+  "aozora_work_id": "4602",
+  "rights": "public_domain_jp"
+}

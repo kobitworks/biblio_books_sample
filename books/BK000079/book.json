@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000079",
+  "title": "カイロ団長",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“あるとき、三十疋のあまがえるが、一緒に面白く仕事をやって居りました。”　宮沢賢治『カイロ団長』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1918.html",
+  "aozora_work_id": "1918",
+  "rights": "public_domain_jp"
+}

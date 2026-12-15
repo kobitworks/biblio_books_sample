@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "45473",
+    "title": "みじかい木ぺん",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card45473.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/45473_36053.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 24688,
+    "expected_source_sha256": "827b8250223323a2d3576ad077d0336a0300b61c2fc54189192a39ff1829ffc1",
+    "min_text_chars": 5714,
+    "expected_headings": 3,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "827b8250223323a2d3576ad077d0336a0300b61c2fc54189192a39ff1829ffc1",
+  "body_chars": 5714,
+  "ruby_count": 205,
+  "gaiji_occurrences": 2,
+  "embedded_images": 3,
+  "headings": [
+    "一",
+    "二",
+    "三"
+  ],
+  "chapter_spine_count": 3,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "3185ebd4b030294a566379baf83efd7f1ff9fb0302f1ff60aeb1c0397944cb39",
+  "epub_size": 17096,
+  "book_id": "BK000135",
+  "aozora_work_id": "45473",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card45473.html",
+  "json_sha256": "ca97737b9719b9b01214f40fa7bbc4a1ce9f019d3bb5ccb1498ce55c543bbcde",
+  "json_size": 683,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

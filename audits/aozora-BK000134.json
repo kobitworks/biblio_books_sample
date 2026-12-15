@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "1922",
+    "title": "マリヴロンと少女",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1922.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1922_17654.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編銀河鉄道の夜」新潮文庫、新潮社1989（平成元）年6月15日発行1994（平成6）年6月5日13刷",
+    "expected_source_size": 8736,
+    "expected_source_sha256": "d29e59d689f66c0580808b691a4ad97cf42bb35269966895ec5f67f5bd465b67",
+    "min_text_chars": 2399,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編銀河鉄道の夜」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編銀河鉄道の夜」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "d29e59d689f66c0580808b691a4ad97cf42bb35269966895ec5f67f5bd465b67",
+  "body_chars": 2399,
+  "ruby_count": 43,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "41640b5d0975420877c21b97c586c02e529cba4d1a53b3385bb28b7988a034a1",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "d9ddbe7225dce7db3735f804feab661fd74b34c8eaf84ab0e69afd0edc08c0e6",
+  "epub_size": 6839,
+  "book_id": "BK000134",
+  "aozora_work_id": "1922",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1922.html",
+  "json_sha256": "cb1599593a9f9f8cdb3c2c0143f3058ccc9fdca42d9292b5ed9b337a3d588a6e",
+  "json_size": 687,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

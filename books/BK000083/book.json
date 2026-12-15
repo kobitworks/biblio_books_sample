@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000083",
+  "title": "ガドルフの百合",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“●底本に従い、ルビは小学校１・２年の学習配当漢字を除き、すべての漢字につけた。ただし、本テキスト…”　宮沢賢治『ガドルフの百合』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card455.html",
+  "aozora_work_id": "455",
+  "rights": "public_domain_jp"
+}

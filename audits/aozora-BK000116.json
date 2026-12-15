@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "1939",
+    "title": "なめとこ山の熊",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1939.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1939_18755.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「風の又三郎」角川文庫、角川書店1988（昭和63）年12月10日初版発行1990（平成2）年10月20日8版発行",
+    "expected_source_size": 22617,
+    "expected_source_sha256": "358fd80abc67991fcc2f9f9bc80ae2eea47d1523407a54dd2999e4bae9564210",
+    "min_text_chars": 7710,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「風の又三郎」角川文庫、角川書店19",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "358fd80abc67991fcc2f9f9bc80ae2eea47d1523407a54dd2999e4bae9564210",
+  "body_chars": 7710,
+  "ruby_count": 103,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "aa70e0bd603841852ddcf946d4f9bd01150252051f4ad8dd9e178665577c71d0",
+  "epub_size": 12396,
+  "book_id": "BK000116",
+  "aozora_work_id": "1939",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1939.html",
+  "json_sha256": "023fb3a075f1e51b009b5b7454e9c7e7d4fa1c64ddbc225a32738184ef65cbb9",
+  "json_size": 681,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

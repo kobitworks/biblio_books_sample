@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000120",
+  "title": "茨海小学校",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“私が茨海の野原に行ったのは、火山弾の手頃な標本を採るためと、それから、あそこに野生の浜茄が生えて…”　宮沢賢治『茨海小学校』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4086.html",
+  "aozora_work_id": "4086",
+  "rights": "public_domain_jp"
+}

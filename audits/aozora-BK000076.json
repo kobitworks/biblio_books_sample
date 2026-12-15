@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "43753",
+    "title": "狼森と笊森、盗森",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card43753.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/43753_17658.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「注文の多い料理店」新潮文庫、新潮社1990（平成2）年5月25日発行1997（平成9）年5月10日17刷",
+    "expected_source_size": 22266,
+    "expected_source_sha256": "e60e12266cf478bfa6ea71a7ec2edce4b5ecbf677a6e85048221d5d645fe9952",
+    "min_text_chars": 6183,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「注文の多い料理店」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「注文の多い料理店」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "e60e12266cf478bfa6ea71a7ec2edce4b5ecbf677a6e85048221d5d645fe9952",
+  "body_chars": 6183,
+  "ruby_count": 144,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "0640777712e4b0265580df2ba79e1cb495e43c0d265e8dc27085f0a40369929a",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "d765f8f6e82cb4c36c11ba1e7fad0ba23a499d36b581ee2a4ee692bff5cf1194",
+  "epub_size": 10598,
+  "book_id": "BK000076",
+  "aozora_work_id": "43753",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43753.html",
+  "json_sha256": "a3b61241dff53ffb39081b5baedac0ec0658035432619dcc2b376ad22d16f9c7",
+  "json_size": 689,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

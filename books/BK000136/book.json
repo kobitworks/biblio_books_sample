@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000136",
+  "title": "山男の四月",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“山男は、金いろの眼を皿のようにし、せなかをかがめて、にしね山のひのき林のなかを、兎をねらってある…”　宮沢賢治『山男の四月』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43758.html",
+  "aozora_work_id": "43758",
+  "rights": "public_domain_jp"
+}

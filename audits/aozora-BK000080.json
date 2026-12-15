@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "46600",
+    "title": "蛙のゴム靴",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card46600.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/46600_33648.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編風の又三郎」新潮文庫、新潮社1989（平成元）年2月25日発行1989（平成元）年6月10日2刷",
+    "expected_source_size": 25408,
+    "expected_source_sha256": "58ad88ace8d276c9c6cf79e8725717e45a55cbf81b7a2bcb3ccda3fda2670e73",
+    "min_text_chars": 7869,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編風の又三郎」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "58ad88ace8d276c9c6cf79e8725717e45a55cbf81b7a2bcb3ccda3fda2670e73",
+  "body_chars": 7869,
+  "ruby_count": 128,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "132ca85a94aa690f1de99a1b8797a4a8c3054596fc0228d796b8b9b14975aa62",
+  "epub_size": 11963,
+  "book_id": "BK000080",
+  "aozora_work_id": "46600",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46600.html",
+  "json_sha256": "25e1067ee9915b8a29a1f1903aa8d1abca3bac65e1ece6574a710c8df7bc0d47",
+  "json_size": 671,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

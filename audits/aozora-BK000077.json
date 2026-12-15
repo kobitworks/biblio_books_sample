@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "1085",
+    "title": "おきなぐさ",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1085.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1085_47131.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「銀河鉄道の夜」角川文庫、角川書店1969（昭和44）年7月20日改版初版発行1993（平成5）年6月20日改版71版発行",
+    "expected_source_size": 19788,
+    "expected_source_sha256": "2bab28792db44d97ae53f3f11789527996f58d23c815fbbea6350fe6b33c66b7",
+    "min_text_chars": 4164,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「銀河鉄道の夜」角川文庫、角川書店1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「銀河鉄道の夜」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "2bab28792db44d97ae53f3f11789527996f58d23c815fbbea6350fe6b33c66b7",
+  "body_chars": 4164,
+  "ruby_count": 178,
+  "gaiji_occurrences": 1,
+  "embedded_images": 1,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "08e1de1b8053fb253ec6703effcf7132587d11b3eafcb01d9c75bbd9f28ed49e",
+  "epub_size": 8883,
+  "book_id": "BK000077",
+  "aozora_work_id": "1085",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1085.html",
+  "json_sha256": "d40d7627bef63ffc019747b46f7baf4b8d0d687a6b4e3c84cc0e6417a8496570",
+  "json_size": 567,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}
