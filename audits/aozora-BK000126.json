@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "50765",
+    "title": "二人の役人",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card50765.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/50765_40545.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 27617,
+    "expected_source_sha256": "654aff31af9dffb27fd0f4972c58044ae14663c9c93c08fa307c2b989907b4b3",
+    "min_text_chars": 6167,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "654aff31af9dffb27fd0f4972c58044ae14663c9c93c08fa307c2b989907b4b3",
+  "body_chars": 6167,
+  "ruby_count": 253,
+  "gaiji_occurrences": 0,
+  "embedded_images": 1,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "cb47223b2727b09bcf6f5bd7d4e7cabd222672f206d80a9143e9fa46c332dbf7",
+  "epub_size": 10880,
+  "book_id": "BK000126",
+  "aozora_work_id": "50765",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50765.html",
+  "json_sha256": "7ff4dd330aecd9b0fa3c16dd8ebfd3d5bf142ae77b19163194910960945ac3d9",
+  "json_size": 593,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

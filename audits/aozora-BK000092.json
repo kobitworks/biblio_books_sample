@@ -1,0 +1,48 @@
+{
+  "source": {
+    "work_id": "50763",
+    "title": "さいかち淵",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card50763.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/50763_40543.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 31030,
+    "expected_source_sha256": "af5500e5a2c6905d4951d39db14f4282e546bfcdd70e693cbb5dba02b9650a01",
+    "min_text_chars": 6612,
+    "expected_headings": 2,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "af5500e5a2c6905d4951d39db14f4282e546bfcdd70e693cbb5dba02b9650a01",
+  "body_chars": 6612,
+  "ruby_count": 277,
+  "gaiji_occurrences": 0,
+  "embedded_images": 1,
+  "headings": [
+    "八月十三日",
+    "八月十四日"
+  ],
+  "chapter_spine_count": 2,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "1732c939db116417f36b1bfad28918cd99dab28ee54308a0800ce21f1563e928",
+  "epub_size": 12591,
+  "book_id": "BK000092",
+  "aozora_work_id": "50763",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50763.html",
+  "json_sha256": "39a10e520bca2de7444cb9bb384131d67cf3349bbdd76404029f71db9da1c4a6",
+  "json_size": 581,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

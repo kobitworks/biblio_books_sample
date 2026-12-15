@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "33195",
+    "title": "ペンネンネンネンネン・ネネムの伝記",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card33195.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/33195_38118.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「ポラーノの広場」新潮文庫、新潮社1995（平成7）年2月1日発行1997（平成9）年5月25日3刷",
+    "expected_source_size": 87204,
+    "expected_source_sha256": "905fe3983a3c4e14996937f06ba205f1ee8f7f98c436f217c63b5a016c03d00f",
+    "min_text_chars": 28637,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「ポラーノの広場」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「ポラーノの広場」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "905fe3983a3c4e14996937f06ba205f1ee8f7f98c436f217c63b5a016c03d00f",
+  "body_chars": 28637,
+  "ruby_count": 454,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "db6999476d373c1c4f4b1dcb80864c47d0926f154f78415d8766f4cbacbe7806",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "fcf0aa4119967d15fdc70463dfede72eec3e38d5242d7d85a796008d2a1247bf",
+  "epub_size": 32606,
+  "book_id": "BK000128",
+  "aozora_work_id": "33195",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card33195.html",
+  "json_sha256": "6279a4ac12da601bd5626fa91b1f30153f8dd6dccd690102885c7fecc8af0af7",
+  "json_size": 653,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

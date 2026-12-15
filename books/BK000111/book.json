@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000111",
+  "title": "土神ときつね",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“一本木の野原の、北のはずれに、少し小高く盛りあがった所がありました。いのころぐさがいっぱいに生え…”　宮沢賢治『土神ときつね』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46607.html",
+  "aozora_work_id": "46607",
+  "rights": "public_domain_jp"
+}

@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "46601",
+    "title": "虔十公園林",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card46601.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/46601_33328.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編風の又三郎」新潮文庫、新潮社1989（平成元）年2月25日発行1989（平成元）年6月10日2刷",
+    "expected_source_size": 18295,
+    "expected_source_sha256": "0f58e9d331a53c52cbc01497628a3e873d025fd42b2a3c418d1c25d09a7ce202",
+    "min_text_chars": 5304,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編風の又三郎」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "credit_list_continuations": 3
+  },
+  "source_sha256": "0f58e9d331a53c52cbc01497628a3e873d025fd42b2a3c418d1c25d09a7ce202",
+  "body_chars": 5304,
+  "ruby_count": 98,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "normalized_credit_list_children": 3,
+  "notation_notes_match": true,
+  "epub_sha256": "820fbdc8e72185a70b75d6b3fbe0e9a8a775c8ded264a897ce7abc78e1bd6090",
+  "epub_size": 10114,
+  "book_id": "BK000090",
+  "aozora_work_id": "46601",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46601.html",
+  "json_sha256": "fa7a77c3a86749faa94c74f8efa984561ab632e1801732cbe65429ec4a504836",
+  "json_size": 644,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "4420",
+    "title": "月夜のけだもの",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card4420.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/4420_29934.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新修宮沢賢治全集第十一巻」筑摩書房1979（昭和54）年11月15日初版第1刷発行1983（昭和58）年12月20日初版第5刷発行",
+    "expected_source_size": 16213,
+    "expected_source_sha256": "61f29a98a409a6f41b12d2018cc77e77e3778596d9f3a3371e6e2d9085bd54d0",
+    "min_text_chars": 4834,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新修宮沢賢治全集第十一巻」筑摩書房",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新修宮沢賢治全集第十一巻」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "61f29a98a409a6f41b12d2018cc77e77e3778596d9f3a3371e6e2d9085bd54d0",
+  "body_chars": 4834,
+  "ruby_count": 77,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "8fb7c10a4e7d8733c05fa3cc2f6e51b5317ac086f883d3594a47ddb9a9500f79",
+  "epub_size": 9082,
+  "book_id": "BK000109",
+  "aozora_work_id": "4420",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4420.html",
+  "json_sha256": "810a0d0efeae9b09f70d4640c37be50007d10076a84e2b04e870b602418e462b",
+  "json_size": 636,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

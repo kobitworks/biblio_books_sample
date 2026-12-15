@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "46608",
+    "title": "楢ノ木大学士の野宿",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card46608.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/46608_32662.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「注文の多い料理店」新潮文庫、新潮社1990（平成2）年5月25日発行1995（平成7）年5月30日11刷",
+    "expected_source_size": 70794,
+    "expected_source_sha256": "07f8134cb6fca4b68b8efb14c2c225721ac6b0bb40b038e691f1f489211fc338",
+    "min_text_chars": 19676,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「注文の多い料理店」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「注文の多い料理店」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "07f8134cb6fca4b68b8efb14c2c225721ac6b0bb40b038e691f1f489211fc338",
+  "body_chars": 19676,
+  "ruby_count": 491,
+  "gaiji_occurrences": 1,
+  "embedded_images": 1,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "a2c84c7c56824399fdef6f63c5c1020c5dba0c5af33fda4e94ba3d998b7dc088",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "8cc934f89d9fb78775e54f2d5e2d6981e35b362019d33d6fd109e16b1dcd0b1c",
+  "epub_size": 26480,
+  "book_id": "BK000117",
+  "aozora_work_id": "46608",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46608.html",
+  "json_sha256": "4fb170ea01618eeb67b737db54aa64b29d61258a8252003e72389768d0b0d31d",
+  "json_size": 593,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

@@ -1,0 +1,49 @@
+{
+  "source": {
+    "work_id": "458",
+    "title": "ひかりの素足",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card458.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/458_19935.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「宮沢賢治全集5」ちくま文庫、筑摩書房1986（昭和61）年3月25日第1刷発行1992（平成4）年3月10日第6刷発行",
+    "expected_source_size": 49957,
+    "expected_source_sha256": "6b596c72928b24ca986287f242d6e6396af56e9531a6a1078deb6328834c3b13",
+    "min_text_chars": 17935,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「宮沢賢治全集5」ちくま文庫、筑摩書",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「宮沢賢治全集5」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "credit_list_continuations": 3
+  },
+  "source_sha256": "6b596c72928b24ca986287f242d6e6396af56e9531a6a1078deb6328834c3b13",
+  "body_chars": 17935,
+  "ruby_count": 187,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "normalized_credit_list_children": 3,
+  "notation_notes_match": true,
+  "epub_sha256": "61d1292780dd497f796e85f75ac123cb2f3a526622ca38a95c5928ea19094ab4",
+  "epub_size": 21073,
+  "book_id": "BK000121",
+  "aozora_work_id": "458",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card458.html",
+  "json_sha256": "309635f767080a3844f91ce4c03a9b71bc18400037d02565d24914b901a23f78",
+  "json_size": 607,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

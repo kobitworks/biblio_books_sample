@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "43757",
+    "title": "水仙月の四日",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card43757.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/43757_17903.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「注文の多い料理店」新潮文庫、新潮社1990（平成2）年5月25日発行1997（平成9）年5月10日17刷",
+    "expected_source_size": 21379,
+    "expected_source_sha256": "14ecf4730d43a08bf43c86374d767f4f4d4794896f7d97264c9b4587ef4e1ad4",
+    "min_text_chars": 6243,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「注文の多い料理店」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「注文の多い料理店」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "14ecf4730d43a08bf43c86374d767f4f4d4794896f7d97264c9b4587ef4e1ad4",
+  "body_chars": 6243,
+  "ruby_count": 128,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "8f8645b522d1cfc997ea8f909df8675633c7f8e4ad34398da6e251673e377df9",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "596150449a3aabc212449ce72b84b58b4bfdc2556078b9e267c164d3588e8710",
+  "epub_size": 10604,
+  "book_id": "BK000101",
+  "aozora_work_id": "43757",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43757.html",
+  "json_sha256": "6e37ca6e46c09468a75e69ff164aaf05f25ced65d124d9ae330e086e6766bdf9",
+  "json_size": 587,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

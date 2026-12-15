@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000088",
+  "title": "クねずみ",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“クという名前のねずみがありました。たいへん高慢でそれにそねみ深くって、自分をねずみの仲間の一番の…”　宮沢賢治『クねずみ』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1946.html",
+  "aozora_work_id": "1946",
+  "rights": "public_domain_jp"
+}

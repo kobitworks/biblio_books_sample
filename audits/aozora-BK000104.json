@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "46603",
+    "title": "谷",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card46603.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/46603_33329.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編風の又三郎」新潮文庫、新潮社1989（平成元）年2月25日発行1989（平成元）年6月10日2刷",
+    "expected_source_size": 16115,
+    "expected_source_sha256": "3086c68538a3ed5f6f28c45d4707958b339405b3291ca7ad4c58de6c62f81d83",
+    "min_text_chars": 4802,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編風の又三郎」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編風の又三郎」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "3086c68538a3ed5f6f28c45d4707958b339405b3291ca7ad4c58de6c62f81d83",
+  "body_chars": 4802,
+  "ruby_count": 85,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "cc17243fe8938f26f7d131f7173afc9dd29617a0c072fd3dfecff647216a7f6b",
+  "epub_size": 9068,
+  "book_id": "BK000104",
+  "aozora_work_id": "46603",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card46603.html",
+  "json_sha256": "0278aa22f2b64d5a23ce6dafa7e70b1bf7e61e51ea46bf0a5b7421303ff57f74",
+  "json_size": 545,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

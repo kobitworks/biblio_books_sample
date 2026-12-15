@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "1946",
+    "title": "クねずみ",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1946.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1946_11970.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「童話集銀河鉄道の夜他十四編」谷川徹三編、岩波文庫、岩波書店1951（昭和26）年10月25日第1刷発行1966（昭和41）年7月16日第18刷改版発行2000（平成12）年5月25日第71刷発行",
+    "expected_source_size": 14967,
+    "expected_source_sha256": "0a7d888068ef899dee5d75711c6fc7fa7c225932c3483e4a22c1cc6c1ccb4553",
+    "min_text_chars": 5614,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「童話集銀河鉄道の夜他十四編」谷川徹",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「童話集銀河鉄道の夜他十四編」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "0a7d888068ef899dee5d75711c6fc7fa7c225932c3483e4a22c1cc6c1ccb4553",
+  "body_chars": 5614,
+  "ruby_count": 12,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "a7e975ac69ac2cb24bc6eb9090a5ffbc30e50182bd72b59386fd9903473d4af7",
+  "epub_size": 9444,
+  "book_id": "BK000088",
+  "aozora_work_id": "1946",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1946.html",
+  "json_sha256": "6c14297321825a18ae1549e0e3ebae95e09049706b42dad73055ab23c85d8822",
+  "json_size": 663,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

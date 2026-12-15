@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "1935",
+    "title": "ポラーノの広場",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1935.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「銀河鉄道の夜・風の又三郎・ポラーノの広場ほか三編天沢退二郎編」講談社文庫、講談社",
+    "expected_source_size": 108197,
+    "expected_source_sha256": "e8bdcd256ce07cdc61157f3fbdc82c5427ce1679a11b6bee257f4c7e12dd2da9",
+    "min_text_chars": 21120,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「銀河鉄道の夜・風の又三郎・ポラーノ",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「銀河鉄道の夜・風の又三郎・ポラーノの広場ほか三編天沢退二郎編」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "e8bdcd256ce07cdc61157f3fbdc82c5427ce1679a11b6bee257f4c7e12dd2da9",
+  "body_chars": 21120,
+  "ruby_count": 61,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "29329f8e6ab8e44663be6de8ca894280a27d8884716711967eb7ff191da2af18",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "5c55de6f551b0f518e1947b562b1212f83857c74a65596a186e95d2a8ef4e49c",
+  "epub_size": 23544,
+  "book_id": "BK000130",
+  "aozora_work_id": "1935",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1935.html",
+  "json_sha256": "723b0f68dd40495fcc3764b471b6680a66ad1af5a7d41bb4bc5c957a3d34712d",
+  "json_size": 583,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

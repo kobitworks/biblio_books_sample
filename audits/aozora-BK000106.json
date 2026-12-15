@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "4600",
+    "title": "タネリはたしかにいちにち噛んでいたようだった",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card4600.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/4600_11971.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「ポラーノの広場」新潮文庫、新潮社1995（平成7）年2月1日発行",
+    "expected_source_size": 17839,
+    "expected_source_sha256": "a076e03f9a39defac89c3da937bac45de252497ca94922a15f9e475e4cd72b9c",
+    "min_text_chars": 5263,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「ポラーノの広場」新潮文庫、新潮社1",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「ポラーノの広場」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "a076e03f9a39defac89c3da937bac45de252497ca94922a15f9e475e4cd72b9c",
+  "body_chars": 5263,
+  "ruby_count": 93,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "d192249c965a7cf630cbc64d2633cd90f82a84c7360cfba5d49aa045c72d2643",
+  "epub_size": 9330,
+  "book_id": "BK000106",
+  "aozora_work_id": "4600",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card4600.html",
+  "json_sha256": "8f76e59c1d42f8ac2b323e45395fb9bb528874a21d99c10c6de74d0e2acd3725",
+  "json_size": 771,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

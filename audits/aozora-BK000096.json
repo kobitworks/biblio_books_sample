@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "2655",
+    "title": "シグナルとシグナレス",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card2655.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/2655_30646.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「セロ弾きのゴーシュ」角川文庫、角川書店1957（昭和32）年11月15日初版発行1967（昭和42）年4月5日10版発行1993（平成5）年5月20日改版50版発行",
+    "expected_source_size": 55277,
+    "expected_source_sha256": "4e8f8faf37f636e4a4ca9515a81923915cf9e3239f7fbe3a31ce078413de6c82",
+    "min_text_chars": 13523,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「セロ弾きのゴーシュ」角川文庫、角川",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「セロ弾きのゴーシュ」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "4e8f8faf37f636e4a4ca9515a81923915cf9e3239f7fbe3a31ce078413de6c82",
+  "body_chars": 13523,
+  "ruby_count": 496,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "8b7c30dc48f1fe4f89fdef369d87929077b93e172a1d746d4cab23e8e89e2d0d",
+  "epub_size": 17439,
+  "book_id": "BK000096",
+  "aozora_work_id": "2655",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card2655.html",
+  "json_sha256": "5dfe4f873d3a01b0c57c8b3f93987850424faa22a0a79eba8c23d97c57c62505",
+  "json_size": 606,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

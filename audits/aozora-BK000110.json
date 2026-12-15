@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "43756",
+    "title": "月夜のでんしんばしら",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card43756.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/43756_17661.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「注文の多い料理店」新潮文庫、新潮社1990（平成2）年5月25日発行1997（平成9）年5月10日17刷",
+    "expected_source_size": 14887,
+    "expected_source_sha256": "e591c7755a4743b87f1c295ef92089c6ea2f436e158b541636f0ff39b8cac8a5",
+    "min_text_chars": 4528,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「注文の多い料理店」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「注文の多い料理店」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "e591c7755a4743b87f1c295ef92089c6ea2f436e158b541636f0ff39b8cac8a5",
+  "body_chars": 4528,
+  "ruby_count": 59,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "5208b7bc040d42a84f71b6b69a04a86de39bfbfbf14b3d868f3180738ecb467f",
+  "epub_size": 8793,
+  "book_id": "BK000110",
+  "aozora_work_id": "43756",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43756.html",
+  "json_sha256": "c9c15379a9d8ba72df07edd5ef082e8afae24ae4222bc9ae90df4724d8f26ec5",
+  "json_size": 683,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

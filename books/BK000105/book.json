@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000105",
+  "title": "種山ヶ原",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“種山ヶ原というのは北上山地のまん中の高原で、青黒いつるつるの蛇紋岩や、硬い橄欖岩からできています…”　宮沢賢治『種山ヶ原』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50767.html",
+  "aozora_work_id": "50767",
+  "rights": "public_domain_jp"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000116",
+  "title": "なめとこ山の熊",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“なめとこ山の熊のことならおもしろい。なめとこ山は大きな山だ。淵沢川はなめとこ山から出て来る。なめ…”　宮沢賢治『なめとこ山の熊』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1939.html",
+  "aozora_work_id": "1939",
+  "rights": "public_domain_jp"
+}

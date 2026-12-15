@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000098",
+  "title": "鹿踊りのはじまり",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“そのとき西のぎらぎらのちぢれた雲のあいだから、夕陽は赤くななめに苔の野原に注ぎ、すすきはみんな白…”　宮沢賢治『鹿踊りのはじまり』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card43760.html",
+  "aozora_work_id": "43760",
+  "rights": "public_domain_jp"
+}

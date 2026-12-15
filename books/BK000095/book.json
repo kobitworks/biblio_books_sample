@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000095",
+  "title": "さるのこしかけ",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“楢夫は夕方、裏の大きな栗の木の下に行きました。その幹の、丁度楢夫の目位高い所に、白いきのこが三つ…”　宮沢賢治『さるのこしかけ』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card469.html",
+  "aozora_work_id": "469",
+  "rights": "public_domain_jp"
+}

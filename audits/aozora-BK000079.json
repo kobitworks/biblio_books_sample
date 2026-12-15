@@ -1,0 +1,47 @@
+{
+  "source": {
+    "work_id": "1918",
+    "title": "カイロ団長",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card1918.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/1918_18512.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「新編銀河鉄道の夜」新潮文庫、新潮社1989（平成元）年6月15日発行1994（平成6）年6月5日13刷",
+    "expected_source_size": 28511,
+    "expected_source_sha256": "b880ad3ea0a0ef4f2d183b2bc91e4c530939f8bf925f76180d96255537499ef4",
+    "min_text_chars": 9880,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「新編銀河鉄道の夜」新潮文庫、新潮社",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「新編銀河鉄道の夜」",
+    "notation_markers": [
+      "表記について"
+    ]
+  },
+  "source_sha256": "b880ad3ea0a0ef4f2d183b2bc91e4c530939f8bf925f76180d96255537499ef4",
+  "body_chars": 9880,
+  "ruby_count": 122,
+  "gaiji_occurrences": 0,
+  "embedded_images": 0,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "notation_notes_match": true,
+  "epub_sha256": "6f2f8127f0cea9bce130cfccc2b960f96bc0a459943ace31f5f376aea45dee57",
+  "epub_size": 13518,
+  "book_id": "BK000079",
+  "aozora_work_id": "1918",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card1918.html",
+  "json_sha256": "d1972b0be578b6a5bfdc2faa44110649677b9d5a050f0bc8047d92bef0229af2",
+  "json_size": 624,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

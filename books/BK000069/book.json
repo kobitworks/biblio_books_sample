@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000069",
+  "title": "ありときのこ",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“苔いちめんに、霧がぽしゃぽしゃ降って、蟻の歩哨は鉄の帽子のひさしの下から、するどいひとみであたり…”　宮沢賢治『ありときのこ』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card2657.html",
+  "aozora_work_id": "2657",
+  "rights": "public_domain_jp"
+}

@@ -1,0 +1,52 @@
+{
+  "source": {
+    "work_id": "50767",
+    "title": "種山ヶ原",
+    "author": "宮沢賢治",
+    "card": "https://www.aozora.gr.jp/cards/000081/card50767.html",
+    "xhtml": "https://www.aozora.gr.jp/cards/000081/files/50767_40546.html",
+    "rights": "Public domain in Japan (author died 1933; pre-2018 expiry).",
+    "edition": "「イーハトーボ農学校の春」角川文庫、角川書店1996（平成8）年3月25日初版発行",
+    "expected_source_size": 64040,
+    "expected_source_sha256": "898b1fa2e11dc01e024de53e4a1ba757313f6752e71aae9e899f5f191110c1cf",
+    "min_text_chars": 10840,
+    "expected_headings": 0,
+    "credit_markers": [
+      "「イーハトーボ農学校の春」角川文庫、",
+      "入力：",
+      "校正：",
+      "青空文庫作成ファイル"
+    ],
+    "cover_edition": "青空文庫・「イーハトーボ農学校の春」",
+    "notation_markers": [
+      "表記について"
+    ],
+    "card_notice_start": "この作品には、今日からみれば、",
+    "card_notice_end": "（青空文庫）"
+  },
+  "source_sha256": "898b1fa2e11dc01e024de53e4a1ba757313f6752e71aae9e899f5f191110c1cf",
+  "body_chars": 10840,
+  "ruby_count": 676,
+  "gaiji_occurrences": 0,
+  "embedded_images": 1,
+  "headings": [
+    "本文"
+  ],
+  "chapter_spine_count": 1,
+  "body_text_match": true,
+  "credits_match": true,
+  "card_notice_match": true,
+  "card_source_sha256": "5927ad0973ae8320838d42867f8554daa0327821105a45a23ccb9c9a9c974b20",
+  "card_notice_sha256": "9493d468087312f4af242d489d745bda58307f12d2268156a64f0b387b647d40",
+  "notation_notes_match": true,
+  "epub_sha256": "cd153e2bfcf34171f9cb6bb85797bb9c754057ad75282bb07c2a4bf3f18335cb",
+  "epub_size": 18943,
+  "book_id": "BK000105",
+  "aozora_work_id": "50767",
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card50767.html",
+  "json_sha256": "9a3986ea7a46bd4f91565e63ceecedc08f80fb873fa8a9ca19a693fab088642c",
+  "json_size": 665,
+  "epubcheck": "5.2.1",
+  "errors": 0,
+  "warnings": 0
+}

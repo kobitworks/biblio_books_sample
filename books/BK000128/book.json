@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "book_id": "BK000128",
+  "title": "ペンネンネンネンネン・ネネムの伝記",
+  "author": "宮沢賢治",
+  "version": "1.0.0",
+  "type": "reading",
+  "category": "小説・文学",
+  "status": "test",
+  "epub_file": "book.epub",
+  "description": "本文より“一、ペンネンネンネンネン・ネネムの独立”　宮沢賢治『ペンネンネンネンネン・ネネムの伝記』。青空文庫収録。",
+  "language": "ja",
+  "fictional": true,
+  "features": [],
+  "source_url": "https://www.aozora.gr.jp/cards/000081/card33195.html",
+  "aozora_work_id": "33195",
+  "rights": "public_domain_jp"
+}
